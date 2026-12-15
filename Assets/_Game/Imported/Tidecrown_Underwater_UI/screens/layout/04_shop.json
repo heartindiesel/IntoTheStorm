@@ -1,0 +1,1096 @@
+{
+ "screen": "04_shop",
+ "title": "Shop",
+ "size": [
+  1920,
+  1080
+ ],
+ "scale": "1x",
+ "elements": [
+  {
+   "type": "background",
+   "file": "backgrounds/bg_wood.png",
+   "box": [
+    0,
+    0,
+    1920,
+    1080
+   ]
+  },
+  {
+   "type": "nine_slice",
+   "file": "panels/panel_window_grand.png",
+   "box": [
+    180,
+    90,
+    1560,
+    900
+   ]
+  },
+  {
+   "type": "sprite",
+   "file": "ornaments/ornament_titlecap_large.png",
+   "box": [
+    880,
+    40,
+    160,
+    78
+   ]
+  },
+  {
+   "type": "text",
+   "xy": [
+    960.0,
+    164
+   ],
+   "text": "Coralhaven Chandlery",
+   "font": "cinzel_b",
+   "size": 34,
+   "fill": "#E8E2D4",
+   "anchor": "mm"
+  },
+  {
+   "type": "nine_slice",
+   "file": "dividers/divider_curl.png",
+   "box": [
+    730,
+    188,
+    460,
+    29
+   ]
+  },
+  {
+   "type": "nine_slice",
+   "file": "tab/tab_segment_selected.png",
+   "box": [
+    260,
+    220,
+    150,
+    44
+   ]
+  },
+  {
+   "type": "text",
+   "xy": [
+    335,
+    242
+   ],
+   "text": "Buy",
+   "font": "cinzel_b",
+   "size": 18,
+   "fill": "#59D6C8",
+   "anchor": "mm"
+  },
+  {
+   "type": "nine_slice",
+   "file": "tab/tab_segment_normal.png",
+   "box": [
+    410,
+    220,
+    150,
+    44
+   ]
+  },
+  {
+   "type": "text",
+   "xy": [
+    485,
+    242
+   ],
+   "text": "Sell",
+   "font": "cinzel_b",
+   "size": 18,
+   "fill": "#E8E2D4",
+   "anchor": "mm"
+  },
+  {
+   "type": "nine_slice",
+   "file": "tab/tab_segment_normal.png",
+   "box": [
+    560,
+    220,
+    150,
+    44
+   ]
+  },
+  {
+   "type": "text",
+   "xy": [
+    635,
+    242
+   ],
+   "text": "Buyback",
+   "font": "cinzel_b",
+   "size": 18,
+   "fill": "#E8E2D4",
+   "anchor": "mm"
+  },
+  {
+   "type": "nine_slice",
+   "file": "field/field_search_normal.png",
+   "box": [
+    1270,
+    220,
+    390,
+    44
+   ]
+  },
+  {
+   "type": "text",
+   "xy": [
+    1310,
+    242
+   ],
+   "text": "Search wares...",
+   "font": "sans_i",
+   "size": 18,
+   "fill": "#84969C",
+   "anchor": "lm"
+  },
+  {
+   "type": "nine_slice",
+   "file": "panels/panel_card_normal.png",
+   "box": [
+    260,
+    290,
+    160,
+    232
+   ]
+  },
+  {
+   "type": "sprite",
+   "file": "slot/slot_square_common_normal.png",
+   "box": [
+    304,
+    316,
+    72,
+    72
+   ]
+  },
+  {
+   "type": "sprite",
+   "file": "icons/consumables/consumable_red_health_potion.png",
+   "box": [
+    314,
+    326,
+    53,
+    53
+   ]
+  },
+  {
+   "type": "text",
+   "xy": [
+    340.0,
+    410
+   ],
+   "text": "Kelp Draught",
+   "font": "sans_b",
+   "size": 18,
+   "fill": "#E8E2D4",
+   "anchor": "mm"
+  },
+  {
+   "type": "text",
+   "xy": [
+    340.0,
+    436
+   ],
+   "text": "Restores 300 health",
+   "font": "sans",
+   "size": 15,
+   "fill": "#B0BAB8",
+   "anchor": "mm"
+  },
+  {
+   "type": "sprite",
+   "file": "icons/economy/economy_gold_coin.png",
+   "box": [
+    296,
+    464,
+    28,
+    28
+   ]
+  },
+  {
+   "type": "text",
+   "xy": [
+    328.0,
+    478
+   ],
+   "text": "45",
+   "font": "sans_b",
+   "size": 19,
+   "fill": "#D6A854",
+   "anchor": "lm"
+  },
+  {
+   "type": "nine_slice",
+   "file": "panels/panel_card_normal.png",
+   "box": [
+    440,
+    290,
+    160,
+    232
+   ]
+  },
+  {
+   "type": "sprite",
+   "file": "slot/slot_square_uncommon_normal.png",
+   "box": [
+    484,
+    316,
+    72,
+    72
+   ]
+  },
+  {
+   "type": "sprite",
+   "file": "icons/consumables/consumable_deep_blue_mana_potion.png",
+   "box": [
+    494,
+    326,
+    53,
+    53
+   ]
+  },
+  {
+   "type": "text",
+   "xy": [
+    520.0,
+    410
+   ],
+   "text": "Abyssal Tonic",
+   "font": "sans_b",
+   "size": 18,
+   "fill": "#E8E2D4",
+   "anchor": "mm"
+  },
+  {
+   "type": "text",
+   "xy": [
+    520.0,
+    436
+   ],
+   "text": "Restores 200 mana",
+   "font": "sans",
+   "size": 15,
+   "fill": "#B0BAB8",
+   "anchor": "mm"
+  },
+  {
+   "type": "sprite",
+   "file": "icons/economy/economy_gold_coin.png",
+   "box": [
+    476,
+    464,
+    28,
+    28
+   ]
+  },
+  {
+   "type": "text",
+   "xy": [
+    508.0,
+    478
+   ],
+   "text": "60",
+   "font": "sans_b",
+   "size": 19,
+   "fill": "#D6A854",
+   "anchor": "lm"
+  },
+  {
+   "type": "nine_slice",
+   "file": "panels/panel_card_selected.png",
+   "box": [
+    620,
+    290,
+    160,
+    232
+   ]
+  },
+  {
+   "type": "sprite",
+   "file": "slot/slot_square_rare_selected.png",
+   "box": [
+    664,
+    316,
+    72,
+    72
+   ]
+  },
+  {
+   "type": "sprite",
+   "file": "icons/weapons/weapon_harpoon.png",
+   "box": [
+    674,
+    326,
+    53,
+    53
+   ]
+  },
+  {
+   "type": "text",
+   "xy": [
+    700.0,
+    410
+   ],
+   "text": "Whaler\u2019s Harpoon",
+   "font": "sans_b",
+   "size": 18,
+   "fill": "#E8E2D4",
+   "anchor": "mm"
+  },
+  {
+   "type": "text",
+   "xy": [
+    700.0,
+    436
+   ],
+   "text": "Piercing, long reach",
+   "font": "sans",
+   "size": 15,
+   "fill": "#B0BAB8",
+   "anchor": "mm"
+  },
+  {
+   "type": "sprite",
+   "file": "icons/economy/economy_gold_coin.png",
+   "box": [
+    656,
+    464,
+    28,
+    28
+   ]
+  },
+  {
+   "type": "text",
+   "xy": [
+    688.0,
+    478
+   ],
+   "text": "820",
+   "font": "sans_b",
+   "size": 19,
+   "fill": "#D6A854",
+   "anchor": "lm"
+  },
+  {
+   "type": "nine_slice",
+   "file": "panels/panel_card_normal.png",
+   "box": [
+    800,
+    290,
+    160,
+    232
+   ]
+  },
+  {
+   "type": "sprite",
+   "file": "slot/slot_square_rare_normal.png",
+   "box": [
+    844,
+    316,
+    72,
+    72
+   ]
+  },
+  {
+   "type": "sprite",
+   "file": "icons/armor/armor_brass_diving_helmet.png",
+   "box": [
+    854,
+    326,
+    53,
+    53
+   ]
+  },
+  {
+   "type": "text",
+   "xy": [
+    880.0,
+    410
+   ],
+   "text": "Brass Helm",
+   "font": "sans_b",
+   "size": 18,
+   "fill": "#E8E2D4",
+   "anchor": "mm"
+  },
+  {
+   "type": "text",
+   "xy": [
+    880.0,
+    436
+   ],
+   "text": "+40 s oxygen",
+   "font": "sans",
+   "size": 15,
+   "fill": "#B0BAB8",
+   "anchor": "mm"
+  },
+  {
+   "type": "sprite",
+   "file": "icons/economy/economy_gold_coin.png",
+   "box": [
+    836,
+    464,
+    28,
+    28
+   ]
+  },
+  {
+   "type": "text",
+   "xy": [
+    868.0,
+    478
+   ],
+   "text": "1,250",
+   "font": "sans_b",
+   "size": 19,
+   "fill": "#D6A854",
+   "anchor": "lm"
+  },
+  {
+   "type": "nine_slice",
+   "file": "panels/panel_card_normal.png",
+   "box": [
+    260,
+    542,
+    160,
+    232
+   ]
+  },
+  {
+   "type": "sprite",
+   "file": "slot/slot_square_uncommon_normal.png",
+   "box": [
+    304,
+    568,
+    72,
+    72
+   ]
+  },
+  {
+   "type": "sprite",
+   "file": "icons/navigation/nav_spyglass.png",
+   "box": [
+    314,
+    578,
+    53,
+    53
+   ]
+  },
+  {
+   "type": "text",
+   "xy": [
+    340.0,
+    662
+   ],
+   "text": "Spyglass",
+   "font": "sans_b",
+   "size": 18,
+   "fill": "#E8E2D4",
+   "anchor": "mm"
+  },
+  {
+   "type": "text",
+   "xy": [
+    340.0,
+    688
+   ],
+   "text": "Reveals distant markers",
+   "font": "sans",
+   "size": 15,
+   "fill": "#B0BAB8",
+   "anchor": "mm"
+  },
+  {
+   "type": "sprite",
+   "file": "icons/economy/economy_gold_coin.png",
+   "box": [
+    296,
+    716,
+    28,
+    28
+   ]
+  },
+  {
+   "type": "text",
+   "xy": [
+    328.0,
+    730
+   ],
+   "text": "300",
+   "font": "sans_b",
+   "size": 19,
+   "fill": "#D6A854",
+   "anchor": "lm"
+  },
+  {
+   "type": "sprite",
+   "file": "marker/marker_notice_dot.png",
+   "box": [
+    382,
+    564,
+    16,
+    16
+   ]
+  },
+  {
+   "type": "nine_slice",
+   "file": "panels/panel_card_normal.png",
+   "box": [
+    440,
+    542,
+    160,
+    232
+   ]
+  },
+  {
+   "type": "sprite",
+   "file": "slot/slot_square_epic_normal.png",
+   "box": [
+    484,
+    568,
+    72,
+    72
+   ]
+  },
+  {
+   "type": "sprite",
+   "file": "icons/weapons/weapon_coral_sword.png",
+   "box": [
+    494,
+    578,
+    53,
+    53
+   ]
+  },
+  {
+   "type": "text",
+   "xy": [
+    520.0,
+    662
+   ],
+   "text": "Coral Blade",
+   "font": "sans_b",
+   "size": 18,
+   "fill": "#E8E2D4",
+   "anchor": "mm"
+  },
+  {
+   "type": "text",
+   "xy": [
+    520.0,
+    688
+   ],
+   "text": "Bleeds on hit",
+   "font": "sans",
+   "size": 15,
+   "fill": "#B0BAB8",
+   "anchor": "mm"
+  },
+  {
+   "type": "sprite",
+   "file": "icons/economy/economy_gold_coin.png",
+   "box": [
+    476,
+    716,
+    28,
+    28
+   ]
+  },
+  {
+   "type": "text",
+   "xy": [
+    508.0,
+    730
+   ],
+   "text": "2,400",
+   "font": "sans_b",
+   "size": 19,
+   "fill": "#D6A854",
+   "anchor": "lm"
+  },
+  {
+   "type": "nine_slice",
+   "file": "panels/panel_card_normal.png",
+   "box": [
+    620,
+    542,
+    160,
+    232
+   ]
+  },
+  {
+   "type": "sprite",
+   "file": "slot/slot_square_common_normal.png",
+   "box": [
+    664,
+    568,
+    72,
+    72
+   ]
+  },
+  {
+   "type": "sprite",
+   "file": "icons/materials/material_coil_of_rope.png",
+   "box": [
+    674,
+    578,
+    53,
+    53
+   ]
+  },
+  {
+   "type": "text",
+   "xy": [
+    700.0,
+    662
+   ],
+   "text": "Tarred Rope",
+   "font": "sans_b",
+   "size": 18,
+   "fill": "#E8E2D4",
+   "anchor": "mm"
+  },
+  {
+   "type": "text",
+   "xy": [
+    700.0,
+    688
+   ],
+   "text": "Crafting material",
+   "font": "sans",
+   "size": 15,
+   "fill": "#B0BAB8",
+   "anchor": "mm"
+  },
+  {
+   "type": "sprite",
+   "file": "icons/economy/economy_gold_coin.png",
+   "box": [
+    656,
+    716,
+    28,
+    28
+   ]
+  },
+  {
+   "type": "text",
+   "xy": [
+    688.0,
+    730
+   ],
+   "text": "12",
+   "font": "sans_b",
+   "size": 19,
+   "fill": "#D6A854",
+   "anchor": "lm"
+  },
+  {
+   "type": "nine_slice",
+   "file": "panels/panel_card_normal.png",
+   "box": [
+    800,
+    542,
+    160,
+    232
+   ]
+  },
+  {
+   "type": "sprite",
+   "file": "slot/slot_square_legendary_normal.png",
+   "box": [
+    844,
+    568,
+    72,
+    72
+   ]
+  },
+  {
+   "type": "sprite",
+   "file": "icons/loot/loot_small_lockbox.png",
+   "box": [
+    854,
+    578,
+    53,
+    53
+   ]
+  },
+  {
+   "type": "text",
+   "xy": [
+    880.0,
+    662
+   ],
+   "text": "Sealed Jewel Box",
+   "font": "sans_b",
+   "size": 18,
+   "fill": "#E8E2D4",
+   "anchor": "mm"
+  },
+  {
+   "type": "text",
+   "xy": [
+    880.0,
+    688
+   ],
+   "text": "Contents unknown",
+   "font": "sans",
+   "size": 15,
+   "fill": "#B0BAB8",
+   "anchor": "mm"
+  },
+  {
+   "type": "sprite",
+   "file": "icons/economy/economy_gold_coin.png",
+   "box": [
+    836,
+    716,
+    28,
+    28
+   ]
+  },
+  {
+   "type": "text",
+   "xy": [
+    868.0,
+    730
+   ],
+   "text": "5,000",
+   "font": "sans_b",
+   "size": 19,
+   "fill": "#D6A854",
+   "anchor": "lm"
+  },
+  {
+   "type": "sprite",
+   "file": "icons/navigation/nav_hourglass.png",
+   "box": [
+    264,
+    810,
+    40,
+    40
+   ]
+  },
+  {
+   "type": "text",
+   "xy": [
+    312,
+    830
+   ],
+   "text": "New stock arrives with the next tide: 04:12",
+   "font": "sans_i",
+   "size": 19,
+   "fill": "#B0BAB8",
+   "anchor": "lm"
+  },
+  {
+   "type": "sprite",
+   "file": "icon_button/icon_button_round_96_normal.png",
+   "box": [
+    792,
+    802,
+    56,
+    56
+   ]
+  },
+  {
+   "type": "sprite",
+   "file": "icon_button/icon_button_glyph_back.png",
+   "box": [
+    808,
+    818,
+    24,
+    24
+   ]
+  },
+  {
+   "type": "sprite",
+   "file": "icon_button/icon_button_round_96_normal.png",
+   "box": [
+    856,
+    802,
+    56,
+    56
+   ]
+  },
+  {
+   "type": "sprite",
+   "file": "icon_button/icon_button_glyph_back.png",
+   "box": [
+    872,
+    818,
+    24,
+    24
+   ],
+   "flip_x": true
+  },
+  {
+   "type": "nine_slice",
+   "file": "panels/panel_section_normal.png",
+   "box": [
+    1000,
+    290,
+    640,
+    484
+   ]
+  },
+  {
+   "type": "sprite",
+   "file": "slot/slot_square_rare_normal.png",
+   "box": [
+    1040,
+    330,
+    112,
+    112
+   ]
+  },
+  {
+   "type": "sprite",
+   "file": "icons/weapons/weapon_harpoon.png",
+   "box": [
+    1055,
+    345,
+    82,
+    82
+   ]
+  },
+  {
+   "type": "text",
+   "xy": [
+    1180,
+    340
+   ],
+   "text": "Whaler\u2019s Harpoon",
+   "font": "cinzel_b",
+   "size": 28,
+   "fill": "#E8E2D4",
+   "anchor": "la"
+  },
+  {
+   "type": "text",
+   "xy": [
+    1180,
+    382
+   ],
+   "text": "Rare  \u00b7  Thrown weapon",
+   "font": "sans_m",
+   "size": 19,
+   "fill": "#819FC2",
+   "anchor": "la"
+  },
+  {
+   "type": "text",
+   "xy": [
+    1180,
+    414
+   ],
+   "text": "Pins large prey in place for 2 s. Returns on its line.",
+   "font": "sans",
+   "size": 18,
+   "fill": "#B0BAB8",
+   "anchor": "la"
+  },
+  {
+   "type": "nine_slice",
+   "file": "dividers/divider_rod.png",
+   "box": [
+    1040,
+    474,
+    560,
+    20
+   ]
+  },
+  {
+   "type": "text",
+   "xy": [
+    1040,
+    520
+   ],
+   "text": "Quantity",
+   "font": "sans_m",
+   "size": 20,
+   "fill": "#B0BAB8",
+   "anchor": "lm"
+  },
+  {
+   "type": "sprite",
+   "file": "field/field_stepper_minus_normal.png",
+   "box": [
+    1160,
+    498,
+    44,
+    44
+   ]
+  },
+  {
+   "type": "nine_slice",
+   "file": "field/field_stepper_body_normal.png",
+   "box": [
+    1206,
+    498,
+    80,
+    44
+   ]
+  },
+  {
+   "type": "text",
+   "xy": [
+    1246,
+    520
+   ],
+   "text": "2",
+   "font": "sans_b",
+   "size": 22,
+   "fill": "#E8E2D4",
+   "anchor": "mm"
+  },
+  {
+   "type": "sprite",
+   "file": "field/field_stepper_plus_normal.png",
+   "box": [
+    1290,
+    498,
+    44,
+    44
+   ]
+  },
+  {
+   "type": "text",
+   "xy": [
+    1040,
+    580
+   ],
+   "text": "Total",
+   "font": "sans_m",
+   "size": 20,
+   "fill": "#B0BAB8",
+   "anchor": "lm"
+  },
+  {
+   "type": "sprite",
+   "file": "icons/economy/economy_gold_coin.png",
+   "box": [
+    1160,
+    562,
+    36,
+    36
+   ]
+  },
+  {
+   "type": "text",
+   "xy": [
+    1202,
+    580
+   ],
+   "text": "1,640",
+   "font": "sans_b",
+   "size": 26,
+   "fill": "#D6A854",
+   "anchor": "lm"
+  },
+  {
+   "type": "text",
+   "xy": [
+    1040,
+    630
+   ],
+   "text": "Your purse",
+   "font": "sans_m",
+   "size": 20,
+   "fill": "#B0BAB8",
+   "anchor": "lm"
+  },
+  {
+   "type": "sprite",
+   "file": "icons/economy/economy_gold_coin.png",
+   "box": [
+    1160,
+    612,
+    36,
+    36
+   ]
+  },
+  {
+   "type": "text",
+   "xy": [
+    1202,
+    630
+   ],
+   "text": "12,480",
+   "font": "sans_b",
+   "size": 26,
+   "fill": "#E8E2D4",
+   "anchor": "lm"
+  },
+  {
+   "type": "nine_slice",
+   "file": "button/button_secondary_compact_normal.png",
+   "box": [
+    1040,
+    670,
+    240,
+    68
+   ]
+  },
+  {
+   "type": "text",
+   "xy": [
+    1160.0,
+    705.0
+   ],
+   "text": "HAGGLE",
+   "font": "cinzel_b",
+   "size": 21,
+   "fill": "#E8E2D4",
+   "anchor": "mm"
+  },
+  {
+   "type": "nine_slice",
+   "file": "button/button_primary_compact_focus.png",
+   "box": [
+    1340,
+    670,
+    260,
+    68
+   ]
+  },
+  {
+   "type": "text",
+   "xy": [
+    1470.0,
+    705.0
+   ],
+   "text": "BUY",
+   "font": "cinzel_b",
+   "size": 21,
+   "fill": "#10242E",
+   "anchor": "mm"
+  },
+  {
+   "type": "nine_slice",
+   "file": "panels/panel_speech_left.png",
+   "box": [
+    1000,
+    814,
+    547,
+    92
+   ]
+  },
+  {
+   "type": "text",
+   "xy": [
+    1040,
+    849
+   ],
+   "text": "\u201cRope\u2019s fresh tarred, harpoons sharp. Mind the jewel box: it bites.\u201d",
+   "font": "sans_i",
+   "size": 20,
+   "fill": "#E8E2D4",
+   "anchor": "lm"
+  }
+ ]
+}

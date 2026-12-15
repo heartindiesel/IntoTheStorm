@@ -1,0 +1,159 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &6836779362594542222
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 2253580609418278746}
+  m_Layer: 0
+  m_Name: Narrow Reef Passage
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &2253580609418278746
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6836779362594542222}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 7120978333268125045}
+  - {fileID: 6083798602172139208}
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1001 &2466430369833738076
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 2253580609418278746}
+    m_Modifications:
+    - target: {fileID: 8527420496601536916, guid: 43ca8d67a24ac8641b4e3a8fbdd5f6a2, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: 8527420496601536916, guid: 43ca8d67a24ac8641b4e3a8fbdd5f6a2, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8527420496601536916, guid: 43ca8d67a24ac8641b4e3a8fbdd5f6a2, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8527420496601536916, guid: 43ca8d67a24ac8641b4e3a8fbdd5f6a2, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8527420496601536916, guid: 43ca8d67a24ac8641b4e3a8fbdd5f6a2, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8527420496601536916, guid: 43ca8d67a24ac8641b4e3a8fbdd5f6a2, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8527420496601536916, guid: 43ca8d67a24ac8641b4e3a8fbdd5f6a2, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8527420496601536916, guid: 43ca8d67a24ac8641b4e3a8fbdd5f6a2, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8527420496601536916, guid: 43ca8d67a24ac8641b4e3a8fbdd5f6a2, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8527420496601536916, guid: 43ca8d67a24ac8641b4e3a8fbdd5f6a2, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8668014770967414582, guid: 43ca8d67a24ac8641b4e3a8fbdd5f6a2, type: 3}
+      propertyPath: m_Name
+      value: Rock_3_G_Color1
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 43ca8d67a24ac8641b4e3a8fbdd5f6a2, type: 3}
+--- !u!4 &6083798602172139208 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 8527420496601536916, guid: 43ca8d67a24ac8641b4e3a8fbdd5f6a2, type: 3}
+  m_PrefabInstance: {fileID: 2466430369833738076}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &2962660623993689563
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 2253580609418278746}
+    m_Modifications:
+    - target: {fileID: 2034705248882485001, guid: 95b8046f554b39643bd06fe3f549ec40, type: 3}
+      propertyPath: m_Name
+      value: Rock_3_B_Color1
+      objectReference: {fileID: 0}
+    - target: {fileID: 5462778613707141294, guid: 95b8046f554b39643bd06fe3f549ec40, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -10
+      objectReference: {fileID: 0}
+    - target: {fileID: 5462778613707141294, guid: 95b8046f554b39643bd06fe3f549ec40, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5462778613707141294, guid: 95b8046f554b39643bd06fe3f549ec40, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5462778613707141294, guid: 95b8046f554b39643bd06fe3f549ec40, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 5462778613707141294, guid: 95b8046f554b39643bd06fe3f549ec40, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5462778613707141294, guid: 95b8046f554b39643bd06fe3f549ec40, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5462778613707141294, guid: 95b8046f554b39643bd06fe3f549ec40, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5462778613707141294, guid: 95b8046f554b39643bd06fe3f549ec40, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5462778613707141294, guid: 95b8046f554b39643bd06fe3f549ec40, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5462778613707141294, guid: 95b8046f554b39643bd06fe3f549ec40, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 95b8046f554b39643bd06fe3f549ec40, type: 3}
+--- !u!4 &7120978333268125045 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 5462778613707141294, guid: 95b8046f554b39643bd06fe3f549ec40, type: 3}
+  m_PrefabInstance: {fileID: 2962660623993689563}
+  m_PrefabAsset: {fileID: 0}

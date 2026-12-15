@@ -1,0 +1,399 @@
+{
+ "screen": "05_dialogue",
+ "title": "Dialogue",
+ "size": [
+  1920,
+  1080
+ ],
+ "scale": "1x",
+ "elements": [
+  {
+   "type": "background",
+   "file": "backgrounds/bg_ship_cabin.png",
+   "box": [
+    0,
+    0,
+    1920,
+    1080
+   ]
+  },
+  {
+   "type": "example_texture",
+   "note": "portrait stand-in behind the frame (no portrait art in the pack)",
+   "box": [
+    150,
+    754,
+    196,
+    246
+   ]
+  },
+  {
+   "type": "sprite",
+   "file": "frames/frame_portrait_tall_selected.png",
+   "box": [
+    130,
+    704,
+    236,
+    316
+   ]
+  },
+  {
+   "type": "nine_slice",
+   "file": "panels/panel_dialogue_normal.png",
+   "box": [
+    420,
+    800,
+    1400,
+    220
+   ]
+  },
+  {
+   "type": "nine_slice",
+   "file": "cards/dialogue_nametag_normal.png",
+   "box": [
+    480,
+    778,
+    260,
+    38
+   ]
+  },
+  {
+   "type": "text",
+   "xy": [
+    610,
+    797
+   ],
+   "text": "Old Inkwell",
+   "font": "cinzel_b",
+   "size": 20,
+   "fill": "#10242E",
+   "anchor": "mm"
+  },
+  {
+   "type": "text",
+   "xy": [
+    500,
+    850
+   ],
+   "text": "\u201cEight arms, eight debts, and you, little diver, are the ninth. The Spire\u2019s door opens only for the one who\ncarries the Tidecrown\u2019s pearl. Bring it to me before the next ebb, and I will show you the way down.\u201d",
+   "font": "sans",
+   "size": 29,
+   "fill": "#E8E2D4",
+   "anchor": "la"
+  },
+  {
+   "type": "sprite",
+   "file": "cards/dialogue_continue_marker.png",
+   "box": [
+    1750,
+    964,
+    24,
+    20
+   ]
+  },
+  {
+   "type": "nine_slice",
+   "file": "panels/panel_section_normal.png",
+   "box": [
+    1110,
+    320,
+    720,
+    400
+   ]
+  },
+  {
+   "type": "text",
+   "xy": [
+    1160,
+    364
+   ],
+   "text": "Respond",
+   "font": "cinzel_b",
+   "size": 24,
+   "fill": "#E8E2D4",
+   "anchor": "la"
+  },
+  {
+   "type": "nine_slice",
+   "file": "cards/dialogue_choice_selected.png",
+   "box": [
+    1160,
+    420,
+    620,
+    56
+   ]
+  },
+  {
+   "type": "text",
+   "xy": [
+    1186,
+    448
+   ],
+   "text": "1.",
+   "font": "sans_m",
+   "size": 22,
+   "fill": "#E8E2D4",
+   "anchor": "lm"
+  },
+  {
+   "type": "text",
+   "xy": [
+    1214,
+    448
+   ],
+   "text": "I will find the pearl.",
+   "font": "sans_m",
+   "size": 22,
+   "fill": "#E8E2D4",
+   "anchor": "lm"
+  },
+  {
+   "type": "nine_slice",
+   "file": "cards/dialogue_choice_normal.png",
+   "box": [
+    1160,
+    490,
+    620,
+    56
+   ]
+  },
+  {
+   "type": "text",
+   "xy": [
+    1186,
+    518
+   ],
+   "text": "2.",
+   "font": "sans_m",
+   "size": 22,
+   "fill": "#E8E2D4",
+   "anchor": "lm"
+  },
+  {
+   "type": "text",
+   "xy": [
+    1214,
+    518
+   ],
+   "text": "What lies below the Spire?",
+   "font": "sans_m",
+   "size": 22,
+   "fill": "#E8E2D4",
+   "anchor": "lm"
+  },
+  {
+   "type": "nine_slice",
+   "file": "cards/dialogue_choice_normal.png",
+   "box": [
+    1160,
+    560,
+    620,
+    56
+   ]
+  },
+  {
+   "type": "text",
+   "xy": [
+    1186,
+    588
+   ],
+   "text": "3.",
+   "font": "sans_m",
+   "size": 22,
+   "fill": "#E8E2D4",
+   "anchor": "lm"
+  },
+  {
+   "type": "text",
+   "xy": [
+    1214,
+    588
+   ],
+   "text": "Your debts are not mine.",
+   "font": "sans_m",
+   "size": 22,
+   "fill": "#E8E2D4",
+   "anchor": "lm"
+  },
+  {
+   "type": "nine_slice",
+   "file": "cards/dialogue_choice_disabled.png",
+   "box": [
+    1160,
+    630,
+    620,
+    56
+   ]
+  },
+  {
+   "type": "text",
+   "xy": [
+    1186,
+    658
+   ],
+   "text": "4.",
+   "font": "sans_m",
+   "size": 22,
+   "fill": "#8C8C8C",
+   "anchor": "lm"
+  },
+  {
+   "type": "text",
+   "xy": [
+    1214,
+    658
+   ],
+   "text": "[Lore 15] Recite the drowned oath.",
+   "font": "sans_m",
+   "size": 22,
+   "fill": "#8C8C8C",
+   "anchor": "lm"
+  },
+  {
+   "type": "sprite",
+   "file": "hud/hud_key_socket.png",
+   "box": [
+    1456,
+    76,
+    48,
+    48
+   ]
+  },
+  {
+   "type": "text",
+   "xy": [
+    1480,
+    101
+   ],
+   "text": "E",
+   "font": "sans_b",
+   "size": 18,
+   "fill": "#E8E2D4",
+   "anchor": "mm"
+  },
+  {
+   "type": "text",
+   "xy": [
+    1512,
+    100
+   ],
+   "text": "Skip",
+   "font": "sans_m",
+   "size": 19,
+   "fill": "#B0BAB8",
+   "anchor": "lm"
+  },
+  {
+   "type": "sprite",
+   "file": "hud/hud_key_socket.png",
+   "box": [
+    1596,
+    76,
+    48,
+    48
+   ]
+  },
+  {
+   "type": "text",
+   "xy": [
+    1620,
+    101
+   ],
+   "text": "L",
+   "font": "sans_b",
+   "size": 18,
+   "fill": "#E8E2D4",
+   "anchor": "mm"
+  },
+  {
+   "type": "text",
+   "xy": [
+    1652,
+    100
+   ],
+   "text": "Log",
+   "font": "sans_m",
+   "size": 19,
+   "fill": "#B0BAB8",
+   "anchor": "lm"
+  },
+  {
+   "type": "sprite",
+   "file": "hud/hud_key_socket.png",
+   "box": [
+    1736,
+    76,
+    48,
+    48
+   ]
+  },
+  {
+   "type": "text",
+   "xy": [
+    1760,
+    101
+   ],
+   "text": "H",
+   "font": "sans_b",
+   "size": 18,
+   "fill": "#E8E2D4",
+   "anchor": "mm"
+  },
+  {
+   "type": "text",
+   "xy": [
+    1792,
+    100
+   ],
+   "text": "History",
+   "font": "sans_m",
+   "size": 19,
+   "fill": "#B0BAB8",
+   "anchor": "lm"
+  },
+  {
+   "type": "nine_slice",
+   "file": "panels/panel_toast_success.png",
+   "box": [
+    60,
+    60,
+    460,
+    110
+   ]
+  },
+  {
+   "type": "sprite",
+   "file": "icons/ui/ui_quest_scroll.png",
+   "box": [
+    92,
+    87,
+    56,
+    56
+   ]
+  },
+  {
+   "type": "text",
+   "xy": [
+    164,
+    92
+   ],
+   "text": "Quest updated",
+   "font": "cinzel_b",
+   "size": 21,
+   "fill": "#E8E2D4",
+   "anchor": "la"
+  },
+  {
+   "type": "text",
+   "xy": [
+    164,
+    124
+   ],
+   "text": "The Ninth Debt",
+   "font": "sans",
+   "size": 19,
+   "fill": "#B0BAB8",
+   "anchor": "la"
+  }
+ ]
+}

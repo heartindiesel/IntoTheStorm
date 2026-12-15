@@ -1,0 +1,67 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &-1393994215524494613
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 790365291619437ca0b5e8718cdae0b4, type: 3}
+  m_Name: Effect 2
+  m_EditorClassIdentifier: Assembly-CSharp::ShipStatEffect
+  stat: 0
+  value: 15
+  percentage: 1
+--- !u!114 &-351927231231182537
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 790365291619437ca0b5e8718cdae0b4, type: 3}
+  m_Name: Effect 1
+  m_EditorClassIdentifier: Assembly-CSharp::ShipStatEffect
+  stat: 2
+  value: 30
+  percentage: 1
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fccba94faa1b8a444b9ed083abe05087, type: 3}
+  m_Name: Reckless
+  m_EditorClassIdentifier: Assembly-CSharp::UpgradeData
+  upgradeName: No Brakes
+  description: +30% thrust and +15% speed, but increases collision damage by 25%.
+  icon: {fileID: 21300000, guid: 9519b418d0cba6b46bbad6c7fdd8cbc8, type: 3}
+  weight: 0.717
+  rare: 0
+  effects:
+  - {fileID: -351927231231182537}
+  - {fileID: -1393994215524494613}
+  - {fileID: 8117125549193286144}
+--- !u!114 &8117125549193286144
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 75487dcd3909d38439407ccbcdd2c045, type: 3}
+  m_Name: Effect 3
+  m_EditorClassIdentifier: Assembly-CSharp::ShipUtilityEffect
+  stat: 2
+  value: -25

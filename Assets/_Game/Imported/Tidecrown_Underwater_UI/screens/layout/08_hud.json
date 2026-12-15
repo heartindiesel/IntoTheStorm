@@ -1,0 +1,1030 @@
+{
+ "screen": "08_hud",
+ "title": "In-game HUD",
+ "size": [
+  1920,
+  1080
+ ],
+ "scale": "1x",
+ "elements": [
+  {
+   "type": "background",
+   "file": "backgrounds/bg_underwater_ruins.png",
+   "box": [
+    0,
+    0,
+    1920,
+    1080
+   ]
+  },
+  {
+   "type": "nine_slice",
+   "file": "hud/hud_unitframe_plate.png",
+   "box": [
+    30,
+    26,
+    420,
+    120
+   ]
+  },
+  {
+   "type": "sprite",
+   "file": "frames/frame_portrait_small.png",
+   "box": [
+    48,
+    46,
+    80,
+    80
+   ]
+  },
+  {
+   "type": "sprite",
+   "file": "icons/armor/armor_brass_diving_helmet.png",
+   "box": [
+    59,
+    57,
+    58,
+    58
+   ]
+  },
+  {
+   "type": "sprite",
+   "file": "frames/badge_level_round.png",
+   "box": [
+    105,
+    101,
+    34,
+    34
+   ]
+  },
+  {
+   "type": "text",
+   "xy": [
+    122,
+    119
+   ],
+   "text": "34",
+   "font": "cinzel_b",
+   "size": 15,
+   "fill": "#E8E2D4",
+   "anchor": "mm"
+  },
+  {
+   "type": "text",
+   "xy": [
+    150,
+    50
+   ],
+   "text": "Maren Vey",
+   "font": "cinzel_b",
+   "size": 20,
+   "fill": "#E8E2D4",
+   "anchor": "la"
+  },
+  {
+   "type": "nine_slice",
+   "file": "bar/bar_frame_thick.png",
+   "box": [
+    144,
+    76,
+    280,
+    32
+   ]
+  },
+  {
+   "type": "nine_slice",
+   "file": "bar/bar_fill_health_thick.png",
+   "box": [
+    166,
+    83,
+    184,
+    18
+   ]
+  },
+  {
+   "type": "text",
+   "xy": [
+    284.0,
+    93.0
+   ],
+   "text": "1,180 / 1,512",
+   "font": "sans_m",
+   "size": 16,
+   "fill": "#E8E2D4",
+   "anchor": "mm"
+  },
+  {
+   "type": "nine_slice",
+   "file": "bar/bar_frame_thin.png",
+   "box": [
+    144,
+    108,
+    280,
+    24
+   ]
+  },
+  {
+   "type": "nine_slice",
+   "file": "bar/bar_fill_mana_thin.png",
+   "box": [
+    160,
+    114,
+    113,
+    13
+   ]
+  },
+  {
+   "type": "sprite",
+   "file": "frames/frame_ring_small.png",
+   "box": [
+    50,
+    154,
+    48,
+    48
+   ]
+  },
+  {
+   "type": "sprite",
+   "file": "icons/status/status_regeneration_leaf.png",
+   "box": [
+    56,
+    160,
+    36,
+    36
+   ]
+  },
+  {
+   "type": "sprite",
+   "file": "frames/frame_ring_small.png",
+   "box": [
+    102,
+    154,
+    48,
+    48
+   ]
+  },
+  {
+   "type": "sprite",
+   "file": "icons/status/status_shield_buff.png",
+   "box": [
+    108,
+    160,
+    36,
+    36
+   ]
+  },
+  {
+   "type": "sprite",
+   "file": "frames/frame_ring_small.png",
+   "box": [
+    154,
+    154,
+    48,
+    48
+   ]
+  },
+  {
+   "type": "sprite",
+   "file": "icons/status/status_wet_water_drop.png",
+   "box": [
+    160,
+    160,
+    36,
+    36
+   ]
+  },
+  {
+   "type": "sprite",
+   "file": "frames/frame_ring_small.png",
+   "box": [
+    206,
+    154,
+    48,
+    48
+   ]
+  },
+  {
+   "type": "sprite",
+   "file": "icons/status/status_poison_drop.png",
+   "box": [
+    212,
+    160,
+    36,
+    36
+   ]
+  },
+  {
+   "type": "text",
+   "xy": [
+    960.0,
+    34
+   ],
+   "text": "The Drowned Choir",
+   "font": "cinzel_b",
+   "size": 26,
+   "fill": "#E8E2D4",
+   "anchor": "mm"
+  },
+  {
+   "type": "nine_slice",
+   "file": "hud/hud_bossbar_frame.png",
+   "box": [
+    580,
+    54,
+    760,
+    38
+   ]
+  },
+  {
+   "type": "nine_slice",
+   "file": "hud/hud_bossbar_fill_ghost.png",
+   "box": [
+    614,
+    62,
+    491,
+    21
+   ]
+  },
+  {
+   "type": "nine_slice",
+   "file": "hud/hud_bossbar_fill.png",
+   "box": [
+    614,
+    62,
+    435,
+    21
+   ]
+  },
+  {
+   "type": "text",
+   "xy": [
+    960.0,
+    104
+   ],
+   "text": "Phase II  \u00b7  63%",
+   "font": "sans_b",
+   "size": 18,
+   "fill": "#B0BAB8",
+   "anchor": "mm"
+  },
+  {
+   "type": "sprite_crop",
+   "file": "backgrounds/bg_sea_chart.png",
+   "crop_1x": [
+    427,
+    187,
+    491,
+    491
+   ],
+   "box": [
+    1720,
+    30,
+    160,
+    160
+   ],
+   "role": "minimap fill behind the bezel"
+  },
+  {
+   "type": "sprite",
+   "file": "marker/marker_pin_quest.png",
+   "box": [
+    1817,
+    60,
+    23,
+    28
+   ]
+  },
+  {
+   "type": "sprite",
+   "file": "marker/marker_player.png",
+   "box": [
+    1779,
+    89,
+    42,
+    42
+   ]
+  },
+  {
+   "type": "sprite",
+   "file": "hud/hud_minimap_round.png",
+   "box": [
+    1720,
+    30,
+    160,
+    160
+   ]
+  },
+  {
+   "type": "nine_slice",
+   "file": "hud/hud_timer_plate.png",
+   "box": [
+    1701,
+    196,
+    198,
+    32
+   ]
+  },
+  {
+   "type": "text",
+   "xy": [
+    1800.0,
+    213
+   ],
+   "text": "Drowned Choir Ruins",
+   "font": "sans_m",
+   "size": 15,
+   "fill": "#E8E2D4",
+   "anchor": "mm"
+  },
+  {
+   "type": "sprite",
+   "file": "hud/hud_gauge_dial.png",
+   "box": [
+    1770,
+    260,
+    112,
+    112
+   ]
+  },
+  {
+   "type": "sprite",
+   "file": "hud/hud_gauge_needle.png",
+   "rotate_deg": 130,
+   "pivot": "bottom centre at dial centre"
+  },
+  {
+   "type": "sprite",
+   "file": "ornaments/ornament_rivet.png",
+   "box": [
+    1818,
+    308,
+    16,
+    16
+   ]
+  },
+  {
+   "type": "text",
+   "xy": [
+    1826.0,
+    390
+   ],
+   "text": "Depth 412 m",
+   "font": "sans_b",
+   "size": 18,
+   "fill": "#E8E2D4",
+   "anchor": "mm"
+  },
+  {
+   "type": "nine_slice",
+   "file": "hud/hud_oxygen_frame.png",
+   "box": [
+    1710,
+    260,
+    43,
+    200
+   ]
+  },
+  {
+   "type": "nine_slice",
+   "file": "hud/hud_oxygen_fill.png",
+   "box": [
+    1723,
+    340,
+    17,
+    99
+   ]
+  },
+  {
+   "type": "sprite",
+   "file": "icons/status/status_oxygen_tank.png",
+   "box": [
+    1714,
+    468,
+    36,
+    36
+   ]
+  },
+  {
+   "type": "sprite",
+   "file": "bar/bar_radial_frame_192.png",
+   "box": [
+    40,
+    830,
+    100,
+    100
+   ]
+  },
+  {
+   "type": "radial_fill",
+   "file": "bar/bar_radial_fill_stamina.png",
+   "box": [
+    40,
+    830,
+    100,
+    100
+   ],
+   "value": 0.72
+  },
+  {
+   "type": "text",
+   "xy": [
+    90,
+    881
+   ],
+   "text": "72",
+   "font": "cinzel_b",
+   "size": 20,
+   "fill": "#E8E2D4",
+   "anchor": "mm"
+  },
+  {
+   "type": "text",
+   "xy": [
+    90,
+    942
+   ],
+   "text": "Stamina",
+   "font": "sans_m",
+   "size": 16,
+   "fill": "#B0BAB8",
+   "anchor": "mm"
+  },
+  {
+   "type": "sprite",
+   "file": "bar/bar_radial_frame_192.png",
+   "box": [
+    156,
+    830,
+    100,
+    100
+   ]
+  },
+  {
+   "type": "radial_fill",
+   "file": "bar/bar_radial_fill_shield.png",
+   "box": [
+    156,
+    830,
+    100,
+    100
+   ],
+   "value": 0.35
+  },
+  {
+   "type": "text",
+   "xy": [
+    206,
+    881
+   ],
+   "text": "35",
+   "font": "cinzel_b",
+   "size": 20,
+   "fill": "#E8E2D4",
+   "anchor": "mm"
+  },
+  {
+   "type": "text",
+   "xy": [
+    206,
+    942
+   ],
+   "text": "Shield",
+   "font": "sans_m",
+   "size": 16,
+   "fill": "#B0BAB8",
+   "anchor": "mm"
+  },
+  {
+   "type": "nine_slice",
+   "file": "hud/hud_skillbar_frame.png",
+   "box": [
+    587,
+    940,
+    746,
+    120
+   ]
+  },
+  {
+   "type": "sprite",
+   "file": "slot/slot_square_common_normal.png",
+   "box": [
+    632,
+    964,
+    72,
+    72
+   ]
+  },
+  {
+   "type": "sprite",
+   "file": "icons/skills/skill_trident_strike.png",
+   "box": [
+    642,
+    974,
+    53,
+    53
+   ]
+  },
+  {
+   "type": "sprite",
+   "file": "hud/hud_key_socket.png",
+   "box": [
+    653,
+    931,
+    30,
+    30
+   ]
+  },
+  {
+   "type": "text",
+   "xy": [
+    668.0,
+    947
+   ],
+   "text": "1",
+   "font": "sans_b",
+   "size": 14,
+   "fill": "#E8E2D4",
+   "anchor": "mm"
+  },
+  {
+   "type": "sprite",
+   "file": "slot/slot_square_common_normal.png",
+   "box": [
+    714,
+    964,
+    72,
+    72
+   ]
+  },
+  {
+   "type": "sprite",
+   "file": "icons/skills/skill_rising_wave.png",
+   "box": [
+    724,
+    974,
+    53,
+    53
+   ]
+  },
+  {
+   "type": "sprite",
+   "file": "hud/hud_key_socket.png",
+   "box": [
+    735,
+    931,
+    30,
+    30
+   ]
+  },
+  {
+   "type": "text",
+   "xy": [
+    750.0,
+    947
+   ],
+   "text": "2",
+   "font": "sans_b",
+   "size": 14,
+   "fill": "#E8E2D4",
+   "anchor": "mm"
+  },
+  {
+   "type": "sprite",
+   "file": "slot/slot_square_common_selected.png",
+   "box": [
+    796,
+    964,
+    72,
+    72
+   ]
+  },
+  {
+   "type": "sprite",
+   "file": "icons/skills/skill_whirlpool.png",
+   "box": [
+    806,
+    974,
+    53,
+    53
+   ]
+  },
+  {
+   "type": "sprite",
+   "file": "hud/hud_key_socket.png",
+   "box": [
+    817,
+    931,
+    30,
+    30
+   ]
+  },
+  {
+   "type": "text",
+   "xy": [
+    832.0,
+    947
+   ],
+   "text": "3",
+   "font": "sans_b",
+   "size": 14,
+   "fill": "#E8E2D4",
+   "anchor": "mm"
+  },
+  {
+   "type": "sprite",
+   "file": "slot/slot_square_common_normal.png",
+   "box": [
+    878,
+    964,
+    72,
+    72
+   ]
+  },
+  {
+   "type": "sprite",
+   "file": "icons/skills/skill_pearl_barrier.png",
+   "box": [
+    888,
+    974,
+    53,
+    53
+   ]
+  },
+  {
+   "type": "sprite",
+   "file": "hud/hud_key_socket.png",
+   "box": [
+    899,
+    931,
+    30,
+    30
+   ]
+  },
+  {
+   "type": "text",
+   "xy": [
+    914.0,
+    947
+   ],
+   "text": "4",
+   "font": "sans_b",
+   "size": 14,
+   "fill": "#E8E2D4",
+   "anchor": "mm"
+  },
+  {
+   "type": "sprite",
+   "file": "slot/slot_square_common_normal.png",
+   "box": [
+    960,
+    964,
+    72,
+    72
+   ]
+  },
+  {
+   "type": "sprite",
+   "file": "icons/skills/skill_sonar_pulse.png",
+   "box": [
+    970,
+    974,
+    53,
+    53
+   ]
+  },
+  {
+   "type": "sprite",
+   "file": "hud/hud_key_socket.png",
+   "box": [
+    981,
+    931,
+    30,
+    30
+   ]
+  },
+  {
+   "type": "text",
+   "xy": [
+    996.0,
+    947
+   ],
+   "text": "5",
+   "font": "sans_b",
+   "size": 14,
+   "fill": "#E8E2D4",
+   "anchor": "mm"
+  },
+  {
+   "type": "sprite",
+   "file": "slot/slot_square_common_disabled.png",
+   "box": [
+    1042,
+    964,
+    72,
+    72
+   ]
+  },
+  {
+   "type": "sprite",
+   "file": "icons/skills/skill_kraken_grasp.png",
+   "box": [
+    1052,
+    974,
+    53,
+    53
+   ]
+  },
+  {
+   "type": "text",
+   "xy": [
+    1078.0,
+    1002
+   ],
+   "text": "4",
+   "font": "cinzel_b",
+   "size": 26,
+   "fill": "#E8E2D4",
+   "anchor": "mm"
+  },
+  {
+   "type": "sprite",
+   "file": "hud/hud_key_socket.png",
+   "box": [
+    1063,
+    931,
+    30,
+    30
+   ]
+  },
+  {
+   "type": "text",
+   "xy": [
+    1078.0,
+    947
+   ],
+   "text": "6",
+   "font": "sans_b",
+   "size": 14,
+   "fill": "#E8E2D4",
+   "anchor": "mm"
+  },
+  {
+   "type": "sprite",
+   "file": "slot/slot_square_common_normal.png",
+   "box": [
+    1124,
+    964,
+    72,
+    72
+   ]
+  },
+  {
+   "type": "sprite",
+   "file": "icons/skills/skill_tidal_heal_hands.png",
+   "box": [
+    1134,
+    974,
+    53,
+    53
+   ]
+  },
+  {
+   "type": "sprite",
+   "file": "hud/hud_key_socket.png",
+   "box": [
+    1145,
+    931,
+    30,
+    30
+   ]
+  },
+  {
+   "type": "text",
+   "xy": [
+    1160.0,
+    947
+   ],
+   "text": "7",
+   "font": "sans_b",
+   "size": 14,
+   "fill": "#E8E2D4",
+   "anchor": "mm"
+  },
+  {
+   "type": "sprite",
+   "file": "slot/slot_square_common_normal.png",
+   "box": [
+    1206,
+    964,
+    72,
+    72
+   ]
+  },
+  {
+   "type": "sprite",
+   "file": "icons/skills/skill_ink_cloud.png",
+   "box": [
+    1216,
+    974,
+    53,
+    53
+   ]
+  },
+  {
+   "type": "sprite",
+   "file": "hud/hud_key_socket.png",
+   "box": [
+    1227,
+    931,
+    30,
+    30
+   ]
+  },
+  {
+   "type": "text",
+   "xy": [
+    1242.0,
+    947
+   ],
+   "text": "8",
+   "font": "sans_b",
+   "size": 14,
+   "fill": "#E8E2D4",
+   "anchor": "mm"
+  },
+  {
+   "type": "nine_slice",
+   "file": "bar/bar_frame_thin.png",
+   "box": [
+    607,
+    902,
+    706,
+    24
+   ]
+  },
+  {
+   "type": "nine_slice",
+   "file": "bar/bar_fill_xp_thin.png",
+   "box": [
+    623,
+    908,
+    417,
+    13
+   ]
+  },
+  {
+   "type": "nine_slice",
+   "file": "panels/panel_tracker_normal.png",
+   "box": [
+    1500,
+    560,
+    380,
+    200
+   ]
+  },
+  {
+   "type": "text",
+   "xy": [
+    1524,
+    582
+   ],
+   "text": "The Ninth Debt",
+   "font": "cinzel_b",
+   "size": 20,
+   "fill": "#C4A068",
+   "anchor": "la"
+  },
+  {
+   "type": "sprite",
+   "file": "marker/marker_overlay_done.png",
+   "box": [
+    1526,
+    620,
+    24,
+    24
+   ]
+  },
+  {
+   "type": "text",
+   "xy": [
+    1560,
+    632
+   ],
+   "text": "Speak with Old Inkwell",
+   "font": "sans",
+   "size": 19,
+   "fill": "#B0BAB8",
+   "anchor": "lm"
+  },
+  {
+   "type": "sprite",
+   "file": "marker/marker_overlay_done.png",
+   "box": [
+    1526,
+    656,
+    24,
+    24
+   ]
+  },
+  {
+   "type": "text",
+   "xy": [
+    1560,
+    668
+   ],
+   "text": "Search the Gilded Gull",
+   "font": "sans",
+   "size": 19,
+   "fill": "#B0BAB8",
+   "anchor": "lm"
+  },
+  {
+   "type": "sprite",
+   "file": "ornaments/ornament_bezel_empty.png",
+   "box": [
+    1526,
+    692,
+    24,
+    24
+   ]
+  },
+  {
+   "type": "text",
+   "xy": [
+    1560,
+    704
+   ],
+   "text": "Search the Amberline",
+   "font": "sans",
+   "size": 19,
+   "fill": "#E8E2D4",
+   "anchor": "lm"
+  },
+  {
+   "type": "text",
+   "xy": [
+    1524,
+    728
+   ],
+   "text": "Distance 240 m  NE",
+   "font": "sans_i",
+   "size": 17,
+   "fill": "#84969C",
+   "anchor": "lm"
+  },
+  {
+   "type": "nine_slice",
+   "file": "panels/panel_toast_normal.png",
+   "box": [
+    30,
+    300,
+    380,
+    96
+   ]
+  },
+  {
+   "type": "sprite",
+   "file": "icons/loot/loot_pearl.png",
+   "box": [
+    56,
+    324,
+    48,
+    48
+   ]
+  },
+  {
+   "type": "text",
+   "xy": [
+    118,
+    326
+   ],
+   "text": "Pearl x3 collected",
+   "font": "sans_b",
+   "size": 20,
+   "fill": "#E8E2D4",
+   "anchor": "la"
+  },
+  {
+   "type": "text",
+   "xy": [
+    118,
+    356
+   ],
+   "text": "Added to your satchel",
+   "font": "sans",
+   "size": 17,
+   "fill": "#B0BAB8",
+   "anchor": "la"
+  },
+  {
+   "type": "sprite",
+   "file": "cursor/cursor_target.png",
+   "box": [
+    964,
+    544,
+    32,
+    32
+   ]
+  }
+ ]
+}

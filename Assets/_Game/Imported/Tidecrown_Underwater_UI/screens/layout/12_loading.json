@@ -1,0 +1,185 @@
+{
+ "screen": "12_loading",
+ "title": "Loading",
+ "size": [
+  1920,
+  1080
+ ],
+ "scale": "1x",
+ "elements": [
+  {
+   "type": "background",
+   "file": "backgrounds/bg_slate.png",
+   "box": [
+    0,
+    0,
+    1920,
+    1080
+   ]
+  },
+  {
+   "type": "scrim",
+   "box": [
+    520,
+    296,
+    880,
+    158
+   ],
+   "alpha": 205,
+   "note": "code-rendered soft scrim, not a pack sprite"
+  },
+  {
+   "type": "scrim",
+   "box": [
+    720,
+    912,
+    480,
+    54
+   ],
+   "alpha": 205,
+   "note": "code-rendered soft scrim, not a pack sprite"
+  },
+  {
+   "type": "sprite",
+   "file": "ornaments/ornament_titlecap_medium.png",
+   "box": [
+    896,
+    230,
+    128,
+    67
+   ]
+  },
+  {
+   "type": "text",
+   "xy": [
+    960.0,
+    360
+   ],
+   "text": "The Lower Markets",
+   "font": "cinzel_k",
+   "size": 64,
+   "fill": "#E8E2D4",
+   "anchor": "mm"
+  },
+  {
+   "type": "text",
+   "xy": [
+    960.0,
+    420
+   ],
+   "text": "Chapter III  \u00b7  The Ninth Debt",
+   "font": "cinzel",
+   "size": 28,
+   "fill": "#C4A068",
+   "anchor": "mm"
+  },
+  {
+   "type": "sprite",
+   "file": "dividers/divider_gem.png",
+   "box": [
+    799,
+    452,
+    322,
+    40
+   ]
+  },
+  {
+   "type": "nine_slice",
+   "file": "panels/panel_tooltip_nacre.png",
+   "box": [
+    520,
+    600,
+    880,
+    130
+   ]
+  },
+  {
+   "type": "sprite",
+   "file": "icons/ui/ui_information_i_medallion.png",
+   "box": [
+    552,
+    637,
+    56,
+    56
+   ]
+  },
+  {
+   "type": "text",
+   "xy": [
+    630.0,
+    630
+   ],
+   "text": "Diver\u2019s tip",
+   "font": "cinzel_b",
+   "size": 22,
+   "fill": "#10242E",
+   "anchor": "la"
+  },
+  {
+   "type": "text",
+   "xy": [
+    630.0,
+    664
+   ],
+   "text": "Oxygen refills faster near air pockets. Use Hold Breath before a long descent.",
+   "font": "sans",
+   "size": 21,
+   "fill": "#3C3226",
+   "anchor": "la"
+  },
+  {
+   "type": "nine_slice",
+   "file": "bar/bar_frame_thick.png",
+   "box": [
+    560,
+    880,
+    800,
+    32
+   ]
+  },
+  {
+   "type": "nine_slice",
+   "file": "bar/bar_fill_oxygen_thick.png",
+   "box": [
+    582,
+    887,
+    514,
+    18
+   ]
+  },
+  {
+   "type": "text",
+   "xy": [
+    960.0,
+    940
+   ],
+   "text": "Charting currents...  68%",
+   "font": "sans_m",
+   "size": 21,
+   "fill": "#B0BAB8",
+   "anchor": "mm"
+  },
+  {
+   "type": "sprite",
+   "file": "loading/loading_wheel_00.png",
+   "box": [
+    1768,
+    928,
+    64,
+    64
+   ]
+  },
+  {
+   "type": "text",
+   "xy": [
+    1730,
+    960
+   ],
+   "text": "Saving",
+   "font": "sans_i",
+   "size": 20,
+   "fill": "#B0BAB8",
+   "anchor": "rm"
+  }
+ ]
+}

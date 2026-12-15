@@ -1,0 +1,52 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fccba94faa1b8a444b9ed083abe05087, type: 3}
+  m_Name: Nitro
+  m_EditorClassIdentifier: Assembly-CSharp::UpgradeData
+  upgradeName: Full Throttle
+  description: +25% thrust and +15% maximum speed.
+  icon: {fileID: 21300000, guid: f59daae510a86b04684e514b9979c6f5, type: 3}
+  weight: 1.009
+  rare: 0
+  effects:
+  - {fileID: 2855421750898246289}
+  - {fileID: 3128665684915519335}
+--- !u!114 &2855421750898246289
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 790365291619437ca0b5e8718cdae0b4, type: 3}
+  m_Name: Effect 1
+  m_EditorClassIdentifier: Assembly-CSharp::ShipStatEffect
+  stat: 2
+  value: 25
+  percentage: 1
+--- !u!114 &3128665684915519335
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 790365291619437ca0b5e8718cdae0b4, type: 3}
+  m_Name: Effect 2
+  m_EditorClassIdentifier: Assembly-CSharp::ShipStatEffect
+  stat: 0
+  value: 15
+  percentage: 1

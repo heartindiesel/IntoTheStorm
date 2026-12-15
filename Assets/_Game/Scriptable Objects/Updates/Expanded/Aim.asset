@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &-3973203639456197194
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c37004e67e1449c458a95938b1fcc2c9, type: 3}
+  m_Name: Effect 1
+  m_EditorClassIdentifier: Assembly-CSharp::CannonStatEffect
+  stat: 4
+  value: 35
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fccba94faa1b8a444b9ed083abe05087, type: 3}
+  m_Name: Aim
+  m_EditorClassIdentifier: Assembly-CSharp::UpgradeData
+  upgradeName: Quick Hands
+  description: +35% cannon aiming speed.
+  icon: {fileID: 21300000, guid: 58dcb3f32e20c66419a1112d1f49b5c3, type: 3}
+  weight: 1.02
+  rare: 0
+  effects:
+  - {fileID: -3973203639456197194}

@@ -1,0 +1,1367 @@
+{
+ "screen": "02_inventory",
+ "title": "Inventory",
+ "size": [
+  1920,
+  1080
+ ],
+ "scale": "1x",
+ "elements": [
+  {
+   "type": "background",
+   "file": "backgrounds/bg_wood.png",
+   "box": [
+    0,
+    0,
+    1920,
+    1080
+   ]
+  },
+  {
+   "type": "nine_slice",
+   "file": "panels/panel_window_grand.png",
+   "box": [
+    300,
+    110,
+    900,
+    860
+   ]
+  },
+  {
+   "type": "sprite",
+   "file": "ornaments/ornament_titlecap_large.png",
+   "box": [
+    670,
+    60,
+    160,
+    78
+   ]
+  },
+  {
+   "type": "text",
+   "xy": [
+    750.0,
+    184
+   ],
+   "text": "Inventory",
+   "font": "cinzel_b",
+   "size": 34,
+   "fill": "#E8E2D4",
+   "anchor": "mm"
+  },
+  {
+   "type": "nine_slice",
+   "file": "dividers/divider_curl.png",
+   "box": [
+    520,
+    208,
+    460,
+    29
+   ]
+  },
+  {
+   "type": "nine_slice",
+   "file": "tab/tab_top_selected.png",
+   "box": [
+    380,
+    238,
+    172,
+    46
+   ]
+  },
+  {
+   "type": "text",
+   "xy": [
+    466,
+    262
+   ],
+   "text": "Items",
+   "font": "cinzel_b",
+   "size": 19,
+   "fill": "#59D6C8",
+   "anchor": "mm"
+  },
+  {
+   "type": "nine_slice",
+   "file": "tab/tab_top_normal.png",
+   "box": [
+    560,
+    238,
+    172,
+    46
+   ]
+  },
+  {
+   "type": "text",
+   "xy": [
+    646,
+    262
+   ],
+   "text": "Gear",
+   "font": "cinzel_b",
+   "size": 19,
+   "fill": "#E8E2D4",
+   "anchor": "mm"
+  },
+  {
+   "type": "nine_slice",
+   "file": "tab/tab_top_normal.png",
+   "box": [
+    740,
+    238,
+    172,
+    46
+   ]
+  },
+  {
+   "type": "text",
+   "xy": [
+    826,
+    262
+   ],
+   "text": "Quest",
+   "font": "cinzel_b",
+   "size": 19,
+   "fill": "#E8E2D4",
+   "anchor": "mm"
+  },
+  {
+   "type": "nine_slice",
+   "file": "tab/tab_top_normal.png",
+   "box": [
+    920,
+    238,
+    172,
+    46
+   ]
+  },
+  {
+   "type": "text",
+   "xy": [
+    1006,
+    262
+   ],
+   "text": "Materials",
+   "font": "cinzel_b",
+   "size": 19,
+   "fill": "#E8E2D4",
+   "anchor": "mm"
+  },
+  {
+   "type": "nine_slice",
+   "file": "panels/panel_well_normal.png",
+   "box": [
+    364,
+    284,
+    772,
+    520
+   ]
+  },
+  {
+   "type": "sprite",
+   "file": "slot/slot_square_rare_normal.png",
+   "box": [
+    396,
+    314,
+    72,
+    72
+   ]
+  },
+  {
+   "type": "sprite",
+   "file": "icons/loot/loot_pearl.png",
+   "box": [
+    406,
+    324,
+    53,
+    53
+   ]
+  },
+  {
+   "type": "sprite",
+   "file": "marker/marker_badge_count_round.png",
+   "box": [
+    451,
+    369,
+    22,
+    22
+   ]
+  },
+  {
+   "type": "text",
+   "xy": [
+    462,
+    381
+   ],
+   "text": "3",
+   "font": "sans_b",
+   "size": 14,
+   "fill": "#E8E2D4",
+   "anchor": "mm"
+  },
+  {
+   "type": "sprite",
+   "file": "slot/slot_square_uncommon_normal.png",
+   "box": [
+    484,
+    314,
+    72,
+    72
+   ]
+  },
+  {
+   "type": "sprite",
+   "file": "icons/navigation/nav_compass.png",
+   "box": [
+    494,
+    324,
+    53,
+    53
+   ]
+  },
+  {
+   "type": "sprite",
+   "file": "slot/slot_square_common_normal.png",
+   "box": [
+    572,
+    314,
+    72,
+    72
+   ]
+  },
+  {
+   "type": "sprite",
+   "file": "icons/loot/loot_brass_key.png",
+   "box": [
+    582,
+    324,
+    53,
+    53
+   ]
+  },
+  {
+   "type": "sprite",
+   "file": "slot/slot_square_common_normal.png",
+   "box": [
+    660,
+    314,
+    72,
+    72
+   ]
+  },
+  {
+   "type": "sprite",
+   "file": "icons/loot/loot_conch_shell.png",
+   "box": [
+    670,
+    324,
+    53,
+    53
+   ]
+  },
+  {
+   "type": "sprite",
+   "file": "marker/marker_badge_count_round.png",
+   "box": [
+    715,
+    369,
+    22,
+    22
+   ]
+  },
+  {
+   "type": "text",
+   "xy": [
+    726,
+    381
+   ],
+   "text": "2",
+   "font": "sans_b",
+   "size": 14,
+   "fill": "#E8E2D4",
+   "anchor": "mm"
+  },
+  {
+   "type": "sprite",
+   "file": "slot/slot_square_common_normal.png",
+   "box": [
+    748,
+    314,
+    72,
+    72
+   ]
+  },
+  {
+   "type": "sprite",
+   "file": "icons/consumables/consumable_red_health_potion.png",
+   "box": [
+    758,
+    324,
+    53,
+    53
+   ]
+  },
+  {
+   "type": "nine_slice",
+   "file": "marker/marker_badge_count_pill.png",
+   "box": [
+    799,
+    370,
+    30,
+    20
+   ]
+  },
+  {
+   "type": "text",
+   "xy": [
+    814,
+    381
+   ],
+   "text": "12",
+   "font": "sans_b",
+   "size": 14,
+   "fill": "#E8E2D4",
+   "anchor": "mm"
+  },
+  {
+   "type": "sprite",
+   "file": "slot/slot_square_uncommon_normal.png",
+   "box": [
+    836,
+    314,
+    72,
+    72
+   ]
+  },
+  {
+   "type": "sprite",
+   "file": "icons/consumables/consumable_deep_blue_mana_potion.png",
+   "box": [
+    846,
+    324,
+    53,
+    53
+   ]
+  },
+  {
+   "type": "sprite",
+   "file": "marker/marker_badge_count_round.png",
+   "box": [
+    891,
+    369,
+    22,
+    22
+   ]
+  },
+  {
+   "type": "text",
+   "xy": [
+    902,
+    381
+   ],
+   "text": "5",
+   "font": "sans_b",
+   "size": 14,
+   "fill": "#E8E2D4",
+   "anchor": "mm"
+  },
+  {
+   "type": "sprite",
+   "file": "slot/slot_square_epic_normal.png",
+   "box": [
+    924,
+    314,
+    72,
+    72
+   ]
+  },
+  {
+   "type": "sprite",
+   "file": "icons/loot/loot_golden_chalice.png",
+   "box": [
+    934,
+    324,
+    53,
+    53
+   ]
+  },
+  {
+   "type": "sprite",
+   "file": "slot/slot_square_legendary_selected.png",
+   "box": [
+    1012,
+    314,
+    72,
+    72
+   ]
+  },
+  {
+   "type": "sprite",
+   "file": "icons/weapons/weapon_trident.png",
+   "box": [
+    1022,
+    324,
+    53,
+    53
+   ]
+  },
+  {
+   "type": "sprite",
+   "file": "slot/slot_square_rare_normal.png",
+   "box": [
+    396,
+    410,
+    72,
+    72
+   ]
+  },
+  {
+   "type": "sprite",
+   "file": "icons/loot/loot_torn_treasure_map_with_an_x.png",
+   "box": [
+    406,
+    420,
+    53,
+    53
+   ]
+  },
+  {
+   "type": "sprite",
+   "file": "slot/slot_square_common_normal.png",
+   "box": [
+    484,
+    410,
+    72,
+    72
+   ]
+  },
+  {
+   "type": "sprite",
+   "file": "icons/materials/material_coil_of_rope.png",
+   "box": [
+    494,
+    420,
+    53,
+    53
+   ]
+  },
+  {
+   "type": "sprite",
+   "file": "marker/marker_badge_count_round.png",
+   "box": [
+    539,
+    465,
+    22,
+    22
+   ]
+  },
+  {
+   "type": "text",
+   "xy": [
+    550,
+    477
+   ],
+   "text": "8",
+   "font": "sans_b",
+   "size": 14,
+   "fill": "#E8E2D4",
+   "anchor": "mm"
+  },
+  {
+   "type": "sprite",
+   "file": "slot/slot_square_mythic_hover.png",
+   "box": [
+    572,
+    410,
+    72,
+    72
+   ]
+  },
+  {
+   "type": "sprite",
+   "file": "icons/loot/loot_pearl_tiara.png",
+   "box": [
+    582,
+    420,
+    53,
+    53
+   ]
+  },
+  {
+   "type": "sprite",
+   "file": "slot/slot_square_common_normal.png",
+   "box": [
+    660,
+    410,
+    72,
+    72
+   ]
+  },
+  {
+   "type": "sprite",
+   "file": "icons/consumables/consumable_grilled_fish.png",
+   "box": [
+    670,
+    420,
+    53,
+    53
+   ]
+  },
+  {
+   "type": "sprite",
+   "file": "marker/marker_badge_count_round.png",
+   "box": [
+    715,
+    465,
+    22,
+    22
+   ]
+  },
+  {
+   "type": "text",
+   "xy": [
+    726,
+    477
+   ],
+   "text": "4",
+   "font": "sans_b",
+   "size": 14,
+   "fill": "#E8E2D4",
+   "anchor": "mm"
+  },
+  {
+   "type": "sprite",
+   "file": "slot/slot_square_rare_normal.png",
+   "box": [
+    748,
+    410,
+    72,
+    72
+   ]
+  },
+  {
+   "type": "sprite",
+   "file": "icons/materials/material_aqua_crystal.png",
+   "box": [
+    758,
+    420,
+    53,
+    53
+   ]
+  },
+  {
+   "type": "sprite",
+   "file": "marker/marker_badge_count_round.png",
+   "box": [
+    803,
+    465,
+    22,
+    22
+   ]
+  },
+  {
+   "type": "text",
+   "xy": [
+    814,
+    477
+   ],
+   "text": "6",
+   "font": "sans_b",
+   "size": 14,
+   "fill": "#E8E2D4",
+   "anchor": "mm"
+  },
+  {
+   "type": "sprite",
+   "file": "slot/slot_square_uncommon_normal.png",
+   "box": [
+    836,
+    410,
+    72,
+    72
+   ]
+  },
+  {
+   "type": "sprite",
+   "file": "icons/loot/loot_message_bottle.png",
+   "box": [
+    846,
+    420,
+    53,
+    53
+   ]
+  },
+  {
+   "type": "sprite",
+   "file": "slot/slot_square_epic_normal.png",
+   "box": [
+    924,
+    410,
+    72,
+    72
+   ]
+  },
+  {
+   "type": "sprite",
+   "file": "icons/economy/economy_pearl_currency_string.png",
+   "box": [
+    934,
+    420,
+    53,
+    53
+   ]
+  },
+  {
+   "type": "sprite",
+   "file": "slot/slot_square_rare_normal.png",
+   "box": [
+    1012,
+    410,
+    72,
+    72
+   ]
+  },
+  {
+   "type": "sprite",
+   "file": "icons/armor/armor_brass_diving_helmet.png",
+   "box": [
+    1022,
+    420,
+    53,
+    53
+   ]
+  },
+  {
+   "type": "sprite",
+   "file": "slot/slot_square_common_normal.png",
+   "box": [
+    396,
+    506,
+    72,
+    72
+   ]
+  },
+  {
+   "type": "sprite",
+   "file": "icons/materials/material_brass_gear_cog.png",
+   "box": [
+    406,
+    516,
+    53,
+    53
+   ]
+  },
+  {
+   "type": "nine_slice",
+   "file": "marker/marker_badge_count_pill.png",
+   "box": [
+    447,
+    562,
+    30,
+    20
+   ]
+  },
+  {
+   "type": "text",
+   "xy": [
+    462,
+    573
+   ],
+   "text": "14",
+   "font": "sans_b",
+   "size": 14,
+   "fill": "#E8E2D4",
+   "anchor": "mm"
+  },
+  {
+   "type": "sprite",
+   "file": "slot/slot_square_uncommon_normal.png",
+   "box": [
+    484,
+    506,
+    72,
+    72
+   ]
+  },
+  {
+   "type": "sprite",
+   "file": "icons/consumables/consumable_spell_scroll.png",
+   "box": [
+    494,
+    516,
+    53,
+    53
+   ]
+  },
+  {
+   "type": "sprite",
+   "file": "marker/marker_badge_count_round.png",
+   "box": [
+    539,
+    561,
+    22,
+    22
+   ]
+  },
+  {
+   "type": "text",
+   "xy": [
+    550,
+    573
+   ],
+   "text": "2",
+   "font": "sans_b",
+   "size": 14,
+   "fill": "#E8E2D4",
+   "anchor": "mm"
+  },
+  {
+   "type": "sprite",
+   "file": "slot/slot_square_common_normal.png",
+   "box": [
+    572,
+    506,
+    72,
+    72
+   ]
+  },
+  {
+   "type": "sprite",
+   "file": "slot/slot_square_common_normal.png",
+   "box": [
+    660,
+    506,
+    72,
+    72
+   ]
+  },
+  {
+   "type": "sprite",
+   "file": "slot/slot_square_common_normal.png",
+   "box": [
+    748,
+    506,
+    72,
+    72
+   ]
+  },
+  {
+   "type": "sprite",
+   "file": "slot/slot_square_common_normal.png",
+   "box": [
+    836,
+    506,
+    72,
+    72
+   ]
+  },
+  {
+   "type": "sprite",
+   "file": "slot/slot_square_common_normal.png",
+   "box": [
+    924,
+    506,
+    72,
+    72
+   ]
+  },
+  {
+   "type": "sprite",
+   "file": "slot/slot_square_common_normal.png",
+   "box": [
+    1012,
+    506,
+    72,
+    72
+   ]
+  },
+  {
+   "type": "sprite",
+   "file": "slot/slot_square_common_normal.png",
+   "box": [
+    396,
+    602,
+    72,
+    72
+   ]
+  },
+  {
+   "type": "sprite",
+   "file": "slot/slot_square_common_normal.png",
+   "box": [
+    484,
+    602,
+    72,
+    72
+   ]
+  },
+  {
+   "type": "sprite",
+   "file": "slot/slot_square_common_normal.png",
+   "box": [
+    572,
+    602,
+    72,
+    72
+   ]
+  },
+  {
+   "type": "sprite",
+   "file": "slot/slot_square_common_normal.png",
+   "box": [
+    660,
+    602,
+    72,
+    72
+   ]
+  },
+  {
+   "type": "sprite",
+   "file": "slot/slot_square_common_normal.png",
+   "box": [
+    748,
+    602,
+    72,
+    72
+   ]
+  },
+  {
+   "type": "sprite",
+   "file": "slot/slot_square_common_normal.png",
+   "box": [
+    836,
+    602,
+    72,
+    72
+   ]
+  },
+  {
+   "type": "sprite",
+   "file": "slot/slot_square_common_normal.png",
+   "box": [
+    924,
+    602,
+    72,
+    72
+   ]
+  },
+  {
+   "type": "sprite",
+   "file": "slot/slot_square_common_normal.png",
+   "box": [
+    1012,
+    602,
+    72,
+    72
+   ]
+  },
+  {
+   "type": "sprite",
+   "file": "slot/slot_square_common_normal.png",
+   "box": [
+    396,
+    698,
+    72,
+    72
+   ]
+  },
+  {
+   "type": "sprite",
+   "file": "slot/slot_square_common_normal.png",
+   "box": [
+    484,
+    698,
+    72,
+    72
+   ]
+  },
+  {
+   "type": "sprite",
+   "file": "slot/slot_square_common_normal.png",
+   "box": [
+    572,
+    698,
+    72,
+    72
+   ]
+  },
+  {
+   "type": "sprite",
+   "file": "slot/slot_square_common_normal.png",
+   "box": [
+    660,
+    698,
+    72,
+    72
+   ]
+  },
+  {
+   "type": "sprite",
+   "file": "slot/slot_square_common_disabled.png",
+   "box": [
+    748,
+    698,
+    72,
+    72
+   ]
+  },
+  {
+   "type": "sprite",
+   "file": "marker/marker_overlay_locked.png",
+   "box": [
+    768,
+    718,
+    32,
+    32
+   ]
+  },
+  {
+   "type": "sprite",
+   "file": "slot/slot_square_common_disabled.png",
+   "box": [
+    836,
+    698,
+    72,
+    72
+   ]
+  },
+  {
+   "type": "sprite",
+   "file": "marker/marker_overlay_locked.png",
+   "box": [
+    856,
+    718,
+    32,
+    32
+   ]
+  },
+  {
+   "type": "sprite",
+   "file": "slot/slot_square_common_disabled.png",
+   "box": [
+    924,
+    698,
+    72,
+    72
+   ]
+  },
+  {
+   "type": "sprite",
+   "file": "marker/marker_overlay_locked.png",
+   "box": [
+    944,
+    718,
+    32,
+    32
+   ]
+  },
+  {
+   "type": "sprite",
+   "file": "slot/slot_square_common_disabled.png",
+   "box": [
+    1012,
+    698,
+    72,
+    72
+   ]
+  },
+  {
+   "type": "sprite",
+   "file": "marker/marker_overlay_locked.png",
+   "box": [
+    1032,
+    718,
+    32,
+    32
+   ]
+  },
+  {
+   "type": "nine_slice",
+   "file": "scrollbar/scrollbar_track_v.png",
+   "box": [
+    1098,
+    306,
+    22,
+    476
+   ]
+  },
+  {
+   "type": "nine_slice",
+   "file": "scrollbar/scrollbar_thumb_v_normal.png",
+   "box": [
+    1098,
+    324,
+    22,
+    160
+   ]
+  },
+  {
+   "type": "sprite",
+   "file": "icons/economy/economy_gold_coin.png",
+   "box": [
+    370,
+    828,
+    44,
+    44
+   ]
+  },
+  {
+   "type": "text",
+   "xy": [
+    422,
+    850
+   ],
+   "text": "12,480",
+   "font": "sans_b",
+   "size": 24,
+   "fill": "#D6A854",
+   "anchor": "lm"
+  },
+  {
+   "type": "sprite",
+   "file": "icons/economy/economy_shell_coin.png",
+   "box": [
+    540,
+    828,
+    44,
+    44
+   ]
+  },
+  {
+   "type": "text",
+   "xy": [
+    592,
+    850
+   ],
+   "text": "315",
+   "font": "sans_b",
+   "size": 24,
+   "fill": "#E8E2D4",
+   "anchor": "lm"
+  },
+  {
+   "type": "text",
+   "xy": [
+    392,
+    900
+   ],
+   "text": "Capacity 18 / 36",
+   "font": "sans",
+   "size": 18,
+   "fill": "#B0BAB8",
+   "anchor": "lm"
+  },
+  {
+   "type": "nine_slice",
+   "file": "bar/bar_frame_thin.png",
+   "box": [
+    514,
+    888,
+    186,
+    24
+   ]
+  },
+  {
+   "type": "nine_slice",
+   "file": "bar/bar_fill_xp_thin.png",
+   "box": [
+    530,
+    894,
+    76,
+    13
+   ]
+  },
+  {
+   "type": "nine_slice",
+   "file": "button/button_secondary_compact_normal.png",
+   "box": [
+    730,
+    832,
+    180,
+    68
+   ]
+  },
+  {
+   "type": "text",
+   "xy": [
+    820.0,
+    867.0
+   ],
+   "text": "DROP",
+   "font": "cinzel_b",
+   "size": 21,
+   "fill": "#E8E2D4",
+   "anchor": "mm"
+  },
+  {
+   "type": "nine_slice",
+   "file": "button/button_primary_compact_normal.png",
+   "box": [
+    920,
+    832,
+    200,
+    68
+   ]
+  },
+  {
+   "type": "text",
+   "xy": [
+    1020.0,
+    867.0
+   ],
+   "text": "EQUIP",
+   "font": "cinzel_b",
+   "size": 21,
+   "fill": "#10242E",
+   "anchor": "mm"
+  },
+  {
+   "type": "nine_slice",
+   "file": "panels/panel_window_standard.png",
+   "box": [
+    1240,
+    190,
+    420,
+    640
+   ]
+  },
+  {
+   "type": "sprite",
+   "file": "slot/slot_square_legendary_normal.png",
+   "box": [
+    1402,
+    260,
+    96,
+    96
+   ]
+  },
+  {
+   "type": "sprite",
+   "file": "icons/weapons/weapon_trident.png",
+   "box": [
+    1414,
+    272,
+    71,
+    71
+   ]
+  },
+  {
+   "type": "text",
+   "xy": [
+    1450.0,
+    390
+   ],
+   "text": "Trident of the Reach",
+   "font": "cinzel_b",
+   "size": 26,
+   "fill": "#E8E2D4",
+   "anchor": "mm"
+  },
+  {
+   "type": "text",
+   "xy": [
+    1450.0,
+    422
+   ],
+   "text": "Legendary  \u00b7  Two-handed spear",
+   "font": "sans_m",
+   "size": 19,
+   "fill": "#C88650",
+   "anchor": "mm"
+  },
+  {
+   "type": "nine_slice",
+   "file": "dividers/divider_double.png",
+   "box": [
+    1300,
+    448,
+    300,
+    15
+   ]
+  },
+  {
+   "type": "text",
+   "xy": [
+    1310,
+    480
+   ],
+   "text": "Damage",
+   "font": "sans",
+   "size": 20,
+   "fill": "#B0BAB8",
+   "anchor": "la"
+  },
+  {
+   "type": "text",
+   "xy": [
+    1590,
+    480
+   ],
+   "text": "48 - 62",
+   "font": "sans_b",
+   "size": 20,
+   "fill": "#E8E2D4",
+   "anchor": "ra"
+  },
+  {
+   "type": "text",
+   "xy": [
+    1310,
+    514
+   ],
+   "text": "Reach",
+   "font": "sans",
+   "size": 20,
+   "fill": "#B0BAB8",
+   "anchor": "la"
+  },
+  {
+   "type": "text",
+   "xy": [
+    1590,
+    514
+   ],
+   "text": "Long",
+   "font": "sans_b",
+   "size": 20,
+   "fill": "#E8E2D4",
+   "anchor": "ra"
+  },
+  {
+   "type": "text",
+   "xy": [
+    1310,
+    548
+   ],
+   "text": "Pressure resist",
+   "font": "sans",
+   "size": 20,
+   "fill": "#B0BAB8",
+   "anchor": "la"
+  },
+  {
+   "type": "text",
+   "xy": [
+    1590,
+    548
+   ],
+   "text": "+12%",
+   "font": "sans_b",
+   "size": 20,
+   "fill": "#E8E2D4",
+   "anchor": "ra"
+  },
+  {
+   "type": "text",
+   "xy": [
+    1310,
+    582
+   ],
+   "text": "Durability",
+   "font": "sans",
+   "size": 20,
+   "fill": "#B0BAB8",
+   "anchor": "la"
+  },
+  {
+   "type": "text",
+   "xy": [
+    1590,
+    582
+   ],
+   "text": "88 / 100",
+   "font": "sans_b",
+   "size": 20,
+   "fill": "#E8E2D4",
+   "anchor": "ra"
+  },
+  {
+   "type": "nine_slice",
+   "file": "panels/panel_well_nacre.png",
+   "box": [
+    1290,
+    630,
+    320,
+    96
+   ]
+  },
+  {
+   "type": "text",
+   "xy": [
+    1314,
+    650
+   ],
+   "text": "Forged for the first Tide-King. The tines\nstill hum when the moon pulls the sea.",
+   "font": "sans_i",
+   "size": 19,
+   "fill": "#342C22",
+   "anchor": "la"
+  },
+  {
+   "type": "nine_slice",
+   "file": "button/button_secondary_wide_normal.png",
+   "box": [
+    1300,
+    734,
+    300,
+    68
+   ]
+  },
+  {
+   "type": "text",
+   "xy": [
+    1450.0,
+    769.0
+   ],
+   "text": "COMPARE",
+   "font": "cinzel_b",
+   "size": 21,
+   "fill": "#E8E2D4",
+   "anchor": "mm"
+  },
+  {
+   "type": "nine_slice",
+   "file": "panels/panel_tooltip_normal.png",
+   "box": [
+    642,
+    490,
+    230,
+    76
+   ]
+  },
+  {
+   "type": "text",
+   "xy": [
+    660,
+    504
+   ],
+   "text": "Pearl Tiara",
+   "font": "sans_b",
+   "size": 20,
+   "fill": "#E8E2D4",
+   "anchor": "la"
+  },
+  {
+   "type": "text",
+   "xy": [
+    660,
+    532
+   ],
+   "text": "Mythic  \u00b7  Headwear",
+   "font": "sans",
+   "size": 17,
+   "fill": "#B0BAB8",
+   "anchor": "la"
+  },
+  {
+   "type": "sprite",
+   "file": "cursor/cursor_hand.png",
+   "box": [
+    612,
+    450,
+    32,
+    32
+   ]
+  }
+ ]
+}

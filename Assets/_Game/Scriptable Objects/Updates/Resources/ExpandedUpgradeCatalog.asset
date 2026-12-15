@@ -1,0 +1,3678 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &-9187522858738490608
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fccba94faa1b8a444b9ed083abe05087, type: 3}
+  m_Name: Tide Anchor
+  m_EditorClassIdentifier: Assembly-CSharp::UpgradeData
+  upgradeName: Tide Anchor
+  description: 'Center of mass -0.23 m
+
+    Capsize damage -26%
+
+    Incoming damage
+    -8%'
+  icon: {fileID: 21300000, guid: 416e2f19468ea174d805fdc1a776ea02, type: 3}
+  weight: 0.492
+  rare: 1
+  effects:
+  - {fileID: 8918287898920528904}
+  - {fileID: 5205848536518683060}
+  - {fileID: -1527506352700985320}
+--- !u!114 &-8931194297385462735
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 75487dcd3909d38439407ccbcdd2c045, type: 3}
+  m_Name: Overtuned Engine - Collision damage
+  m_EditorClassIdentifier: Assembly-CSharp::ShipUtilityEffect
+  stat: 2
+  value: -12
+--- !u!114 &-8856135369054899357
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 75487dcd3909d38439407ccbcdd2c045, type: 3}
+  m_Name: Stormbreaker - Capsize damage
+  m_EditorClassIdentifier: Assembly-CSharp::ShipUtilityEffect
+  stat: 3
+  value: 18
+--- !u!114 &-8673920037016309480
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 790365291619437ca0b5e8718cdae0b4, type: 3}
+  m_Name: Greased Rudder - Turning force
+  m_EditorClassIdentifier: Assembly-CSharp::ShipStatEffect
+  stat: 3
+  value: 10
+  percentage: 1
+--- !u!114 &-8567229743306501074
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fccba94faa1b8a444b9ed083abe05087, type: 3}
+  m_Name: Oakum Caulking
+  m_EditorClassIdentifier: Assembly-CSharp::UpgradeData
+  upgradeName: Oakum Caulking
+  description: Capsize damage -10%
+  icon: {fileID: 21300000, guid: 1bfef190cd5d50440a48b9f667883550, type: 3}
+  weight: 0.902
+  rare: 0
+  effects:
+  - {fileID: -4778083008689790338}
+--- !u!114 &-8487084522231118797
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 75487dcd3909d38439407ccbcdd2c045, type: 3}
+  m_Name: Copper Keel - Center of mass
+  m_EditorClassIdentifier: Assembly-CSharp::ShipUtilityEffect
+  stat: 4
+  value: 0.1
+--- !u!114 &-8455142566667709028
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 790365291619437ca0b5e8718cdae0b4, type: 3}
+  m_Name: Reverse Rigging - Reverse speed
+  m_EditorClassIdentifier: Assembly-CSharp::ShipStatEffect
+  stat: 1
+  value: 14
+  percentage: 1
+--- !u!114 &-8425054697658998126
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 75487dcd3909d38439407ccbcdd2c045, type: 3}
+  m_Name: Chain Fender - Collision damage
+  m_EditorClassIdentifier: Assembly-CSharp::ShipUtilityEffect
+  stat: 2
+  value: 12
+--- !u!114 &-8414675595284661084
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fccba94faa1b8a444b9ed083abe05087, type: 3}
+  m_Name: First Rate
+  m_EditorClassIdentifier: Assembly-CSharp::UpgradeData
+  upgradeName: First Rate
+  description: 'Max hull +21 HP
+
+    Turning force +16%
+
+    Cannon damage +18%'
+  icon: {fileID: 21300000, guid: 0aa599dfcd9d8344aa3d9bed2dc5f815, type: 3}
+  weight: 0.254
+  rare: 1
+  effects:
+  - {fileID: 7527859248786718782}
+  - {fileID: 7637629377889759414}
+  - {fileID: 6266288637328248675}
+--- !u!114 &-8233867209762711953
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fccba94faa1b8a444b9ed083abe05087, type: 3}
+  m_Name: Calibrated Sights
+  m_EditorClassIdentifier: Assembly-CSharp::UpgradeData
+  upgradeName: Calibrated Sights
+  description: 'Aim speed +9%
+
+    Critical chance +3 pp'
+  icon: {fileID: 21300000, guid: 58dcb3f32e20c66419a1112d1f49b5c3, type: 3}
+  weight: 0.682
+  rare: 0
+  effects:
+  - {fileID: -6484290811203351379}
+  - {fileID: 4870744544076710596}
+--- !u!114 &-8232116559105137713
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fccba94faa1b8a444b9ed083abe05087, type: 3}
+  m_Name: Reverse Rigging
+  m_EditorClassIdentifier: Assembly-CSharp::UpgradeData
+  upgradeName: Reverse Rigging
+  description: Reverse speed +14%
+  icon: {fileID: 21300000, guid: 02b7d0dff0455e747839517f09957023, type: 3}
+  weight: 0.882
+  rare: 0
+  effects:
+  - {fileID: -8455142566667709028}
+--- !u!114 &-7988500095670780400
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c37004e67e1449c458a95938b1fcc2c9, type: 3}
+  m_Name: Salvager's Volley - Cannon damage
+  m_EditorClassIdentifier: Assembly-CSharp::CannonStatEffect
+  stat: 0
+  value: 16
+--- !u!114 &-7912911253329962866
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 790365291619437ca0b5e8718cdae0b4, type: 3}
+  m_Name: Stormbreaker - Max speed
+  m_EditorClassIdentifier: Assembly-CSharp::ShipStatEffect
+  stat: 0
+  value: 16
+  percentage: 1
+--- !u!114 &-7700126888637514522
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 790365291619437ca0b5e8718cdae0b4, type: 3}
+  m_Name: Shallow Draft - Max speed
+  m_EditorClassIdentifier: Assembly-CSharp::ShipStatEffect
+  stat: 0
+  value: 7
+  percentage: 1
+--- !u!114 &-7696669865132674303
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c37004e67e1449c458a95938b1fcc2c9, type: 3}
+  m_Name: Cleared Deck - Aim speed
+  m_EditorClassIdentifier: Assembly-CSharp::CannonStatEffect
+  stat: 4
+  value: 9
+--- !u!114 &-7608080865367868538
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c37004e67e1449c458a95938b1fcc2c9, type: 3}
+  m_Name: Corsair's Gambit - Life steal
+  m_EditorClassIdentifier: Assembly-CSharp::CannonStatEffect
+  stat: 6
+  value: 8
+--- !u!114 &-7600687029059787899
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 75487dcd3909d38439407ccbcdd2c045, type: 3}
+  m_Name: Compartment Seals - Capsize damage
+  m_EditorClassIdentifier: Assembly-CSharp::ShipUtilityEffect
+  stat: 3
+  value: 16
+--- !u!114 &-7443818924981375667
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c37004e67e1449c458a95938b1fcc2c9, type: 3}
+  m_Name: Thunder Rack - Reload time
+  m_EditorClassIdentifier: Assembly-CSharp::CannonStatEffect
+  stat: 1
+  value: -23
+--- !u!114 &-7404627378777442234
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c37004e67e1449c458a95938b1fcc2c9, type: 3}
+  m_Name: Balanced Charge - Cannon damage
+  m_EditorClassIdentifier: Assembly-CSharp::CannonStatEffect
+  stat: 0
+  value: 10
+--- !u!114 &-7383868263020166298
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 790365291619437ca0b5e8718cdae0b4, type: 3}
+  m_Name: Hurricane Rudder - Engine thrust
+  m_EditorClassIdentifier: Assembly-CSharp::ShipStatEffect
+  stat: 2
+  value: 18
+  percentage: 1
+--- !u!114 &-7260929916521818531
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 790365291619437ca0b5e8718cdae0b4, type: 3}
+  m_Name: Rescue Flare - Reverse speed
+  m_EditorClassIdentifier: Assembly-CSharp::ShipStatEffect
+  stat: 1
+  value: 15
+  percentage: 1
+--- !u!114 &-7250490230740431203
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c37004e67e1449c458a95938b1fcc2c9, type: 3}
+  m_Name: Saltwater Surgeon - Life steal
+  m_EditorClassIdentifier: Assembly-CSharp::CannonStatEffect
+  stat: 6
+  value: 3
+--- !u!114 &-7203206000552210551
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fccba94faa1b8a444b9ed083abe05087, type: 3}
+  m_Name: Harbor Pilot
+  m_EditorClassIdentifier: Assembly-CSharp::UpgradeData
+  upgradeName: Harbor Pilot
+  description: 'Reverse speed +12%
+
+    Turning force +8%'
+  icon: {fileID: 21300000, guid: 02b7d0dff0455e747839517f09957023, type: 3}
+  weight: 0.762
+  rare: 0
+  effects:
+  - {fileID: 5627331641009289864}
+  - {fileID: -2288023438797943299}
+--- !u!114 &-7081562858114360470
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c37004e67e1449c458a95938b1fcc2c9, type: 3}
+  m_Name: Gun Drill - Reload time
+  m_EditorClassIdentifier: Assembly-CSharp::CannonStatEffect
+  stat: 1
+  value: -8
+--- !u!114 &-7031155696334311608
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 790365291619437ca0b5e8718cdae0b4, type: 3}
+  m_Name: Overtuned Engine - Engine thrust
+  m_EditorClassIdentifier: Assembly-CSharp::ShipStatEffect
+  stat: 2
+  value: 35
+  percentage: 1
+--- !u!114 &-6945597062871309040
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b30b0be5f3dd4e40a64e73aad804872f, type: 3}
+  m_Name: Rescue Flare - Repair
+  m_EditorClassIdentifier: Assembly-CSharp::HealthEffect
+  effectType: 1
+  value: 40
+  healDifference: 1
+--- !u!114 &-6907959676544290464
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c37004e67e1449c458a95938b1fcc2c9, type: 3}
+  m_Name: Hard Cast Shot - Shot speed
+  m_EditorClassIdentifier: Assembly-CSharp::CannonStatEffect
+  stat: 2
+  value: 14
+--- !u!114 &-6878935937316001970
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 75487dcd3909d38439407ccbcdd2c045, type: 3}
+  m_Name: Low Cargo Hold - Collision damage
+  m_EditorClassIdentifier: Assembly-CSharp::ShipUtilityEffect
+  stat: 2
+  value: 8
+--- !u!114 &-6830912586676502692
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fccba94faa1b8a444b9ed083abe05087, type: 3}
+  m_Name: Hurricane Rudder
+  m_EditorClassIdentifier: Assembly-CSharp::UpgradeData
+  upgradeName: Hurricane Rudder
+  description: 'Turning force +24%
+
+    Engine thrust +18%
+
+    Capsize damage -15%'
+  icon: {fileID: 21300000, guid: 02b7d0dff0455e747839517f09957023, type: 3}
+  weight: 0.38
+  rare: 1
+  effects:
+  - {fileID: -5335302930539863919}
+  - {fileID: -7383868263020166298}
+  - {fileID: 2766807870855889348}
+--- !u!114 &-6698352537989265927
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c37004e67e1449c458a95938b1fcc2c9, type: 3}
+  m_Name: Quick Fuses - Reload time
+  m_EditorClassIdentifier: Assembly-CSharp::CannonStatEffect
+  stat: 1
+  value: -7
+--- !u!114 &-6614025335952903870
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fccba94faa1b8a444b9ed083abe05087, type: 3}
+  m_Name: Maelstrom Rig
+  m_EditorClassIdentifier: Assembly-CSharp::UpgradeData
+  upgradeName: Maelstrom Rig
+  description: 'Turning force +21%
+
+    Reverse speed +23%
+
+    Center of mass -0.12
+    m'
+  icon: {fileID: 21300000, guid: 02b7d0dff0455e747839517f09957023, type: 3}
+  weight: 0.408
+  rare: 1
+  effects:
+  - {fileID: 478017660101475669}
+  - {fileID: -5574464981322193186}
+  - {fileID: 7651707199831278538}
+--- !u!114 &-6590087340159588691
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fccba94faa1b8a444b9ed083abe05087, type: 3}
+  m_Name: Marked Rounds
+  m_EditorClassIdentifier: Assembly-CSharp::UpgradeData
+  upgradeName: Marked Rounds
+  description: 'Shot speed +12%
+
+    Critical chance +3 pp'
+  icon: {fileID: 21300000, guid: 0aa4340ec0a184d40a7914bb21639f8f, type: 3}
+  weight: 0.674
+  rare: 0
+  effects:
+  - {fileID: -3799052003461660791}
+  - {fileID: 5052454900523285792}
+--- !u!114 &-6509987830394350307
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c37004e67e1449c458a95938b1fcc2c9, type: 3}
+  m_Name: Corsair's Cut - Life steal
+  m_EditorClassIdentifier: Assembly-CSharp::CannonStatEffect
+  stat: 6
+  value: 4
+--- !u!114 &-6484290811203351379
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c37004e67e1449c458a95938b1fcc2c9, type: 3}
+  m_Name: Calibrated Sights - Aim speed
+  m_EditorClassIdentifier: Assembly-CSharp::CannonStatEffect
+  stat: 4
+  value: 9
+--- !u!114 &-6387143594528985027
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fccba94faa1b8a444b9ed083abe05087, type: 3}
+  m_Name: Storm Surgeon
+  m_EditorClassIdentifier: Assembly-CSharp::UpgradeData
+  upgradeName: Storm Surgeon
+  description: 'Hull regeneration +0.42 HP/s
+
+    Max hull +18 HP
+
+    Life steal
+    +5 pp'
+  icon: {fileID: 21300000, guid: 3b67ada97c0235b45ad0c0e3365a4ad0, type: 3}
+  weight: 0.436
+  rare: 1
+  effects:
+  - {fileID: -1791094267130730659}
+  - {fileID: 1420031012995234807}
+  - {fileID: -2254383085662016729}
+--- !u!114 &-6225537620229033952
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fccba94faa1b8a444b9ed083abe05087, type: 3}
+  m_Name: Carpenter's Tools
+  m_EditorClassIdentifier: Assembly-CSharp::UpgradeData
+  upgradeName: Carpenter's Tools
+  description: 'Repair +12 HP
+
+    Hull regeneration +0.15 HP/s'
+  icon: {fileID: 21300000, guid: b14609f4b03c3ae4386cb2dae07da8da, type: 3}
+  weight: 0.81
+  rare: 0
+  effects:
+  - {fileID: -4734280860478462993}
+  - {fileID: 5647924104606218396}
+--- !u!114 &-6134022167120017885
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fccba94faa1b8a444b9ed083abe05087, type: 3}
+  m_Name: Trade Winds
+  m_EditorClassIdentifier: Assembly-CSharp::UpgradeData
+  upgradeName: Trade Winds
+  description: 'Max speed +19%
+
+    Engine thrust +19%
+
+    Reverse speed +16%'
+  icon: {fileID: 21300000, guid: 710f83368c83a6147a796c3235f4cf37, type: 3}
+  weight: 0.394
+  rare: 1
+  effects:
+  - {fileID: 4448931599063251483}
+  - {fileID: 4786545481407980491}
+  - {fileID: 2539095007823378887}
+--- !u!114 &-6099286823684426914
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c37004e67e1449c458a95938b1fcc2c9, type: 3}
+  m_Name: Coastal Siege - Cannon damage
+  m_EditorClassIdentifier: Assembly-CSharp::CannonStatEffect
+  stat: 0
+  value: 17
+--- !u!114 &-6068170815895858495
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 75487dcd3909d38439407ccbcdd2c045, type: 3}
+  m_Name: Trim Officer - Center of mass
+  m_EditorClassIdentifier: Assembly-CSharp::ShipUtilityEffect
+  stat: 4
+  value: 0.08
+--- !u!114 &-6040274521471490256
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 75487dcd3909d38439407ccbcdd2c045, type: 3}
+  m_Name: Iron Leviathan - Collision damage
+  m_EditorClassIdentifier: Assembly-CSharp::ShipUtilityEffect
+  stat: 2
+  value: 15
+--- !u!114 &-6018972412582089429
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 75487dcd3909d38439407ccbcdd2c045, type: 3}
+  m_Name: Storm Canvas - Capsize damage
+  m_EditorClassIdentifier: Assembly-CSharp::ShipUtilityEffect
+  stat: 3
+  value: 9
+--- !u!114 &-5990418856674789880
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fccba94faa1b8a444b9ed083abe05087, type: 3}
+  m_Name: Salvager's Volley
+  m_EditorClassIdentifier: Assembly-CSharp::UpgradeData
+  upgradeName: Salvager's Volley
+  description: 'Life steal +9 pp
+
+    Cannon damage +16%
+
+    Hull regeneration +0.24
+    HP/s'
+  icon: {fileID: 21300000, guid: e48432e9c564b284ca51b563abd0a12d, type: 3}
+  weight: 0.296
+  rare: 1
+  effects:
+  - {fileID: 3743017917968424167}
+  - {fileID: -7988500095670780400}
+  - {fileID: -4572139805105707226}
+--- !u!114 &-5890912682867408589
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c37004e67e1449c458a95938b1fcc2c9, type: 3}
+  m_Name: Packed Canister - Cannon damage
+  m_EditorClassIdentifier: Assembly-CSharp::CannonStatEffect
+  stat: 0
+  value: 9
+--- !u!114 &-5867547217147418111
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b30b0be5f3dd4e40a64e73aad804872f, type: 3}
+  m_Name: Dockside Refit - Repair
+  m_EditorClassIdentifier: Assembly-CSharp::HealthEffect
+  effectType: 1
+  value: 14
+  healDifference: 1
+--- !u!114 &-5795486621528473768
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fccba94faa1b8a444b9ed083abe05087, type: 3}
+  m_Name: Trimmed Jib
+  m_EditorClassIdentifier: Assembly-CSharp::UpgradeData
+  upgradeName: Trimmed Jib
+  description: Max speed +8%
+  icon: {fileID: 21300000, guid: 710f83368c83a6147a796c3235f4cf37, type: 3}
+  weight: 0.886
+  rare: 0
+  effects:
+  - {fileID: 4938386242953979657}
+--- !u!114 &-5667767424747713855
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 790365291619437ca0b5e8718cdae0b4, type: 3}
+  m_Name: Clean Burner - Engine thrust
+  m_EditorClassIdentifier: Assembly-CSharp::ShipStatEffect
+  stat: 2
+  value: 14
+  percentage: 1
+--- !u!114 &-5632529689114258935
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b30b0be5f3dd4e40a64e73aad804872f, type: 3}
+  m_Name: Dockside Refit - Max hull
+  m_EditorClassIdentifier: Assembly-CSharp::HealthEffect
+  effectType: 0
+  value: 9
+  healDifference: 1
+--- !u!114 &-5574464981322193186
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 790365291619437ca0b5e8718cdae0b4, type: 3}
+  m_Name: Maelstrom Rig - Reverse speed
+  m_EditorClassIdentifier: Assembly-CSharp::ShipStatEffect
+  stat: 1
+  value: 23
+  percentage: 1
+--- !u!114 &-5561477026613260532
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 790365291619437ca0b5e8718cdae0b4, type: 3}
+  m_Name: Counter Thrust - Reverse speed
+  m_EditorClassIdentifier: Assembly-CSharp::ShipStatEffect
+  stat: 1
+  value: 15
+  percentage: 1
+--- !u!114 &-5451970154081197986
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 790365291619437ca0b5e8718cdae0b4, type: 3}
+  m_Name: Tight Formation - Turning force
+  m_EditorClassIdentifier: Assembly-CSharp::ShipStatEffect
+  stat: 3
+  value: 9
+  percentage: 1
+--- !u!114 &-5335302930539863919
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 790365291619437ca0b5e8718cdae0b4, type: 3}
+  m_Name: Hurricane Rudder - Turning force
+  m_EditorClassIdentifier: Assembly-CSharp::ShipStatEffect
+  stat: 3
+  value: 24
+  percentage: 1
+--- !u!114 &-5278726506242353714
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fccba94faa1b8a444b9ed083abe05087, type: 3}
+  m_Name: Spare Timbers
+  m_EditorClassIdentifier: Assembly-CSharp::UpgradeData
+  upgradeName: Spare Timbers
+  description: Repair +18 HP
+  icon: {fileID: 21300000, guid: b14609f4b03c3ae4386cb2dae07da8da, type: 3}
+  weight: 0.898
+  rare: 0
+  effects:
+  - {fileID: -1613952326044652771}
+--- !u!114 &-5086496576428196128
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 790365291619437ca0b5e8718cdae0b4, type: 3}
+  m_Name: Quick Tack - Engine thrust
+  m_EditorClassIdentifier: Assembly-CSharp::ShipStatEffect
+  stat: 2
+  value: 9
+  percentage: 1
+--- !u!114 &-4889904173272901557
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 75487dcd3909d38439407ccbcdd2c045, type: 3}
+  m_Name: Dry Bilge - Capsize damage
+  m_EditorClassIdentifier: Assembly-CSharp::ShipUtilityEffect
+  stat: 3
+  value: 13
+--- !u!114 &-4865978772851935914
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 75487dcd3909d38439407ccbcdd2c045, type: 3}
+  m_Name: Rescue Flare - Capsize damage
+  m_EditorClassIdentifier: Assembly-CSharp::ShipUtilityEffect
+  stat: 3
+  value: 20
+--- !u!114 &-4831367475974945394
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fccba94faa1b8a444b9ed083abe05087, type: 3}
+  m_Name: Iron Leviathan
+  m_EditorClassIdentifier: Assembly-CSharp::UpgradeData
+  upgradeName: Iron Leviathan
+  description: 'Max hull +26 HP
+
+    Incoming damage -13%
+
+    Collision damage -15%'
+  icon: {fileID: 21300000, guid: 0aa599dfcd9d8344aa3d9bed2dc5f815, type: 3}
+  weight: 0.506
+  rare: 1
+  effects:
+  - {fileID: 193740337778036231}
+  - {fileID: 8031756855877764909}
+  - {fileID: -6040274521471490256}
+--- !u!114 &-4778083008689790338
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 75487dcd3909d38439407ccbcdd2c045, type: 3}
+  m_Name: Oakum Caulking - Capsize damage
+  m_EditorClassIdentifier: Assembly-CSharp::ShipUtilityEffect
+  stat: 3
+  value: 10
+--- !u!114 &-4734280860478462993
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b30b0be5f3dd4e40a64e73aad804872f, type: 3}
+  m_Name: Carpenter's Tools - Repair
+  m_EditorClassIdentifier: Assembly-CSharp::HealthEffect
+  effectType: 1
+  value: 12
+  healDifference: 1
+--- !u!114 &-4702885939796754822
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c37004e67e1449c458a95938b1fcc2c9, type: 3}
+  m_Name: Thunder Rack - Blast radius
+  m_EditorClassIdentifier: Assembly-CSharp::CannonStatEffect
+  stat: 3
+  value: 14
+--- !u!114 &-4656399030192981293
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c37004e67e1449c458a95938b1fcc2c9, type: 3}
+  m_Name: Black Powder Reserve - Critical chance
+  m_EditorClassIdentifier: Assembly-CSharp::CannonStatEffect
+  stat: 5
+  value: 5
+--- !u!114 &-4636131851148501192
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fccba94faa1b8a444b9ed083abe05087, type: 3}
+  m_Name: Ironwake
+  m_EditorClassIdentifier: Assembly-CSharp::UpgradeData
+  upgradeName: Ironwake
+  description: 'Incoming damage -16%
+
+    Collision damage -18%
+
+    Turning force
+    +12%'
+  icon: {fileID: 21300000, guid: 0aa599dfcd9d8344aa3d9bed2dc5f815, type: 3}
+  weight: 0.422
+  rare: 1
+  effects:
+  - {fileID: 6019904027942085412}
+  - {fileID: 5653877701821331709}
+  - {fileID: 1386853166674541192}
+--- !u!114 &-4572139805105707226
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 75487dcd3909d38439407ccbcdd2c045, type: 3}
+  m_Name: Salvager's Volley - Hull regeneration
+  m_EditorClassIdentifier: Assembly-CSharp::ShipUtilityEffect
+  stat: 1
+  value: 0.24
+--- !u!114 &-4483755453355843367
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fccba94faa1b8a444b9ed083abe05087, type: 3}
+  m_Name: Braced Stem
+  m_EditorClassIdentifier: Assembly-CSharp::UpgradeData
+  upgradeName: Braced Stem
+  description: 'Collision damage -17%
+
+    Max hull +8 HP'
+  icon: {fileID: 21300000, guid: 416e2f19468ea174d805fdc1a776ea02, type: 3}
+  weight: 0.786
+  rare: 0
+  effects:
+  - {fileID: 4321759441646343820}
+  - {fileID: 8245946595440392582}
+--- !u!114 &-4200827960869154881
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c37004e67e1449c458a95938b1fcc2c9, type: 3}
+  m_Name: Spare Rammers - Reload time
+  m_EditorClassIdentifier: Assembly-CSharp::CannonStatEffect
+  stat: 1
+  value: -11
+--- !u!114 &-4145410484667254541
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fccba94faa1b8a444b9ed083abe05087, type: 3}
+  m_Name: Weatherproof Deck
+  m_EditorClassIdentifier: Assembly-CSharp::UpgradeData
+  upgradeName: Weatherproof Deck
+  description: 'Capsize damage -14%
+
+    Max hull +8 HP'
+  icon: {fileID: 21300000, guid: 1bfef190cd5d50440a48b9f667883550, type: 3}
+  weight: 0.834
+  rare: 0
+  effects:
+  - {fileID: 7977641081079207349}
+  - {fileID: -1918515193015571229}
+--- !u!114 &-4074797671488500343
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fccba94faa1b8a444b9ed083abe05087, type: 3}
+  m_Name: Boarding Practice
+  m_EditorClassIdentifier: Assembly-CSharp::UpgradeData
+  upgradeName: Boarding Practice
+  description: 'Life steal +3 pp
+
+    Reload time -7%'
+  icon: {fileID: 21300000, guid: e48432e9c564b284ca51b563abd0a12d, type: 3}
+  weight: 0.642
+  rare: 0
+  effects:
+  - {fileID: 703159475746615535}
+  - {fileID: 3727811257009042516}
+--- !u!114 &-3869682321260110424
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c37004e67e1449c458a95938b1fcc2c9, type: 3}
+  m_Name: Fine Grain Powder - Cannon damage
+  m_EditorClassIdentifier: Assembly-CSharp::CannonStatEffect
+  stat: 0
+  value: 13
+--- !u!114 &-3857891810073964774
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c37004e67e1449c458a95938b1fcc2c9, type: 3}
+  m_Name: Quick Fuses - Blast radius
+  m_EditorClassIdentifier: Assembly-CSharp::CannonStatEffect
+  stat: 3
+  value: 10
+--- !u!114 &-3851393352283911439
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fccba94faa1b8a444b9ed083abe05087, type: 3}
+  m_Name: Crosswind Rig
+  m_EditorClassIdentifier: Assembly-CSharp::UpgradeData
+  upgradeName: Crosswind Rig
+  description: 'Max speed +7%
+
+    Turning force +7%'
+  icon: {fileID: 21300000, guid: 710f83368c83a6147a796c3235f4cf37, type: 3}
+  weight: 0.77
+  rare: 0
+  effects:
+  - {fileID: 3679426313994823947}
+  - {fileID: 6208257953415907967}
+--- !u!114 &-3821971895289422996
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 790365291619437ca0b5e8718cdae0b4, type: 3}
+  m_Name: Clipped Sails - Engine thrust
+  m_EditorClassIdentifier: Assembly-CSharp::ShipStatEffect
+  stat: 2
+  value: 9
+  percentage: 1
+--- !u!114 &-3799052003461660791
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c37004e67e1449c458a95938b1fcc2c9, type: 3}
+  m_Name: Marked Rounds - Shot speed
+  m_EditorClassIdentifier: Assembly-CSharp::CannonStatEffect
+  stat: 2
+  value: 12
+--- !u!114 &-3791746340233435113
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 75487dcd3909d38439407ccbcdd2c045, type: 3}
+  m_Name: Second Wind - Hull regeneration
+  m_EditorClassIdentifier: Assembly-CSharp::ShipUtilityEffect
+  stat: 1
+  value: 0.36
+--- !u!114 &-3788256739825778776
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c37004e67e1449c458a95938b1fcc2c9, type: 3}
+  m_Name: Hunter's Sights - Aim speed
+  m_EditorClassIdentifier: Assembly-CSharp::CannonStatEffect
+  stat: 4
+  value: 11
+--- !u!114 &-3781082839068009891
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fccba94faa1b8a444b9ed083abe05087, type: 3}
+  m_Name: Saltwater Surgeon
+  m_EditorClassIdentifier: Assembly-CSharp::UpgradeData
+  upgradeName: Saltwater Surgeon
+  description: 'Repair +13 HP
+
+    Life steal +3 pp'
+  icon: {fileID: 21300000, guid: b14609f4b03c3ae4386cb2dae07da8da, type: 3}
+  weight: 0.618
+  rare: 0
+  effects:
+  - {fileID: -891149816898500983}
+  - {fileID: -7250490230740431203}
+--- !u!114 &-3682971727723753976
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c37004e67e1449c458a95938b1fcc2c9, type: 3}
+  m_Name: Heavy Breech - Shot speed
+  m_EditorClassIdentifier: Assembly-CSharp::CannonStatEffect
+  stat: 2
+  value: 8
+--- !u!114 &-3476401982839383245
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 75487dcd3909d38439407ccbcdd2c045, type: 3}
+  m_Name: Salvage Crew - Hull regeneration
+  m_EditorClassIdentifier: Assembly-CSharp::ShipUtilityEffect
+  stat: 1
+  value: 0.18
+--- !u!114 &-3204591076925158242
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 790365291619437ca0b5e8718cdae0b4, type: 3}
+  m_Name: Quick Tack - Turning force
+  m_EditorClassIdentifier: Assembly-CSharp::ShipStatEffect
+  stat: 3
+  value: 8
+  percentage: 1
+--- !u!114 &-3185010907633323110
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c37004e67e1449c458a95938b1fcc2c9, type: 3}
+  m_Name: Coastal Siege - Shot speed
+  m_EditorClassIdentifier: Assembly-CSharp::CannonStatEffect
+  stat: 2
+  value: 18
+--- !u!114 &-3163448577570900432
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fccba94faa1b8a444b9ed083abe05087, type: 3}
+  m_Name: Compartment Seals
+  m_EditorClassIdentifier: Assembly-CSharp::UpgradeData
+  upgradeName: Compartment Seals
+  description: 'Capsize damage -16%
+
+    Incoming damage -5%'
+  icon: {fileID: 21300000, guid: 1bfef190cd5d50440a48b9f667883550, type: 3}
+  weight: 0.794
+  rare: 0
+  effects:
+  - {fileID: -7600687029059787899}
+  - {fileID: 364095929122868117}
+--- !u!114 &-2806495489321655492
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 790365291619437ca0b5e8718cdae0b4, type: 3}
+  m_Name: Counter Thrust - Engine thrust
+  m_EditorClassIdentifier: Assembly-CSharp::ShipStatEffect
+  stat: 2
+  value: 8
+  percentage: 1
+--- !u!114 &-2784265756658411589
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 75487dcd3909d38439407ccbcdd2c045, type: 3}
+  m_Name: Bow Guards - Collision damage
+  m_EditorClassIdentifier: Assembly-CSharp::ShipUtilityEffect
+  stat: 2
+  value: 15
+--- !u!114 &-2720484011350806847
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c37004e67e1449c458a95938b1fcc2c9, type: 3}
+  m_Name: Black Powder Reserve - Cannon damage
+  m_EditorClassIdentifier: Assembly-CSharp::CannonStatEffect
+  stat: 0
+  value: 24
+--- !u!114 &-2419095215030229887
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c37004e67e1449c458a95938b1fcc2c9, type: 3}
+  m_Name: Kraken's Broadside - Blast radius
+  m_EditorClassIdentifier: Assembly-CSharp::CannonStatEffect
+  stat: 3
+  value: 23
+--- !u!114 &-2288023438797943299
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 790365291619437ca0b5e8718cdae0b4, type: 3}
+  m_Name: Harbor Pilot - Turning force
+  m_EditorClassIdentifier: Assembly-CSharp::ShipStatEffect
+  stat: 3
+  value: 8
+  percentage: 1
+--- !u!114 &-2254383085662016729
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c37004e67e1449c458a95938b1fcc2c9, type: 3}
+  m_Name: Storm Surgeon - Life steal
+  m_EditorClassIdentifier: Assembly-CSharp::CannonStatEffect
+  stat: 6
+  value: 5
+--- !u!114 &-2236295476810939827
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c37004e67e1449c458a95938b1fcc2c9, type: 3}
+  m_Name: Heavy Breech - Blast radius
+  m_EditorClassIdentifier: Assembly-CSharp::CannonStatEffect
+  stat: 3
+  value: 13
+--- !u!114 &-1918515193015571229
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b30b0be5f3dd4e40a64e73aad804872f, type: 3}
+  m_Name: Weatherproof Deck - Max hull
+  m_EditorClassIdentifier: Assembly-CSharp::HealthEffect
+  effectType: 0
+  value: 8
+  healDifference: 1
+--- !u!114 &-1796758340430880079
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 75487dcd3909d38439407ccbcdd2c045, type: 3}
+  m_Name: Corsair's Gambit - Incoming damage
+  m_EditorClassIdentifier: Assembly-CSharp::ShipUtilityEffect
+  stat: 0
+  value: -12
+--- !u!114 &-1791094267130730659
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 75487dcd3909d38439407ccbcdd2c045, type: 3}
+  m_Name: Storm Surgeon - Hull regeneration
+  m_EditorClassIdentifier: Assembly-CSharp::ShipUtilityEffect
+  stat: 1
+  value: 0.42
+--- !u!114 &-1661556151893638903
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 75487dcd3909d38439407ccbcdd2c045, type: 3}
+  m_Name: Double Planking - Incoming damage
+  m_EditorClassIdentifier: Assembly-CSharp::ShipUtilityEffect
+  stat: 0
+  value: 5
+--- !u!114 &-1644957388298098742
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fccba94faa1b8a444b9ed083abe05087, type: 3}
+  m_Name: Copper Keel
+  m_EditorClassIdentifier: Assembly-CSharp::UpgradeData
+  upgradeName: Copper Keel
+  description: Center of mass -0.1 m
+  icon: {fileID: 21300000, guid: 416e2f19468ea174d805fdc1a776ea02, type: 3}
+  weight: 0.91
+  rare: 0
+  effects:
+  - {fileID: -8487084522231118797}
+--- !u!114 &-1613952326044652771
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b30b0be5f3dd4e40a64e73aad804872f, type: 3}
+  m_Name: Spare Timbers - Repair
+  m_EditorClassIdentifier: Assembly-CSharp::HealthEffect
+  effectType: 1
+  value: 18
+  healDifference: 1
+--- !u!114 &-1527506352700985320
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 75487dcd3909d38439407ccbcdd2c045, type: 3}
+  m_Name: Tide Anchor - Incoming damage
+  m_EditorClassIdentifier: Assembly-CSharp::ShipUtilityEffect
+  stat: 0
+  value: 8
+--- !u!114 &-1371473882919135157
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fccba94faa1b8a444b9ed083abe05087, type: 3}
+  m_Name: Oak Ribs
+  m_EditorClassIdentifier: Assembly-CSharp::UpgradeData
+  upgradeName: Oak Ribs
+  description: Max hull +12 HP
+  icon: {fileID: 21300000, guid: 0aa599dfcd9d8344aa3d9bed2dc5f815, type: 3}
+  weight: 0.906
+  rare: 0
+  effects:
+  - {fileID: 298890811446924131}
+--- !u!114 &-1274103517241553852
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c37004e67e1449c458a95938b1fcc2c9, type: 3}
+  m_Name: Coastal Siege - Blast radius
+  m_EditorClassIdentifier: Assembly-CSharp::CannonStatEffect
+  stat: 3
+  value: 28
+--- !u!114 &-1138121859816574797
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c37004e67e1449c458a95938b1fcc2c9, type: 3}
+  m_Name: Hunter's Sights - Shot speed
+  m_EditorClassIdentifier: Assembly-CSharp::CannonStatEffect
+  stat: 2
+  value: 11
+--- !u!114 &-1072835097334771766
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b30b0be5f3dd4e40a64e73aad804872f, type: 3}
+  m_Name: Second Wind - Repair
+  m_EditorClassIdentifier: Assembly-CSharp::HealthEffect
+  effectType: 1
+  value: 35
+  healDifference: 1
+--- !u!114 &-1028754446967024803
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fccba94faa1b8a444b9ed083abe05087, type: 3}
+  m_Name: Escort Duty
+  m_EditorClassIdentifier: Assembly-CSharp::UpgradeData
+  upgradeName: Escort Duty
+  description: 'Incoming damage -6%
+
+    Aim speed +9%'
+  icon: {fileID: 21300000, guid: 0aa599dfcd9d8344aa3d9bed2dc5f815, type: 3}
+  weight: 0.61
+  rare: 0
+  effects:
+  - {fileID: 44913386922799089}
+  - {fileID: 3265195757471198634}
+--- !u!114 &-891149816898500983
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b30b0be5f3dd4e40a64e73aad804872f, type: 3}
+  m_Name: Saltwater Surgeon - Repair
+  m_EditorClassIdentifier: Assembly-CSharp::HealthEffect
+  effectType: 1
+  value: 13
+  healDifference: 1
+--- !u!114 &-855547642644037460
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fccba94faa1b8a444b9ed083abe05087, type: 3}
+  m_Name: Cleared Deck
+  m_EditorClassIdentifier: Assembly-CSharp::UpgradeData
+  upgradeName: Cleared Deck
+  description: 'Reload time -8%
+
+    Aim speed +9%'
+  icon: {fileID: 21300000, guid: 2d356a721c114be41ba3739f270c1ad5, type: 3}
+  weight: 0.706
+  rare: 0
+  effects:
+  - {fileID: 2072695057804612267}
+  - {fileID: -7696669865132674303}
+--- !u!114 &-641707297038056271
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 75487dcd3909d38439407ccbcdd2c045, type: 3}
+  m_Name: Steel Braces - Incoming damage
+  m_EditorClassIdentifier: Assembly-CSharp::ShipUtilityEffect
+  stat: 0
+  value: 9
+--- !u!114 &-442456847814088060
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c37004e67e1449c458a95938b1fcc2c9, type: 3}
+  m_Name: Packed Canister - Blast radius
+  m_EditorClassIdentifier: Assembly-CSharp::CannonStatEffect
+  stat: 3
+  value: 10
+--- !u!114 &-387519515355170987
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 75487dcd3909d38439407ccbcdd2c045, type: 3}
+  m_Name: Dreadnought Frame - Collision damage
+  m_EditorClassIdentifier: Assembly-CSharp::ShipUtilityEffect
+  stat: 2
+  value: 22
+--- !u!114 &-174901894008831256
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 790365291619437ca0b5e8718cdae0b4, type: 3}
+  m_Name: Clipped Sails - Max speed
+  m_EditorClassIdentifier: Assembly-CSharp::ShipStatEffect
+  stat: 0
+  value: 9
+  percentage: 1
+--- !u!114 &-66966720818820328
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fccba94faa1b8a444b9ed083abe05087, type: 3}
+  m_Name: Quick Tack
+  m_EditorClassIdentifier: Assembly-CSharp::UpgradeData
+  upgradeName: Quick Tack
+  description: 'Engine thrust +9%
+
+    Turning force +8%'
+  icon: {fileID: 21300000, guid: 1fbcaf2234342ce47acccd501b1b72fe, type: 3}
+  weight: 0.754
+  rare: 0
+  effects:
+  - {fileID: -5086496576428196128}
+  - {fileID: -3204591076925158242}
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c4f86d521a00d4c3eb8c437304a102b8, type: 3}
+  m_Name: ExpandedUpgradeCatalog
+  m_EditorClassIdentifier: Assembly-CSharp::UpgradeCatalog
+  upgrades:
+  - {fileID: -1644957388298098742}
+  - {fileID: -1371473882919135157}
+  - {fileID: -8567229743306501074}
+  - {fileID: -5278726506242353714}
+  - {fileID: 3128011991904573981}
+  - {fileID: 2881517413045651240}
+  - {fileID: -5795486621528473768}
+  - {fileID: -8232116559105137713}
+  - {fileID: 5314869054468521927}
+  - {fileID: 6924716644071328519}
+  - {fileID: 3997673553661148956}
+  - {fileID: 1678359565885575536}
+  - {fileID: 8145555525551300314}
+  - {fileID: 3029295645596742975}
+  - {fileID: 3918355339526799631}
+  - {fileID: 4701657808166538978}
+  - {fileID: 6972776407784705731}
+  - {fileID: 4122716386878524316}
+  - {fileID: 9103489897799048732}
+  - {fileID: 5024238997108686348}
+  - {fileID: -4145410484667254541}
+  - {fileID: 5782776170816625768}
+  - {fileID: 628444273741184735}
+  - {fileID: -6225537620229033952}
+  - {fileID: 4377891475703088342}
+  - {fileID: -3163448577570900432}
+  - {fileID: -4483755453355843367}
+  - {fileID: 9197956052494783588}
+  - {fileID: -3851393352283911439}
+  - {fileID: -7203206000552210551}
+  - {fileID: -66966720818820328}
+  - {fileID: 1845467014481847611}
+  - {fileID: 7370251022996201606}
+  - {fileID: 1136002020588971327}
+  - {fileID: 8645906759244404424}
+  - {fileID: 2343175230295059996}
+  - {fileID: -855547642644037460}
+  - {fileID: 3775429930397707374}
+  - {fileID: 1014809248891023776}
+  - {fileID: -8233867209762711953}
+  - {fileID: -6590087340159588691}
+  - {fileID: 6931476188209307165}
+  - {fileID: 2366502313266433030}
+  - {fileID: 7863931426073536912}
+  - {fileID: -4074797671488500343}
+  - {fileID: 8521397645772844897}
+  - {fileID: 4357846583495060546}
+  - {fileID: -3781082839068009891}
+  - {fileID: -1028754446967024803}
+  - {fileID: 4952722131760760351}
+  - {fileID: 213060246159887852}
+  - {fileID: -4831367475974945394}
+  - {fileID: -9187522858738490608}
+  - {fileID: 6167358799452698691}
+  - {fileID: 5970734823111854824}
+  - {fileID: 1306568923784616036}
+  - {fileID: -6387143594528985027}
+  - {fileID: -4636131851148501192}
+  - {fileID: -6614025335952903870}
+  - {fileID: -6134022167120017885}
+  - {fileID: -6830912586676502692}
+  - {fileID: 4553055135152148899}
+  - {fileID: 5022326711157292671}
+  - {fileID: 1462488775676653353}
+  - {fileID: 1939189082110627908}
+  - {fileID: 1213146044583668387}
+  - {fileID: -5990418856674789880}
+  - {fileID: 6006704767495715244}
+  - {fileID: 6000893478563761321}
+  - {fileID: -8414675595284661084}
+--- !u!114 &44913386922799089
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 75487dcd3909d38439407ccbcdd2c045, type: 3}
+  m_Name: Escort Duty - Incoming damage
+  m_EditorClassIdentifier: Assembly-CSharp::ShipUtilityEffect
+  stat: 0
+  value: 6
+--- !u!114 &101342252217631571
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 75487dcd3909d38439407ccbcdd2c045, type: 3}
+  m_Name: Dreadnought Frame - Center of mass
+  m_EditorClassIdentifier: Assembly-CSharp::ShipUtilityEffect
+  stat: 4
+  value: 0.1
+--- !u!114 &127275246053595629
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 75487dcd3909d38439407ccbcdd2c045, type: 3}
+  m_Name: Dry Bilge - Hull regeneration
+  m_EditorClassIdentifier: Assembly-CSharp::ShipUtilityEffect
+  stat: 1
+  value: 0.1
+--- !u!114 &193740337778036231
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b30b0be5f3dd4e40a64e73aad804872f, type: 3}
+  m_Name: Iron Leviathan - Max hull
+  m_EditorClassIdentifier: Assembly-CSharp::HealthEffect
+  effectType: 0
+  value: 26
+  healDifference: 1
+--- !u!114 &213060246159887852
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fccba94faa1b8a444b9ed083abe05087, type: 3}
+  m_Name: Stormbreaker
+  m_EditorClassIdentifier: Assembly-CSharp::UpgradeData
+  upgradeName: Stormbreaker
+  description: 'Max speed +16%
+
+    Engine thrust +18%
+
+    Capsize damage -18%'
+  icon: {fileID: 21300000, guid: 710f83368c83a6147a796c3235f4cf37, type: 3}
+  weight: 0.52
+  rare: 1
+  effects:
+  - {fileID: -7912911253329962866}
+  - {fileID: 6689584296743729460}
+  - {fileID: -8856135369054899357}
+--- !u!114 &298890811446924131
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b30b0be5f3dd4e40a64e73aad804872f, type: 3}
+  m_Name: Oak Ribs - Max hull
+  m_EditorClassIdentifier: Assembly-CSharp::HealthEffect
+  effectType: 0
+  value: 12
+  healDifference: 1
+--- !u!114 &364095929122868117
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 75487dcd3909d38439407ccbcdd2c045, type: 3}
+  m_Name: Compartment Seals - Incoming damage
+  m_EditorClassIdentifier: Assembly-CSharp::ShipUtilityEffect
+  stat: 0
+  value: 5
+--- !u!114 &478017660101475669
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 790365291619437ca0b5e8718cdae0b4, type: 3}
+  m_Name: Maelstrom Rig - Turning force
+  m_EditorClassIdentifier: Assembly-CSharp::ShipStatEffect
+  stat: 3
+  value: 21
+  percentage: 1
+--- !u!114 &628444273741184735
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fccba94faa1b8a444b9ed083abe05087, type: 3}
+  m_Name: Bow Guards
+  m_EditorClassIdentifier: Assembly-CSharp::UpgradeData
+  upgradeName: Bow Guards
+  description: 'Collision damage -15%
+
+    Incoming damage -4%'
+  icon: {fileID: 21300000, guid: 416e2f19468ea174d805fdc1a776ea02, type: 3}
+  weight: 0.818
+  rare: 0
+  effects:
+  - {fileID: -2784265756658411589}
+  - {fileID: 1188586659577160346}
+--- !u!114 &703159475746615535
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c37004e67e1449c458a95938b1fcc2c9, type: 3}
+  m_Name: Boarding Practice - Life steal
+  m_EditorClassIdentifier: Assembly-CSharp::CannonStatEffect
+  stat: 6
+  value: 3
+--- !u!114 &1014809248891023776
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fccba94faa1b8a444b9ed083abe05087, type: 3}
+  m_Name: Balanced Charge
+  m_EditorClassIdentifier: Assembly-CSharp::UpgradeData
+  upgradeName: Balanced Charge
+  description: 'Cannon damage +10%
+
+    Shot speed +10%'
+  icon: {fileID: 21300000, guid: 09c1dc3b5e3977549afa9efe87507b26, type: 3}
+  weight: 0.69
+  rare: 0
+  effects:
+  - {fileID: -7404627378777442234}
+  - {fileID: 1327800170015763794}
+--- !u!114 &1136002020588971327
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fccba94faa1b8a444b9ed083abe05087, type: 3}
+  m_Name: Reef Cutter
+  m_EditorClassIdentifier: Assembly-CSharp::UpgradeData
+  upgradeName: Reef Cutter
+  description: 'Max speed +7%
+
+    Collision damage -9%'
+  icon: {fileID: 21300000, guid: 710f83368c83a6147a796c3235f4cf37, type: 3}
+  weight: 0.73
+  rare: 0
+  effects:
+  - {fileID: 4071804716053298210}
+  - {fileID: 4002801643040972141}
+--- !u!114 &1188586659577160346
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 75487dcd3909d38439407ccbcdd2c045, type: 3}
+  m_Name: Bow Guards - Incoming damage
+  m_EditorClassIdentifier: Assembly-CSharp::ShipUtilityEffect
+  stat: 0
+  value: 4
+--- !u!114 &1213146044583668387
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fccba94faa1b8a444b9ed083abe05087, type: 3}
+  m_Name: Black Powder Reserve
+  m_EditorClassIdentifier: Assembly-CSharp::UpgradeData
+  upgradeName: Black Powder Reserve
+  description: 'Cannon damage +24%
+
+    Reload time -17%
+
+    Critical chance +5
+    pp'
+  icon: {fileID: 21300000, guid: 09c1dc3b5e3977549afa9efe87507b26, type: 3}
+  weight: 0.31
+  rare: 1
+  effects:
+  - {fileID: -2720484011350806847}
+  - {fileID: 4490948151337834962}
+  - {fileID: -4656399030192981293}
+--- !u!114 &1229553336349988012
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b30b0be5f3dd4e40a64e73aad804872f, type: 3}
+  m_Name: Double Planking - Max hull
+  m_EditorClassIdentifier: Assembly-CSharp::HealthEffect
+  effectType: 0
+  value: 14
+  healDifference: 1
+--- !u!114 &1306568923784616036
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fccba94faa1b8a444b9ed083abe05087, type: 3}
+  m_Name: Rescue Flare
+  m_EditorClassIdentifier: Assembly-CSharp::UpgradeData
+  upgradeName: Rescue Flare
+  description: 'Repair +40 HP
+
+    Capsize damage -20%
+
+    Reverse speed +15%'
+  icon: {fileID: 21300000, guid: b14609f4b03c3ae4386cb2dae07da8da, type: 3}
+  weight: 0.45
+  rare: 1
+  effects:
+  - {fileID: -6945597062871309040}
+  - {fileID: -4865978772851935914}
+  - {fileID: -7260929916521818531}
+--- !u!114 &1327800170015763794
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c37004e67e1449c458a95938b1fcc2c9, type: 3}
+  m_Name: Balanced Charge - Shot speed
+  m_EditorClassIdentifier: Assembly-CSharp::CannonStatEffect
+  stat: 2
+  value: 10
+--- !u!114 &1386853166674541192
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 790365291619437ca0b5e8718cdae0b4, type: 3}
+  m_Name: Ironwake - Turning force
+  m_EditorClassIdentifier: Assembly-CSharp::ShipStatEffect
+  stat: 3
+  value: 12
+  percentage: 1
+--- !u!114 &1387619694211615242
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c37004e67e1449c458a95938b1fcc2c9, type: 3}
+  m_Name: Deadeye - Critical chance
+  m_EditorClassIdentifier: Assembly-CSharp::CannonStatEffect
+  stat: 5
+  value: 10
+--- !u!114 &1420031012995234807
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b30b0be5f3dd4e40a64e73aad804872f, type: 3}
+  m_Name: Storm Surgeon - Max hull
+  m_EditorClassIdentifier: Assembly-CSharp::HealthEffect
+  effectType: 0
+  value: 18
+  healDifference: 1
+--- !u!114 &1462488775676653353
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fccba94faa1b8a444b9ed083abe05087, type: 3}
+  m_Name: Thunder Rack
+  m_EditorClassIdentifier: Assembly-CSharp::UpgradeData
+  upgradeName: Thunder Rack
+  description: 'Reload time -23%
+
+    Aim speed +18%
+
+    Blast radius +14%'
+  icon: {fileID: 21300000, guid: 2d356a721c114be41ba3739f270c1ad5, type: 3}
+  weight: 0.338
+  rare: 1
+  effects:
+  - {fileID: -7443818924981375667}
+  - {fileID: 5649841062462522617}
+  - {fileID: -4702885939796754822}
+--- !u!114 &1537122217852706348
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 790365291619437ca0b5e8718cdae0b4, type: 3}
+  m_Name: Trim Officer - Turning force
+  m_EditorClassIdentifier: Assembly-CSharp::ShipStatEffect
+  stat: 3
+  value: 8
+  percentage: 1
+--- !u!114 &1678359565885575536
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fccba94faa1b8a444b9ed083abe05087, type: 3}
+  m_Name: Hard Cast Shot
+  m_EditorClassIdentifier: Assembly-CSharp::UpgradeData
+  upgradeName: Hard Cast Shot
+  description: Shot speed +14%
+  icon: {fileID: 21300000, guid: 0aa4340ec0a184d40a7914bb21639f8f, type: 3}
+  weight: 0.866
+  rare: 0
+  effects:
+  - {fileID: -6907959676544290464}
+--- !u!114 &1681061707379752351
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 790365291619437ca0b5e8718cdae0b4, type: 3}
+  m_Name: Shallow Draft - Reverse speed
+  m_EditorClassIdentifier: Assembly-CSharp::ShipStatEffect
+  stat: 1
+  value: 10
+  percentage: 1
+--- !u!114 &1845467014481847611
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fccba94faa1b8a444b9ed083abe05087, type: 3}
+  m_Name: Counter Thrust
+  m_EditorClassIdentifier: Assembly-CSharp::UpgradeData
+  upgradeName: Counter Thrust
+  description: 'Reverse speed +15%
+
+    Engine thrust +8%'
+  icon: {fileID: 21300000, guid: 02b7d0dff0455e747839517f09957023, type: 3}
+  weight: 0.746
+  rare: 0
+  effects:
+  - {fileID: -5561477026613260532}
+  - {fileID: -2806495489321655492}
+--- !u!114 &1939189082110627908
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fccba94faa1b8a444b9ed083abe05087, type: 3}
+  m_Name: Deadeye
+  m_EditorClassIdentifier: Assembly-CSharp::UpgradeData
+  upgradeName: Deadeye
+  description: 'Critical chance +10 pp
+
+    Shot speed +21%
+
+    Aim speed +17%'
+  icon: {fileID: 21300000, guid: 58dcb3f32e20c66419a1112d1f49b5c3, type: 3}
+  weight: 0.324
+  rare: 1
+  effects:
+  - {fileID: 1387619694211615242}
+  - {fileID: 6524568841419547199}
+  - {fileID: 3612010993076895367}
+--- !u!114 &2072695057804612267
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c37004e67e1449c458a95938b1fcc2c9, type: 3}
+  m_Name: Cleared Deck - Reload time
+  m_EditorClassIdentifier: Assembly-CSharp::CannonStatEffect
+  stat: 1
+  value: -8
+--- !u!114 &2075009412393483962
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c37004e67e1449c458a95938b1fcc2c9, type: 3}
+  m_Name: Gun Drill - Cannon damage
+  m_EditorClassIdentifier: Assembly-CSharp::CannonStatEffect
+  stat: 0
+  value: 9
+--- !u!114 &2109879836485417617
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c37004e67e1449c458a95938b1fcc2c9, type: 3}
+  m_Name: Privateer's Wager - Life steal
+  m_EditorClassIdentifier: Assembly-CSharp::CannonStatEffect
+  stat: 6
+  value: 3
+--- !u!114 &2343175230295059996
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fccba94faa1b8a444b9ed083abe05087, type: 3}
+  m_Name: Storm Canvas
+  m_EditorClassIdentifier: Assembly-CSharp::UpgradeData
+  upgradeName: Storm Canvas
+  description: 'Engine thrust +10%
+
+    Capsize damage -9%'
+  icon: {fileID: 21300000, guid: 1fbcaf2234342ce47acccd501b1b72fe, type: 3}
+  weight: 0.7155
+  rare: 0
+  effects:
+  - {fileID: 6067792426335062306}
+  - {fileID: -6018972412582089429}
+--- !u!114 &2366502313266433030
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fccba94faa1b8a444b9ed083abe05087, type: 3}
+  m_Name: Quick Fuses
+  m_EditorClassIdentifier: Assembly-CSharp::UpgradeData
+  upgradeName: Quick Fuses
+  description: 'Reload time -7%
+
+    Blast radius +10%'
+  icon: {fileID: 21300000, guid: 2d356a721c114be41ba3739f270c1ad5, type: 3}
+  weight: 0.658
+  rare: 0
+  effects:
+  - {fileID: -6698352537989265927}
+  - {fileID: -3857891810073964774}
+--- !u!114 &2539095007823378887
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 790365291619437ca0b5e8718cdae0b4, type: 3}
+  m_Name: Trade Winds - Reverse speed
+  m_EditorClassIdentifier: Assembly-CSharp::ShipStatEffect
+  stat: 1
+  value: 16
+  percentage: 1
+--- !u!114 &2766807870855889348
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 75487dcd3909d38439407ccbcdd2c045, type: 3}
+  m_Name: Hurricane Rudder - Capsize damage
+  m_EditorClassIdentifier: Assembly-CSharp::ShipUtilityEffect
+  stat: 3
+  value: 15
+--- !u!114 &2881517413045651240
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fccba94faa1b8a444b9ed083abe05087, type: 3}
+  m_Name: Greased Rudder
+  m_EditorClassIdentifier: Assembly-CSharp::UpgradeData
+  upgradeName: Greased Rudder
+  description: Turning force +10%
+  icon: {fileID: 21300000, guid: 02b7d0dff0455e747839517f09957023, type: 3}
+  weight: 0.89
+  rare: 0
+  effects:
+  - {fileID: -8673920037016309480}
+--- !u!114 &2944973101873438694
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c37004e67e1449c458a95938b1fcc2c9, type: 3}
+  m_Name: Privateer's Wager - Critical chance
+  m_EditorClassIdentifier: Assembly-CSharp::CannonStatEffect
+  stat: 5
+  value: 3
+--- !u!114 &3029295645596742975
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fccba94faa1b8a444b9ed083abe05087, type: 3}
+  m_Name: Spare Rammers
+  m_EditorClassIdentifier: Assembly-CSharp::UpgradeData
+  upgradeName: Spare Rammers
+  description: Reload time -11%
+  icon: {fileID: 21300000, guid: 2d356a721c114be41ba3739f270c1ad5, type: 3}
+  weight: 0.858
+  rare: 0
+  effects:
+  - {fileID: -4200827960869154881}
+--- !u!114 &3128011991904573981
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fccba94faa1b8a444b9ed083abe05087, type: 3}
+  m_Name: Chain Fender
+  m_EditorClassIdentifier: Assembly-CSharp::UpgradeData
+  upgradeName: Chain Fender
+  description: Collision damage -12%
+  icon: {fileID: 21300000, guid: 416e2f19468ea174d805fdc1a776ea02, type: 3}
+  weight: 0.894
+  rare: 0
+  effects:
+  - {fileID: -8425054697658998126}
+--- !u!114 &3243330436771817223
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c37004e67e1449c458a95938b1fcc2c9, type: 3}
+  m_Name: Tight Formation - Reload time
+  m_EditorClassIdentifier: Assembly-CSharp::CannonStatEffect
+  stat: 1
+  value: -7
+--- !u!114 &3265195757471198634
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c37004e67e1449c458a95938b1fcc2c9, type: 3}
+  m_Name: Escort Duty - Aim speed
+  m_EditorClassIdentifier: Assembly-CSharp::CannonStatEffect
+  stat: 4
+  value: 9
+--- !u!114 &3612010993076895367
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c37004e67e1449c458a95938b1fcc2c9, type: 3}
+  m_Name: Deadeye - Aim speed
+  m_EditorClassIdentifier: Assembly-CSharp::CannonStatEffect
+  stat: 4
+  value: 17
+--- !u!114 &3679426313994823947
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 790365291619437ca0b5e8718cdae0b4, type: 3}
+  m_Name: Crosswind Rig - Max speed
+  m_EditorClassIdentifier: Assembly-CSharp::ShipStatEffect
+  stat: 0
+  value: 7
+  percentage: 1
+--- !u!114 &3727811257009042516
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c37004e67e1449c458a95938b1fcc2c9, type: 3}
+  m_Name: Boarding Practice - Reload time
+  m_EditorClassIdentifier: Assembly-CSharp::CannonStatEffect
+  stat: 1
+  value: -7
+--- !u!114 &3743017917968424167
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c37004e67e1449c458a95938b1fcc2c9, type: 3}
+  m_Name: Salvager's Volley - Life steal
+  m_EditorClassIdentifier: Assembly-CSharp::CannonStatEffect
+  stat: 6
+  value: 9
+--- !u!114 &3775429930397707374
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fccba94faa1b8a444b9ed083abe05087, type: 3}
+  m_Name: Gun Drill
+  m_EditorClassIdentifier: Assembly-CSharp::UpgradeData
+  upgradeName: Gun Drill
+  description: 'Reload time -8%
+
+    Cannon damage +9%'
+  icon: {fileID: 21300000, guid: 2d356a721c114be41ba3739f270c1ad5, type: 3}
+  weight: 0.698
+  rare: 0
+  effects:
+  - {fileID: -7081562858114360470}
+  - {fileID: 2075009412393483962}
+--- !u!114 &3918355339526799631
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fccba94faa1b8a444b9ed083abe05087, type: 3}
+  m_Name: Sharpshooter
+  m_EditorClassIdentifier: Assembly-CSharp::UpgradeData
+  upgradeName: Sharpshooter
+  description: Critical chance +4 pp
+  icon: {fileID: 21300000, guid: 58dcb3f32e20c66419a1112d1f49b5c3, type: 3}
+  weight: 0.854
+  rare: 0
+  effects:
+  - {fileID: 4931318296565204285}
+--- !u!114 &3997673553661148956
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fccba94faa1b8a444b9ed083abe05087, type: 3}
+  m_Name: Fine Grain Powder
+  m_EditorClassIdentifier: Assembly-CSharp::UpgradeData
+  upgradeName: Fine Grain Powder
+  description: Cannon damage +13%
+  icon: {fileID: 21300000, guid: 09c1dc3b5e3977549afa9efe87507b26, type: 3}
+  weight: 0.87
+  rare: 0
+  effects:
+  - {fileID: -3869682321260110424}
+--- !u!114 &4002801643040972141
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 75487dcd3909d38439407ccbcdd2c045, type: 3}
+  m_Name: Reef Cutter - Collision damage
+  m_EditorClassIdentifier: Assembly-CSharp::ShipUtilityEffect
+  stat: 2
+  value: 9
+--- !u!114 &4071804716053298210
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 790365291619437ca0b5e8718cdae0b4, type: 3}
+  m_Name: Reef Cutter - Max speed
+  m_EditorClassIdentifier: Assembly-CSharp::ShipStatEffect
+  stat: 0
+  value: 7
+  percentage: 1
+--- !u!114 &4122716386878524316
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fccba94faa1b8a444b9ed083abe05087, type: 3}
+  m_Name: Corsair's Cut
+  m_EditorClassIdentifier: Assembly-CSharp::UpgradeData
+  upgradeName: Corsair's Cut
+  description: Life steal +4 pp
+  icon: {fileID: 21300000, guid: e48432e9c564b284ca51b563abd0a12d, type: 3}
+  weight: 0.842
+  rare: 0
+  effects:
+  - {fileID: -6509987830394350307}
+--- !u!114 &4321759441646343820
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 75487dcd3909d38439407ccbcdd2c045, type: 3}
+  m_Name: Braced Stem - Collision damage
+  m_EditorClassIdentifier: Assembly-CSharp::ShipUtilityEffect
+  stat: 2
+  value: 17
+--- !u!114 &4357846583495060546
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fccba94faa1b8a444b9ed083abe05087, type: 3}
+  m_Name: Hunter's Sights
+  m_EditorClassIdentifier: Assembly-CSharp::UpgradeData
+  upgradeName: Hunter's Sights
+  description: 'Aim speed +11%
+
+    Shot speed +11%'
+  icon: {fileID: 21300000, guid: 58dcb3f32e20c66419a1112d1f49b5c3, type: 3}
+  weight: 0.626
+  rare: 0
+  effects:
+  - {fileID: -3788256739825778776}
+  - {fileID: -1138121859816574797}
+--- !u!114 &4377891475703088342
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fccba94faa1b8a444b9ed083abe05087, type: 3}
+  m_Name: Dry Bilge
+  m_EditorClassIdentifier: Assembly-CSharp::UpgradeData
+  upgradeName: Dry Bilge
+  description: 'Capsize damage -13%
+
+    Hull regeneration +0.1 HP/s'
+  icon: {fileID: 21300000, guid: 1bfef190cd5d50440a48b9f667883550, type: 3}
+  weight: 0.802
+  rare: 0
+  effects:
+  - {fileID: -4889904173272901557}
+  - {fileID: 127275246053595629}
+--- !u!114 &4448931599063251483
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 790365291619437ca0b5e8718cdae0b4, type: 3}
+  m_Name: Trade Winds - Max speed
+  m_EditorClassIdentifier: Assembly-CSharp::ShipStatEffect
+  stat: 0
+  value: 19
+  percentage: 1
+--- !u!114 &4490948151337834962
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c37004e67e1449c458a95938b1fcc2c9, type: 3}
+  m_Name: Black Powder Reserve - Reload time
+  m_EditorClassIdentifier: Assembly-CSharp::CannonStatEffect
+  stat: 1
+  value: -17
+--- !u!114 &4511311199898321790
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c37004e67e1449c458a95938b1fcc2c9, type: 3}
+  m_Name: Kraken's Broadside - Cannon damage
+  m_EditorClassIdentifier: Assembly-CSharp::CannonStatEffect
+  stat: 0
+  value: 29
+--- !u!114 &4553055135152148899
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fccba94faa1b8a444b9ed083abe05087, type: 3}
+  m_Name: Overtuned Engine
+  m_EditorClassIdentifier: Assembly-CSharp::UpgradeData
+  upgradeName: Overtuned Engine
+  description: 'Engine thrust +35%
+
+    Max speed +19%
+
+    Collision damage +12%'
+  icon: {fileID: 21300000, guid: 1fbcaf2234342ce47acccd501b1b72fe, type: 3}
+  weight: 0.366
+  rare: 1
+  effects:
+  - {fileID: -7031155696334311608}
+  - {fileID: 4672841078008727170}
+  - {fileID: -8931194297385462735}
+--- !u!114 &4672841078008727170
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 790365291619437ca0b5e8718cdae0b4, type: 3}
+  m_Name: Overtuned Engine - Max speed
+  m_EditorClassIdentifier: Assembly-CSharp::ShipStatEffect
+  stat: 0
+  value: 19
+  percentage: 1
+--- !u!114 &4701657808166538978
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fccba94faa1b8a444b9ed083abe05087, type: 3}
+  m_Name: Salvage Crew
+  m_EditorClassIdentifier: Assembly-CSharp::UpgradeData
+  upgradeName: Salvage Crew
+  description: Hull regeneration +0.18 HP/s
+  icon: {fileID: 21300000, guid: 3b67ada97c0235b45ad0c0e3365a4ad0, type: 3}
+  weight: 0.85
+  rare: 0
+  effects:
+  - {fileID: -3476401982839383245}
+--- !u!114 &4786545481407980491
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 790365291619437ca0b5e8718cdae0b4, type: 3}
+  m_Name: Trade Winds - Engine thrust
+  m_EditorClassIdentifier: Assembly-CSharp::ShipStatEffect
+  stat: 2
+  value: 19
+  percentage: 1
+--- !u!114 &4870744544076710596
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c37004e67e1449c458a95938b1fcc2c9, type: 3}
+  m_Name: Calibrated Sights - Critical chance
+  m_EditorClassIdentifier: Assembly-CSharp::CannonStatEffect
+  stat: 5
+  value: 3
+--- !u!114 &4877183340489781148
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 75487dcd3909d38439407ccbcdd2c045, type: 3}
+  m_Name: Low Cargo Hold - Center of mass
+  m_EditorClassIdentifier: Assembly-CSharp::ShipUtilityEffect
+  stat: 4
+  value: 0.14
+--- !u!114 &4931318296565204285
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c37004e67e1449c458a95938b1fcc2c9, type: 3}
+  m_Name: Sharpshooter - Critical chance
+  m_EditorClassIdentifier: Assembly-CSharp::CannonStatEffect
+  stat: 5
+  value: 4
+--- !u!114 &4938386242953979657
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 790365291619437ca0b5e8718cdae0b4, type: 3}
+  m_Name: Trimmed Jib - Max speed
+  m_EditorClassIdentifier: Assembly-CSharp::ShipStatEffect
+  stat: 0
+  value: 8
+  percentage: 1
+--- !u!114 &4952722131760760351
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fccba94faa1b8a444b9ed083abe05087, type: 3}
+  m_Name: Tight Formation
+  m_EditorClassIdentifier: Assembly-CSharp::UpgradeData
+  upgradeName: Tight Formation
+  description: 'Turning force +9%
+
+    Reload time -7%'
+  icon: {fileID: 21300000, guid: 02b7d0dff0455e747839517f09957023, type: 3}
+  weight: 0.602
+  rare: 0
+  effects:
+  - {fileID: -5451970154081197986}
+  - {fileID: 3243330436771817223}
+--- !u!114 &5022326711157292671
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fccba94faa1b8a444b9ed083abe05087, type: 3}
+  m_Name: Kraken's Broadside
+  m_EditorClassIdentifier: Assembly-CSharp::UpgradeData
+  upgradeName: Kraken's Broadside
+  description: 'Cannon damage +29%
+
+    Blast radius +23%
+
+    Reload time +9%'
+  icon: {fileID: 21300000, guid: 09c1dc3b5e3977549afa9efe87507b26, type: 3}
+  weight: 0.352
+  rare: 1
+  effects:
+  - {fileID: 4511311199898321790}
+  - {fileID: -2419095215030229887}
+  - {fileID: 5038631945618920434}
+--- !u!114 &5024238997108686348
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fccba94faa1b8a444b9ed083abe05087, type: 3}
+  m_Name: Double Planking
+  m_EditorClassIdentifier: Assembly-CSharp::UpgradeData
+  upgradeName: Double Planking
+  description: 'Max hull +14 HP
+
+    Incoming damage -5%'
+  icon: {fileID: 21300000, guid: 0aa599dfcd9d8344aa3d9bed2dc5f815, type: 3}
+  weight: 0.843
+  rare: 0
+  effects:
+  - {fileID: 1229553336349988012}
+  - {fileID: -1661556151893638903}
+--- !u!114 &5038631945618920434
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c37004e67e1449c458a95938b1fcc2c9, type: 3}
+  m_Name: Kraken's Broadside - Reload time
+  m_EditorClassIdentifier: Assembly-CSharp::CannonStatEffect
+  stat: 1
+  value: 9
+--- !u!114 &5052454900523285792
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c37004e67e1449c458a95938b1fcc2c9, type: 3}
+  m_Name: Marked Rounds - Critical chance
+  m_EditorClassIdentifier: Assembly-CSharp::CannonStatEffect
+  stat: 5
+  value: 3
+--- !u!114 &5205848536518683060
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 75487dcd3909d38439407ccbcdd2c045, type: 3}
+  m_Name: Tide Anchor - Capsize damage
+  m_EditorClassIdentifier: Assembly-CSharp::ShipUtilityEffect
+  stat: 3
+  value: 26
+--- !u!114 &5314869054468521927
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fccba94faa1b8a444b9ed083abe05087, type: 3}
+  m_Name: Clean Burner
+  m_EditorClassIdentifier: Assembly-CSharp::UpgradeData
+  upgradeName: Clean Burner
+  description: Engine thrust +14%
+  icon: {fileID: 21300000, guid: 1fbcaf2234342ce47acccd501b1b72fe, type: 3}
+  weight: 0.878
+  rare: 0
+  effects:
+  - {fileID: -5667767424747713855}
+--- !u!114 &5523847424187990590
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c37004e67e1449c458a95938b1fcc2c9, type: 3}
+  m_Name: Wide Bore - Blast radius
+  m_EditorClassIdentifier: Assembly-CSharp::CannonStatEffect
+  stat: 3
+  value: 13
+--- !u!114 &5627331641009289864
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 790365291619437ca0b5e8718cdae0b4, type: 3}
+  m_Name: Harbor Pilot - Reverse speed
+  m_EditorClassIdentifier: Assembly-CSharp::ShipStatEffect
+  stat: 1
+  value: 12
+  percentage: 1
+--- !u!114 &5647924104606218396
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 75487dcd3909d38439407ccbcdd2c045, type: 3}
+  m_Name: Carpenter's Tools - Hull regeneration
+  m_EditorClassIdentifier: Assembly-CSharp::ShipUtilityEffect
+  stat: 1
+  value: 0.15
+--- !u!114 &5649841062462522617
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c37004e67e1449c458a95938b1fcc2c9, type: 3}
+  m_Name: Thunder Rack - Aim speed
+  m_EditorClassIdentifier: Assembly-CSharp::CannonStatEffect
+  stat: 4
+  value: 18
+--- !u!114 &5653877701821331709
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 75487dcd3909d38439407ccbcdd2c045, type: 3}
+  m_Name: Ironwake - Collision damage
+  m_EditorClassIdentifier: Assembly-CSharp::ShipUtilityEffect
+  stat: 2
+  value: 18
+--- !u!114 &5782776170816625768
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fccba94faa1b8a444b9ed083abe05087, type: 3}
+  m_Name: Low Cargo Hold
+  m_EditorClassIdentifier: Assembly-CSharp::UpgradeData
+  upgradeName: Low Cargo Hold
+  description: 'Center of mass -0.14 m
+
+    Collision damage -8%'
+  icon: {fileID: 21300000, guid: 416e2f19468ea174d805fdc1a776ea02, type: 3}
+  weight: 0.826
+  rare: 0
+  effects:
+  - {fileID: 4877183340489781148}
+  - {fileID: -6878935937316001970}
+--- !u!114 &5970734823111854824
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fccba94faa1b8a444b9ed083abe05087, type: 3}
+  m_Name: Dreadnought Frame
+  m_EditorClassIdentifier: Assembly-CSharp::UpgradeData
+  upgradeName: Dreadnought Frame
+  description: 'Max hull +32 HP
+
+    Collision damage -22%
+
+    Center of mass -0.1
+    m'
+  icon: {fileID: 21300000, guid: 0aa599dfcd9d8344aa3d9bed2dc5f815, type: 3}
+  weight: 0.464
+  rare: 1
+  effects:
+  - {fileID: 6699233913801949569}
+  - {fileID: -387519515355170987}
+  - {fileID: 101342252217631571}
+--- !u!114 &6000893478563761321
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fccba94faa1b8a444b9ed083abe05087, type: 3}
+  m_Name: Corsair's Gambit
+  m_EditorClassIdentifier: Assembly-CSharp::UpgradeData
+  upgradeName: Corsair's Gambit
+  description: 'Critical chance +12 pp
+
+    Life steal +8 pp
+
+    Incoming damage
+    +12%'
+  icon: {fileID: 21300000, guid: 58dcb3f32e20c66419a1112d1f49b5c3, type: 3}
+  weight: 0.268
+  rare: 1
+  effects:
+  - {fileID: 6627343280073768850}
+  - {fileID: -7608080865367868538}
+  - {fileID: -1796758340430880079}
+--- !u!114 &6006704767495715244
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fccba94faa1b8a444b9ed083abe05087, type: 3}
+  m_Name: Coastal Siege
+  m_EditorClassIdentifier: Assembly-CSharp::UpgradeData
+  upgradeName: Coastal Siege
+  description: 'Blast radius +28%
+
+    Shot speed +18%
+
+    Cannon damage +17%'
+  icon: {fileID: 21300000, guid: 09c1dc3b5e3977549afa9efe87507b26, type: 3}
+  weight: 0.282
+  rare: 1
+  effects:
+  - {fileID: -1274103517241553852}
+  - {fileID: -3185010907633323110}
+  - {fileID: -6099286823684426914}
+--- !u!114 &6019904027942085412
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 75487dcd3909d38439407ccbcdd2c045, type: 3}
+  m_Name: Ironwake - Incoming damage
+  m_EditorClassIdentifier: Assembly-CSharp::ShipUtilityEffect
+  stat: 0
+  value: 16
+--- !u!114 &6067792426335062306
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 790365291619437ca0b5e8718cdae0b4, type: 3}
+  m_Name: Storm Canvas - Engine thrust
+  m_EditorClassIdentifier: Assembly-CSharp::ShipStatEffect
+  stat: 2
+  value: 10
+  percentage: 1
+--- !u!114 &6167358799452698691
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fccba94faa1b8a444b9ed083abe05087, type: 3}
+  m_Name: Second Wind
+  m_EditorClassIdentifier: Assembly-CSharp::UpgradeData
+  upgradeName: Second Wind
+  description: 'Repair +35 HP
+
+    Hull regeneration +0.36 HP/s
+
+    Engine thrust
+    +10%'
+  icon: {fileID: 21300000, guid: b14609f4b03c3ae4386cb2dae07da8da, type: 3}
+  weight: 0.478
+  rare: 1
+  effects:
+  - {fileID: -1072835097334771766}
+  - {fileID: -3791746340233435113}
+  - {fileID: 7404510014344119172}
+--- !u!114 &6208257953415907967
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 790365291619437ca0b5e8718cdae0b4, type: 3}
+  m_Name: Crosswind Rig - Turning force
+  m_EditorClassIdentifier: Assembly-CSharp::ShipStatEffect
+  stat: 3
+  value: 7
+  percentage: 1
+--- !u!114 &6266288637328248675
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c37004e67e1449c458a95938b1fcc2c9, type: 3}
+  m_Name: First Rate - Cannon damage
+  m_EditorClassIdentifier: Assembly-CSharp::CannonStatEffect
+  stat: 0
+  value: 18
+--- !u!114 &6524568841419547199
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c37004e67e1449c458a95938b1fcc2c9, type: 3}
+  m_Name: Deadeye - Shot speed
+  m_EditorClassIdentifier: Assembly-CSharp::CannonStatEffect
+  stat: 2
+  value: 21
+--- !u!114 &6627343280073768850
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c37004e67e1449c458a95938b1fcc2c9, type: 3}
+  m_Name: Corsair's Gambit - Critical chance
+  m_EditorClassIdentifier: Assembly-CSharp::CannonStatEffect
+  stat: 5
+  value: 12
+--- !u!114 &6689584296743729460
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 790365291619437ca0b5e8718cdae0b4, type: 3}
+  m_Name: Stormbreaker - Engine thrust
+  m_EditorClassIdentifier: Assembly-CSharp::ShipStatEffect
+  stat: 2
+  value: 18
+  percentage: 1
+--- !u!114 &6699233913801949569
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b30b0be5f3dd4e40a64e73aad804872f, type: 3}
+  m_Name: Dreadnought Frame - Max hull
+  m_EditorClassIdentifier: Assembly-CSharp::HealthEffect
+  effectType: 0
+  value: 32
+  healDifference: 1
+--- !u!114 &6924716644071328519
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fccba94faa1b8a444b9ed083abe05087, type: 3}
+  m_Name: Swivel Mounts
+  m_EditorClassIdentifier: Assembly-CSharp::UpgradeData
+  upgradeName: Swivel Mounts
+  description: Aim speed +14%
+  icon: {fileID: 21300000, guid: 58dcb3f32e20c66419a1112d1f49b5c3, type: 3}
+  weight: 0.874
+  rare: 0
+  effects:
+  - {fileID: 7089601838376487203}
+--- !u!114 &6931476188209307165
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fccba94faa1b8a444b9ed083abe05087, type: 3}
+  m_Name: Packed Canister
+  m_EditorClassIdentifier: Assembly-CSharp::UpgradeData
+  upgradeName: Packed Canister
+  description: 'Blast radius +10%
+
+    Cannon damage +9%'
+  icon: {fileID: 21300000, guid: 09c1dc3b5e3977549afa9efe87507b26, type: 3}
+  weight: 0.666
+  rare: 0
+  effects:
+  - {fileID: -442456847814088060}
+  - {fileID: -5890912682867408589}
+--- !u!114 &6972776407784705731
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fccba94faa1b8a444b9ed083abe05087, type: 3}
+  m_Name: Steel Braces
+  m_EditorClassIdentifier: Assembly-CSharp::UpgradeData
+  upgradeName: Steel Braces
+  description: Incoming damage -9%
+  icon: {fileID: 21300000, guid: 0aa599dfcd9d8344aa3d9bed2dc5f815, type: 3}
+  weight: 0.846
+  rare: 0
+  effects:
+  - {fileID: -641707297038056271}
+--- !u!114 &7089601838376487203
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c37004e67e1449c458a95938b1fcc2c9, type: 3}
+  m_Name: Swivel Mounts - Aim speed
+  m_EditorClassIdentifier: Assembly-CSharp::CannonStatEffect
+  stat: 4
+  value: 14
+--- !u!114 &7370251022996201606
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fccba94faa1b8a444b9ed083abe05087, type: 3}
+  m_Name: Clipped Sails
+  m_EditorClassIdentifier: Assembly-CSharp::UpgradeData
+  upgradeName: Clipped Sails
+  description: 'Max speed +9%
+
+    Engine thrust +9%'
+  icon: {fileID: 21300000, guid: 710f83368c83a6147a796c3235f4cf37, type: 3}
+  weight: 0.738
+  rare: 0
+  effects:
+  - {fileID: -174901894008831256}
+  - {fileID: -3821971895289422996}
+--- !u!114 &7404510014344119172
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 790365291619437ca0b5e8718cdae0b4, type: 3}
+  m_Name: Second Wind - Engine thrust
+  m_EditorClassIdentifier: Assembly-CSharp::ShipStatEffect
+  stat: 2
+  value: 10
+  percentage: 1
+--- !u!114 &7527859248786718782
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b30b0be5f3dd4e40a64e73aad804872f, type: 3}
+  m_Name: First Rate - Max hull
+  m_EditorClassIdentifier: Assembly-CSharp::HealthEffect
+  effectType: 0
+  value: 21
+  healDifference: 1
+--- !u!114 &7637629377889759414
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 790365291619437ca0b5e8718cdae0b4, type: 3}
+  m_Name: First Rate - Turning force
+  m_EditorClassIdentifier: Assembly-CSharp::ShipStatEffect
+  stat: 3
+  value: 16
+  percentage: 1
+--- !u!114 &7651707199831278538
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 75487dcd3909d38439407ccbcdd2c045, type: 3}
+  m_Name: Maelstrom Rig - Center of mass
+  m_EditorClassIdentifier: Assembly-CSharp::ShipUtilityEffect
+  stat: 4
+  value: 0.12
+--- !u!114 &7863931426073536912
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fccba94faa1b8a444b9ed083abe05087, type: 3}
+  m_Name: Heavy Breech
+  m_EditorClassIdentifier: Assembly-CSharp::UpgradeData
+  upgradeName: Heavy Breech
+  description: 'Blast radius +13%
+
+    Shot speed +8%'
+  icon: {fileID: 21300000, guid: 09c1dc3b5e3977549afa9efe87507b26, type: 3}
+  weight: 0.65
+  rare: 0
+  effects:
+  - {fileID: -2236295476810939827}
+  - {fileID: -3682971727723753976}
+--- !u!114 &7977641081079207349
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 75487dcd3909d38439407ccbcdd2c045, type: 3}
+  m_Name: Weatherproof Deck - Capsize damage
+  m_EditorClassIdentifier: Assembly-CSharp::ShipUtilityEffect
+  stat: 3
+  value: 14
+--- !u!114 &8031756855877764909
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 75487dcd3909d38439407ccbcdd2c045, type: 3}
+  m_Name: Iron Leviathan - Incoming damage
+  m_EditorClassIdentifier: Assembly-CSharp::ShipUtilityEffect
+  stat: 0
+  value: 13
+--- !u!114 &8145555525551300314
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fccba94faa1b8a444b9ed083abe05087, type: 3}
+  m_Name: Wide Bore
+  m_EditorClassIdentifier: Assembly-CSharp::UpgradeData
+  upgradeName: Wide Bore
+  description: Blast radius +13%
+  icon: {fileID: 21300000, guid: 09c1dc3b5e3977549afa9efe87507b26, type: 3}
+  weight: 0.862
+  rare: 0
+  effects:
+  - {fileID: 5523847424187990590}
+--- !u!114 &8245946595440392582
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b30b0be5f3dd4e40a64e73aad804872f, type: 3}
+  m_Name: Braced Stem - Max hull
+  m_EditorClassIdentifier: Assembly-CSharp::HealthEffect
+  effectType: 0
+  value: 8
+  healDifference: 1
+--- !u!114 &8521397645772844897
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fccba94faa1b8a444b9ed083abe05087, type: 3}
+  m_Name: Privateer's Wager
+  m_EditorClassIdentifier: Assembly-CSharp::UpgradeData
+  upgradeName: Privateer's Wager
+  description: 'Life steal +3 pp
+
+    Critical chance +3 pp'
+  icon: {fileID: 21300000, guid: e48432e9c564b284ca51b563abd0a12d, type: 3}
+  weight: 0.634
+  rare: 0
+  effects:
+  - {fileID: 2109879836485417617}
+  - {fileID: 2944973101873438694}
+--- !u!114 &8645906759244404424
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fccba94faa1b8a444b9ed083abe05087, type: 3}
+  m_Name: Shallow Draft
+  m_EditorClassIdentifier: Assembly-CSharp::UpgradeData
+  upgradeName: Shallow Draft
+  description: 'Reverse speed +10%
+
+    Max speed +7%'
+  icon: {fileID: 21300000, guid: 02b7d0dff0455e747839517f09957023, type: 3}
+  weight: 0.722
+  rare: 0
+  effects:
+  - {fileID: 1681061707379752351}
+  - {fileID: -7700126888637514522}
+--- !u!114 &8918287898920528904
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 75487dcd3909d38439407ccbcdd2c045, type: 3}
+  m_Name: Tide Anchor - Center of mass
+  m_EditorClassIdentifier: Assembly-CSharp::ShipUtilityEffect
+  stat: 4
+  value: 0.23
+--- !u!114 &9103489897799048732
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fccba94faa1b8a444b9ed083abe05087, type: 3}
+  m_Name: Dockside Refit
+  m_EditorClassIdentifier: Assembly-CSharp::UpgradeData
+  upgradeName: Dockside Refit
+  description: 'Repair +14 HP
+
+    Max hull +9 HP'
+  icon: {fileID: 21300000, guid: b14609f4b03c3ae4386cb2dae07da8da, type: 3}
+  weight: 0.851
+  rare: 0
+  effects:
+  - {fileID: -5867547217147418111}
+  - {fileID: -5632529689114258935}
+--- !u!114 &9197956052494783588
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fccba94faa1b8a444b9ed083abe05087, type: 3}
+  m_Name: Trim Officer
+  m_EditorClassIdentifier: Assembly-CSharp::UpgradeData
+  upgradeName: Trim Officer
+  description: 'Turning force +8%
+
+    Center of mass -0.08 m'
+  icon: {fileID: 21300000, guid: 02b7d0dff0455e747839517f09957023, type: 3}
+  weight: 0.778
+  rare: 0
+  effects:
+  - {fileID: 1537122217852706348}
+  - {fileID: -6068170815895858495}

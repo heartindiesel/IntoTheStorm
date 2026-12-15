@@ -1,0 +1,67 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &-5301306290853917407
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 790365291619437ca0b5e8718cdae0b4, type: 3}
+  m_Name: Effect 3
+  m_EditorClassIdentifier: Assembly-CSharp::ShipStatEffect
+  stat: 0
+  value: -10
+  percentage: 1
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fccba94faa1b8a444b9ed083abe05087, type: 3}
+  m_Name: Ballast
+  m_EditorClassIdentifier: Assembly-CSharp::UpgradeData
+  upgradeName: Heavy Ballast
+  description: Lowers the center of mass by 0.3 m and reduces incoming damage by
+    10%, but lowers speed by 10%.
+  icon: {fileID: 21300000, guid: 416e2f19468ea174d805fdc1a776ea02, type: 3}
+  weight: 0.71099997
+  rare: 0
+  effects:
+  - {fileID: 6462713003475307964}
+  - {fileID: 7450958533749957558}
+  - {fileID: -5301306290853917407}
+--- !u!114 &6462713003475307964
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 75487dcd3909d38439407ccbcdd2c045, type: 3}
+  m_Name: Effect 1
+  m_EditorClassIdentifier: Assembly-CSharp::ShipUtilityEffect
+  stat: 4
+  value: 0.3
+--- !u!114 &7450958533749957558
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 75487dcd3909d38439407ccbcdd2c045, type: 3}
+  m_Name: Effect 2
+  m_EditorClassIdentifier: Assembly-CSharp::ShipUtilityEffect
+  stat: 0
+  value: 10

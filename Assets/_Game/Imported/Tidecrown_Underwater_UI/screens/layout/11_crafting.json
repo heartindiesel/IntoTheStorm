@@ -1,0 +1,791 @@
+{
+ "screen": "11_crafting",
+ "title": "Crafting",
+ "size": [
+  1920,
+  1080
+ ],
+ "scale": "1x",
+ "elements": [
+  {
+   "type": "background",
+   "file": "backgrounds/bg_wood.png",
+   "box": [
+    0,
+    0,
+    1920,
+    1080
+   ]
+  },
+  {
+   "type": "nine_slice",
+   "file": "panels/panel_window_grand.png",
+   "box": [
+    160,
+    90,
+    1600,
+    900
+   ]
+  },
+  {
+   "type": "sprite",
+   "file": "ornaments/ornament_titlecap_large.png",
+   "box": [
+    880,
+    40,
+    160,
+    78
+   ]
+  },
+  {
+   "type": "text",
+   "xy": [
+    960.0,
+    164
+   ],
+   "text": "Ropewalk Workshop",
+   "font": "cinzel_b",
+   "size": 34,
+   "fill": "#E8E2D4",
+   "anchor": "mm"
+  },
+  {
+   "type": "nine_slice",
+   "file": "dividers/divider_curl.png",
+   "box": [
+    730,
+    188,
+    460,
+    29
+   ]
+  },
+  {
+   "type": "nine_slice",
+   "file": "field/field_search_normal.png",
+   "box": [
+    240,
+    230,
+    500,
+    44
+   ]
+  },
+  {
+   "type": "text",
+   "xy": [
+    280,
+    252
+   ],
+   "text": "Search recipes...",
+   "font": "sans_i",
+   "size": 18,
+   "fill": "#84969C",
+   "anchor": "lm"
+  },
+  {
+   "type": "nine_slice",
+   "file": "panels/panel_well_normal.png",
+   "box": [
+    240,
+    290,
+    500,
+    620
+   ]
+  },
+  {
+   "type": "nine_slice",
+   "file": "field/field_list_item_selected.png",
+   "box": [
+    254,
+    306,
+    472,
+    68
+   ]
+  },
+  {
+   "type": "sprite",
+   "file": "icons/weapons/weapon_harpoon.png",
+   "box": [
+    268,
+    314,
+    52,
+    52
+   ]
+  },
+  {
+   "type": "text",
+   "xy": [
+    336,
+    328
+   ],
+   "text": "Whaler\u2019s Harpoon",
+   "font": "sans_b",
+   "size": 20,
+   "fill": "#E8E2D4",
+   "anchor": "lm"
+  },
+  {
+   "type": "text",
+   "xy": [
+    336,
+    354
+   ],
+   "text": "Rare",
+   "font": "sans",
+   "size": 16,
+   "fill": "#819FC2",
+   "anchor": "lm"
+  },
+  {
+   "type": "nine_slice",
+   "file": "field/field_list_item_normal.png",
+   "box": [
+    254,
+    382,
+    472,
+    68
+   ]
+  },
+  {
+   "type": "sprite",
+   "file": "icons/weapons/weapon_fishing_spear.png",
+   "box": [
+    268,
+    390,
+    52,
+    52
+   ]
+  },
+  {
+   "type": "text",
+   "xy": [
+    336,
+    404
+   ],
+   "text": "Fishing Spear",
+   "font": "sans_b",
+   "size": 20,
+   "fill": "#E8E2D4",
+   "anchor": "lm"
+  },
+  {
+   "type": "text",
+   "xy": [
+    336,
+    430
+   ],
+   "text": "Common",
+   "font": "sans",
+   "size": 16,
+   "fill": "#A9B3B7",
+   "anchor": "lm"
+  },
+  {
+   "type": "nine_slice",
+   "file": "field/field_list_item_normal.png",
+   "box": [
+    254,
+    458,
+    472,
+    68
+   ]
+  },
+  {
+   "type": "sprite",
+   "file": "icons/weapons/weapon_grappling_hook.png",
+   "box": [
+    268,
+    466,
+    52,
+    52
+   ]
+  },
+  {
+   "type": "text",
+   "xy": [
+    336,
+    480
+   ],
+   "text": "Grappling Hook",
+   "font": "sans_b",
+   "size": 20,
+   "fill": "#E8E2D4",
+   "anchor": "lm"
+  },
+  {
+   "type": "text",
+   "xy": [
+    336,
+    506
+   ],
+   "text": "Uncommon",
+   "font": "sans",
+   "size": 16,
+   "fill": "#699D93",
+   "anchor": "lm"
+  },
+  {
+   "type": "nine_slice",
+   "file": "field/field_list_item_normal.png",
+   "box": [
+    254,
+    534,
+    472,
+    68
+   ]
+  },
+  {
+   "type": "sprite",
+   "file": "icons/weapons/weapon_whaling_lance.png",
+   "box": [
+    268,
+    542,
+    52,
+    52
+   ]
+  },
+  {
+   "type": "text",
+   "xy": [
+    336,
+    556
+   ],
+   "text": "Whaling Lance",
+   "font": "sans_b",
+   "size": 20,
+   "fill": "#E8E2D4",
+   "anchor": "lm"
+  },
+  {
+   "type": "text",
+   "xy": [
+    336,
+    582
+   ],
+   "text": "Epic",
+   "font": "sans",
+   "size": 16,
+   "fill": "#BB8289",
+   "anchor": "lm"
+  },
+  {
+   "type": "nine_slice",
+   "file": "field/field_list_item_normal.png",
+   "box": [
+    254,
+    610,
+    472,
+    68
+   ]
+  },
+  {
+   "type": "sprite",
+   "file": "icons/weapons/weapon_gaff_hook.png",
+   "box": [
+    268,
+    618,
+    52,
+    52
+   ]
+  },
+  {
+   "type": "text",
+   "xy": [
+    336,
+    632
+   ],
+   "text": "Gaff Hook",
+   "font": "sans_b",
+   "size": 20,
+   "fill": "#E8E2D4",
+   "anchor": "lm"
+  },
+  {
+   "type": "text",
+   "xy": [
+    336,
+    658
+   ],
+   "text": "Common",
+   "font": "sans",
+   "size": 16,
+   "fill": "#A9B3B7",
+   "anchor": "lm"
+  },
+  {
+   "type": "nine_slice",
+   "file": "field/field_list_item_disabled.png",
+   "box": [
+    254,
+    686,
+    472,
+    68
+   ]
+  },
+  {
+   "type": "sprite",
+   "file": "icons/weapons/weapon_trident.png",
+   "box": [
+    268,
+    694,
+    52,
+    52
+   ]
+  },
+  {
+   "type": "text",
+   "xy": [
+    336,
+    708
+   ],
+   "text": "Tide-King\u2019s Trident",
+   "font": "sans_b",
+   "size": 20,
+   "fill": "#8C8C8C",
+   "anchor": "lm"
+  },
+  {
+   "type": "text",
+   "xy": [
+    336,
+    734
+   ],
+   "text": "Legendary",
+   "font": "sans",
+   "size": 16,
+   "fill": "#787878",
+   "anchor": "lm"
+  },
+  {
+   "type": "sprite",
+   "file": "marker/marker_overlay_locked.png",
+   "box": [
+    664,
+    704,
+    32,
+    32
+   ]
+  },
+  {
+   "type": "nine_slice",
+   "file": "scrollbar/scrollbar_track_v.png",
+   "box": [
+    738,
+    300,
+    22,
+    600
+   ]
+  },
+  {
+   "type": "nine_slice",
+   "file": "scrollbar/scrollbar_thumb_v_normal.png",
+   "box": [
+    738,
+    320,
+    22,
+    220
+   ]
+  },
+  {
+   "type": "nine_slice",
+   "file": "panels/panel_section_normal.png",
+   "box": [
+    800,
+    230,
+    880,
+    680
+   ]
+  },
+  {
+   "type": "text",
+   "xy": [
+    1240.0,
+    270
+   ],
+   "text": "Whaler\u2019s Harpoon",
+   "font": "cinzel_b",
+   "size": 30,
+   "fill": "#E8E2D4",
+   "anchor": "mm"
+  },
+  {
+   "type": "nine_slice",
+   "file": "dividers/divider_nacre.png",
+   "box": [
+    1040,
+    296,
+    400,
+    25
+   ]
+  },
+  {
+   "type": "sprite",
+   "file": "slot/slot_square_common_normal.png",
+   "box": [
+    910,
+    400,
+    88,
+    88
+   ]
+  },
+  {
+   "type": "sprite",
+   "file": "icons/materials/material_driftwood_log.png",
+   "box": [
+    922,
+    412,
+    65,
+    65
+   ]
+  },
+  {
+   "type": "text",
+   "xy": [
+    954,
+    512
+   ],
+   "text": "2/2",
+   "font": "sans_b",
+   "size": 20,
+   "fill": "#E8E2D4",
+   "anchor": "mm"
+  },
+  {
+   "type": "sprite",
+   "file": "slot/slot_square_uncommon_normal.png",
+   "box": [
+    1030,
+    400,
+    88,
+    88
+   ]
+  },
+  {
+   "type": "sprite",
+   "file": "icons/materials/material_iron_ingot.png",
+   "box": [
+    1042,
+    412,
+    65,
+    65
+   ]
+  },
+  {
+   "type": "text",
+   "xy": [
+    1074,
+    512
+   ],
+   "text": "3/3",
+   "font": "sans_b",
+   "size": 20,
+   "fill": "#E8E2D4",
+   "anchor": "mm"
+  },
+  {
+   "type": "sprite",
+   "file": "slot/slot_square_common_disabled.png",
+   "box": [
+    1150,
+    400,
+    88,
+    88
+   ]
+  },
+  {
+   "type": "sprite",
+   "file": "icons/materials/material_coil_of_rope.png",
+   "box": [
+    1162,
+    412,
+    65,
+    65
+   ]
+  },
+  {
+   "type": "text",
+   "xy": [
+    1194,
+    512
+   ],
+   "text": "1/4",
+   "font": "sans_b",
+   "size": 20,
+   "fill": "#D67862",
+   "anchor": "mm"
+  },
+  {
+   "type": "sprite",
+   "file": "slot/slot_square_rare_normal.png",
+   "box": [
+    1270,
+    400,
+    88,
+    88
+   ]
+  },
+  {
+   "type": "sprite",
+   "file": "icons/materials/material_shark_tooth.png",
+   "box": [
+    1282,
+    412,
+    65,
+    65
+   ]
+  },
+  {
+   "type": "text",
+   "xy": [
+    1314,
+    512
+   ],
+   "text": "1/1",
+   "font": "sans_b",
+   "size": 20,
+   "fill": "#E8E2D4",
+   "anchor": "mm"
+  },
+  {
+   "type": "sprite",
+   "file": "icons/ui/ui_forward_arrow.png",
+   "box": [
+    1412,
+    416,
+    56,
+    56
+   ]
+  },
+  {
+   "type": "sprite",
+   "file": "slot/slot_square_rare_selected.png",
+   "box": [
+    1500,
+    380,
+    128,
+    128
+   ]
+  },
+  {
+   "type": "sprite",
+   "file": "icons/weapons/weapon_harpoon.png",
+   "box": [
+    1517,
+    397,
+    94,
+    94
+   ]
+  },
+  {
+   "type": "text",
+   "xy": [
+    1564,
+    530
+   ],
+   "text": "x1",
+   "font": "sans_b",
+   "size": 20,
+   "fill": "#E8E2D4",
+   "anchor": "mm"
+  },
+  {
+   "type": "nine_slice",
+   "file": "panels/panel_toast_danger.png",
+   "box": [
+    910,
+    570,
+    460,
+    92
+   ]
+  },
+  {
+   "type": "sprite",
+   "file": "marker/marker_notice_alert.png",
+   "box": [
+    938,
+    604,
+    24,
+    24
+   ]
+  },
+  {
+   "type": "text",
+   "xy": [
+    986,
+    602
+   ],
+   "text": "Missing 3 Tarred Rope",
+   "font": "sans_b",
+   "size": 20,
+   "fill": "#E8E2D4",
+   "anchor": "la"
+  },
+  {
+   "type": "text",
+   "xy": [
+    986,
+    630
+   ],
+   "text": "Buy at the Chandlery or craft it",
+   "font": "sans",
+   "size": 17,
+   "fill": "#B0BAB8",
+   "anchor": "la"
+  },
+  {
+   "type": "text",
+   "xy": [
+    860,
+    710
+   ],
+   "text": "Quality",
+   "font": "sans_m",
+   "size": 20,
+   "fill": "#B0BAB8",
+   "anchor": "lm"
+  },
+  {
+   "type": "nine_slice",
+   "file": "tab/tab_segment_normal.png",
+   "box": [
+    1000,
+    688,
+    140,
+    44
+   ]
+  },
+  {
+   "type": "text",
+   "xy": [
+    1070,
+    710
+   ],
+   "text": "Rough",
+   "font": "cinzel_b",
+   "size": 17,
+   "fill": "#E8E2D4",
+   "anchor": "mm"
+  },
+  {
+   "type": "nine_slice",
+   "file": "tab/tab_segment_selected.png",
+   "box": [
+    1140,
+    688,
+    140,
+    44
+   ]
+  },
+  {
+   "type": "text",
+   "xy": [
+    1210,
+    710
+   ],
+   "text": "Fine",
+   "font": "cinzel_b",
+   "size": 17,
+   "fill": "#59D6C8",
+   "anchor": "mm"
+  },
+  {
+   "type": "nine_slice",
+   "file": "tab/tab_segment_disabled.png",
+   "box": [
+    1280,
+    688,
+    140,
+    44
+   ]
+  },
+  {
+   "type": "text",
+   "xy": [
+    1350,
+    710
+   ],
+   "text": "Master",
+   "font": "cinzel_b",
+   "size": 17,
+   "fill": "#828282",
+   "anchor": "mm"
+  },
+  {
+   "type": "text",
+   "xy": [
+    860,
+    770
+   ],
+   "text": "Craft time",
+   "font": "sans_m",
+   "size": 20,
+   "fill": "#B0BAB8",
+   "anchor": "lm"
+  },
+  {
+   "type": "sprite",
+   "file": "icons/navigation/nav_hourglass.png",
+   "box": [
+    1000,
+    754,
+    32,
+    32
+   ]
+  },
+  {
+   "type": "text",
+   "xy": [
+    1040,
+    770
+   ],
+   "text": "12 s at the ropewalk",
+   "font": "sans",
+   "size": 20,
+   "fill": "#E8E2D4",
+   "anchor": "lm"
+  },
+  {
+   "type": "nine_slice",
+   "file": "button/button_secondary_compact_disabled.png",
+   "box": [
+    860,
+    820,
+    240,
+    68
+   ]
+  },
+  {
+   "type": "text",
+   "xy": [
+    980.0,
+    855.0
+   ],
+   "text": "CRAFT ALL",
+   "font": "cinzel_b",
+   "size": 21,
+   "fill": "#969696",
+   "anchor": "mm"
+  },
+  {
+   "type": "nine_slice",
+   "file": "button/button_primary_compact_disabled.png",
+   "box": [
+    1360,
+    820,
+    260,
+    68
+   ]
+  },
+  {
+   "type": "text",
+   "xy": [
+    1490.0,
+    855.0
+   ],
+   "text": "CRAFT",
+   "font": "cinzel_b",
+   "size": 21,
+   "fill": "#969696",
+   "anchor": "mm"
+  }
+ ]
+}

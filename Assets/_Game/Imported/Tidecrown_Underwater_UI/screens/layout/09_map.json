@@ -1,0 +1,655 @@
+{
+ "screen": "09_map",
+ "title": "World map",
+ "size": [
+  1920,
+  1080
+ ],
+ "scale": "1x",
+ "elements": [
+  {
+   "type": "background",
+   "file": "backgrounds/bg_hull.png",
+   "box": [
+    0,
+    0,
+    1920,
+    1080
+   ]
+  },
+  {
+   "type": "nine_slice",
+   "file": "panels/panel_window_grand.png",
+   "box": [
+    100,
+    70,
+    1720,
+    940
+   ]
+  },
+  {
+   "type": "sprite",
+   "file": "ornaments/ornament_titlecap_large.png",
+   "box": [
+    880,
+    20,
+    160,
+    78
+   ]
+  },
+  {
+   "type": "text",
+   "xy": [
+    960.0,
+    144
+   ],
+   "text": "Chart of the Drowned Reach",
+   "font": "cinzel_b",
+   "size": 34,
+   "fill": "#E8E2D4",
+   "anchor": "mm"
+  },
+  {
+   "type": "nine_slice",
+   "file": "dividers/divider_curl.png",
+   "box": [
+    730,
+    168,
+    460,
+    29
+   ]
+  },
+  {
+   "type": "sprite_crop",
+   "file": "backgrounds/bg_sea_chart.png",
+   "crop_1x": [
+    72,
+    249,
+    1393,
+    831
+   ],
+   "box": [
+    190,
+    230,
+    1140,
+    680
+   ]
+  },
+  {
+   "type": "nine_slice",
+   "file": "frames/frame_picture_nacre.png",
+   "box": [
+    170,
+    210,
+    1180,
+    720
+   ]
+  },
+  {
+   "type": "sprite",
+   "file": "icons/navigation/nav_compass_rose.png",
+   "box": [
+    1155,
+    735,
+    150,
+    150
+   ]
+  },
+  {
+   "type": "sprite",
+   "file": "marker/marker_pin_quest.png",
+   "box": [
+    512,
+    413,
+    40,
+    48
+   ]
+  },
+  {
+   "type": "text",
+   "xy": [
+    532.0,
+    477.20000000000005
+   ],
+   "text": "The Gilded Gull",
+   "font": "sans_b",
+   "size": 18,
+   "fill": "#241E16",
+   "anchor": "mm"
+  },
+  {
+   "type": "sprite",
+   "file": "marker/marker_pin_shop.png",
+   "box": [
+    763,
+    576,
+    40,
+    48
+   ]
+  },
+  {
+   "type": "text",
+   "xy": [
+    782.8000000000001,
+    640.4
+   ],
+   "text": "Coralhaven",
+   "font": "sans_b",
+   "size": 18,
+   "fill": "#241E16",
+   "anchor": "mm"
+  },
+  {
+   "type": "sprite",
+   "file": "marker/marker_pin_port.png",
+   "box": [
+    375,
+    658,
+    40,
+    48
+   ]
+  },
+  {
+   "type": "text",
+   "xy": [
+    395.2,
+    722.0
+   ],
+   "text": "Saltmere Dock",
+   "font": "sans_b",
+   "size": 18,
+   "fill": "#241E16",
+   "anchor": "mm"
+  },
+  {
+   "type": "sprite",
+   "file": "marker/marker_pin_danger.png",
+   "box": [
+    945,
+    318,
+    40,
+    48
+   ]
+  },
+  {
+   "type": "text",
+   "xy": [
+    965.2,
+    382.0
+   ],
+   "text": "Kraken Trench",
+   "font": "sans_b",
+   "size": 18,
+   "fill": "#241E16",
+   "anchor": "mm"
+  },
+  {
+   "type": "sprite",
+   "file": "marker/marker_pin_treasure.png",
+   "box": [
+    900,
+    685,
+    40,
+    48
+   ]
+  },
+  {
+   "type": "sprite",
+   "file": "marker/marker_pin_boss.png",
+   "box": [
+    1150,
+    522,
+    40,
+    48
+   ]
+  },
+  {
+   "type": "text",
+   "xy": [
+    1170.4,
+    586.0
+   ],
+   "text": "Sunken Spire",
+   "font": "sans_b",
+   "size": 18,
+   "fill": "#241E16",
+   "anchor": "mm"
+  },
+  {
+   "type": "sprite",
+   "file": "marker/marker_pin_quest_done.png",
+   "box": [
+    307,
+    386,
+    40,
+    48
+   ]
+  },
+  {
+   "type": "sprite",
+   "file": "marker/marker_flag.png",
+   "box": [
+    696,
+    476,
+    36,
+    40
+   ]
+  },
+  {
+   "type": "sprite",
+   "file": "marker/marker_player.png",
+   "box": [
+    739,
+    548,
+    42,
+    44
+   ]
+  },
+  {
+   "type": "nine_slice",
+   "file": "panels/panel_tooltip_nacre.png",
+   "box": [
+    862,
+    446,
+    280,
+    96
+   ]
+  },
+  {
+   "type": "text",
+   "xy": [
+    882.4000000000001,
+    464.0
+   ],
+   "text": "Sunken Spire",
+   "font": "cinzel_b",
+   "size": 20,
+   "fill": "#10242E",
+   "anchor": "la"
+  },
+  {
+   "type": "text",
+   "xy": [
+    882.4000000000001,
+    498.0
+   ],
+   "text": "Boss  \u00b7  Level 40  \u00b7  Locked",
+   "font": "sans",
+   "size": 17,
+   "fill": "#463C2E",
+   "anchor": "la"
+  },
+  {
+   "type": "sprite",
+   "file": "icon_button/icon_button_round_96_normal.png",
+   "box": [
+    186,
+    242,
+    56,
+    56
+   ]
+  },
+  {
+   "type": "sprite",
+   "file": "icon_button/icon_button_glyph_plus.png",
+   "box": [
+    202,
+    258,
+    24,
+    24
+   ]
+  },
+  {
+   "type": "sprite",
+   "file": "icon_button/icon_button_round_96_normal.png",
+   "box": [
+    186,
+    308,
+    56,
+    56
+   ]
+  },
+  {
+   "type": "sprite",
+   "file": "icon_button/icon_button_glyph_minus.png",
+   "box": [
+    202,
+    324,
+    24,
+    24
+   ]
+  },
+  {
+   "type": "nine_slice",
+   "file": "panels/panel_section_normal.png",
+   "box": [
+    1390,
+    210,
+    360,
+    720
+   ]
+  },
+  {
+   "type": "text",
+   "xy": [
+    1570.0,
+    244
+   ],
+   "text": "Legend",
+   "font": "cinzel_b",
+   "size": 24,
+   "fill": "#E8E2D4",
+   "anchor": "mm"
+  },
+  {
+   "type": "sprite",
+   "file": "marker/marker_pin_quest.png",
+   "box": [
+    1424,
+    276,
+    33,
+    40
+   ]
+  },
+  {
+   "type": "text",
+   "xy": [
+    1474,
+    298
+   ],
+   "text": "Quest",
+   "font": "sans_m",
+   "size": 21,
+   "fill": "#E8E2D4",
+   "anchor": "lm"
+  },
+  {
+   "type": "sprite",
+   "file": "toggle/toggle_checkbox_on_normal.png",
+   "box": [
+    1674,
+    278,
+    36,
+    36
+   ]
+  },
+  {
+   "type": "sprite",
+   "file": "marker/marker_pin_quest_done.png",
+   "box": [
+    1424,
+    328,
+    33,
+    40
+   ]
+  },
+  {
+   "type": "text",
+   "xy": [
+    1474,
+    350
+   ],
+   "text": "Quest ready",
+   "font": "sans_m",
+   "size": 21,
+   "fill": "#E8E2D4",
+   "anchor": "lm"
+  },
+  {
+   "type": "sprite",
+   "file": "toggle/toggle_checkbox_on_normal.png",
+   "box": [
+    1674,
+    330,
+    36,
+    36
+   ]
+  },
+  {
+   "type": "sprite",
+   "file": "marker/marker_pin_shop.png",
+   "box": [
+    1424,
+    380,
+    33,
+    40
+   ]
+  },
+  {
+   "type": "text",
+   "xy": [
+    1474,
+    402
+   ],
+   "text": "Merchant",
+   "font": "sans_m",
+   "size": 21,
+   "fill": "#E8E2D4",
+   "anchor": "lm"
+  },
+  {
+   "type": "sprite",
+   "file": "toggle/toggle_checkbox_on_normal.png",
+   "box": [
+    1674,
+    382,
+    36,
+    36
+   ]
+  },
+  {
+   "type": "sprite",
+   "file": "marker/marker_pin_port.png",
+   "box": [
+    1424,
+    432,
+    33,
+    40
+   ]
+  },
+  {
+   "type": "text",
+   "xy": [
+    1474,
+    454
+   ],
+   "text": "Port",
+   "font": "sans_m",
+   "size": 21,
+   "fill": "#E8E2D4",
+   "anchor": "lm"
+  },
+  {
+   "type": "sprite",
+   "file": "toggle/toggle_checkbox_on_normal.png",
+   "box": [
+    1674,
+    434,
+    36,
+    36
+   ]
+  },
+  {
+   "type": "sprite",
+   "file": "marker/marker_pin_treasure.png",
+   "box": [
+    1424,
+    484,
+    33,
+    40
+   ]
+  },
+  {
+   "type": "text",
+   "xy": [
+    1474,
+    506
+   ],
+   "text": "Treasure",
+   "font": "sans_m",
+   "size": 21,
+   "fill": "#E8E2D4",
+   "anchor": "lm"
+  },
+  {
+   "type": "sprite",
+   "file": "toggle/toggle_checkbox_on_normal.png",
+   "box": [
+    1674,
+    486,
+    36,
+    36
+   ]
+  },
+  {
+   "type": "sprite",
+   "file": "marker/marker_pin_danger.png",
+   "box": [
+    1424,
+    536,
+    33,
+    40
+   ]
+  },
+  {
+   "type": "text",
+   "xy": [
+    1474,
+    558
+   ],
+   "text": "Danger",
+   "font": "sans_m",
+   "size": 21,
+   "fill": "#E8E2D4",
+   "anchor": "lm"
+  },
+  {
+   "type": "sprite",
+   "file": "toggle/toggle_checkbox_on_normal.png",
+   "box": [
+    1674,
+    538,
+    36,
+    36
+   ]
+  },
+  {
+   "type": "sprite",
+   "file": "marker/marker_pin_boss.png",
+   "box": [
+    1424,
+    588,
+    33,
+    40
+   ]
+  },
+  {
+   "type": "text",
+   "xy": [
+    1474,
+    610
+   ],
+   "text": "Boss",
+   "font": "sans_m",
+   "size": 21,
+   "fill": "#E8E2D4",
+   "anchor": "lm"
+  },
+  {
+   "type": "sprite",
+   "file": "toggle/toggle_checkbox_on_normal.png",
+   "box": [
+    1674,
+    590,
+    36,
+    36
+   ]
+  },
+  {
+   "type": "sprite",
+   "file": "marker/marker_pin_waypoint.png",
+   "box": [
+    1424,
+    640,
+    33,
+    40
+   ]
+  },
+  {
+   "type": "text",
+   "xy": [
+    1474,
+    662
+   ],
+   "text": "Waypoint",
+   "font": "sans_m",
+   "size": 21,
+   "fill": "#E8E2D4",
+   "anchor": "lm"
+  },
+  {
+   "type": "sprite",
+   "file": "toggle/toggle_checkbox_off_normal.png",
+   "box": [
+    1674,
+    642,
+    36,
+    36
+   ]
+  },
+  {
+   "type": "sprite",
+   "file": "marker/marker_flag.png",
+   "box": [
+    1422,
+    692,
+    36,
+    40
+   ]
+  },
+  {
+   "type": "text",
+   "xy": [
+    1474,
+    714
+   ],
+   "text": "Camp",
+   "font": "sans_m",
+   "size": 21,
+   "fill": "#E8E2D4",
+   "anchor": "lm"
+  },
+  {
+   "type": "sprite",
+   "file": "toggle/toggle_checkbox_on_normal.png",
+   "box": [
+    1674,
+    694,
+    36,
+    36
+   ]
+  },
+  {
+   "type": "nine_slice",
+   "file": "button/button_primary_compact_normal.png",
+   "box": [
+    1420,
+    830,
+    300,
+    68
+   ]
+  },
+  {
+   "type": "text",
+   "xy": [
+    1570.0,
+    865.0
+   ],
+   "text": "SET COURSE",
+   "font": "cinzel_b",
+   "size": 21,
+   "fill": "#10242E",
+   "anchor": "mm"
+  }
+ ]
+}

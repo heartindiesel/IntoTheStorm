@@ -1,0 +1,57 @@
+{
+ "screens": [
+  {
+   "file": "01_main_menu.png",
+   "title": "Main menu"
+  },
+  {
+   "file": "02_inventory.png",
+   "title": "Inventory"
+  },
+  {
+   "file": "03_character.png",
+   "title": "Character and equipment"
+  },
+  {
+   "file": "04_shop.png",
+   "title": "Shop"
+  },
+  {
+   "file": "05_dialogue.png",
+   "title": "Dialogue"
+  },
+  {
+   "file": "06_quest_log.png",
+   "title": "Quest log"
+  },
+  {
+   "file": "07_settings.png",
+   "title": "Settings"
+  },
+  {
+   "file": "08_hud.png",
+   "title": "In-game HUD"
+  },
+  {
+   "file": "09_map.png",
+   "title": "World map"
+  },
+  {
+   "file": "10_rewards.png",
+   "title": "Rewards popup"
+  },
+  {
+   "file": "11_crafting.png",
+   "title": "Crafting"
+  },
+  {
+   "file": "12_loading.png",
+   "title": "Loading"
+  },
+  {
+   "file": "13_pause.png",
+   "title": "Pause menu"
+  }
+ ],
+ "missing": []
+}

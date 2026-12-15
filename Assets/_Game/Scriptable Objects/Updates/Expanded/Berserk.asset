@@ -1,0 +1,50 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &-2158644514490151484
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c37004e67e1449c458a95938b1fcc2c9, type: 3}
+  m_Name: Effect 1
+  m_EditorClassIdentifier: Assembly-CSharp::CannonStatEffect
+  stat: 0
+  value: 40
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fccba94faa1b8a444b9ed083abe05087, type: 3}
+  m_Name: Berserk
+  m_EditorClassIdentifier: Assembly-CSharp::UpgradeData
+  upgradeName: Pirate's Fury
+  description: +40% damage, but increases incoming damage by 15%.
+  icon: {fileID: 21300000, guid: 898fa6da6ba4a5a41a5349015ee40058, type: 3}
+  weight: 0.718
+  rare: 1
+  effects:
+  - {fileID: -2158644514490151484}
+  - {fileID: 4098671721449256328}
+--- !u!114 &4098671721449256328
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 75487dcd3909d38439407ccbcdd2c045, type: 3}
+  m_Name: Effect 2
+  m_EditorClassIdentifier: Assembly-CSharp::ShipUtilityEffect
+  stat: 0
+  value: -15

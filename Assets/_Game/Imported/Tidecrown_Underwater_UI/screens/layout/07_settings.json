@@ -1,0 +1,739 @@
+{
+ "screen": "07_settings",
+ "title": "Settings",
+ "size": [
+  1920,
+  1080
+ ],
+ "scale": "1x",
+ "elements": [
+  {
+   "type": "background",
+   "file": "backgrounds/bg_slate.png",
+   "box": [
+    0,
+    0,
+    1920,
+    1080
+   ]
+  },
+  {
+   "type": "nine_slice",
+   "file": "panels/panel_window_grand.png",
+   "box": [
+    260,
+    90,
+    1400,
+    900
+   ]
+  },
+  {
+   "type": "sprite",
+   "file": "ornaments/ornament_titlecap_large.png",
+   "box": [
+    880,
+    40,
+    160,
+    78
+   ]
+  },
+  {
+   "type": "text",
+   "xy": [
+    960.0,
+    164
+   ],
+   "text": "Settings",
+   "font": "cinzel_b",
+   "size": 34,
+   "fill": "#E8E2D4",
+   "anchor": "mm"
+  },
+  {
+   "type": "nine_slice",
+   "file": "dividers/divider_curl.png",
+   "box": [
+    730,
+    188,
+    460,
+    29
+   ]
+  },
+  {
+   "type": "nine_slice",
+   "file": "tab/tab_side_selected.png",
+   "box": [
+    330,
+    240,
+    210,
+    48
+   ]
+  },
+  {
+   "type": "text",
+   "xy": [
+    354,
+    264
+   ],
+   "text": "Audio",
+   "font": "cinzel_b",
+   "size": 19,
+   "fill": "#59D6C8",
+   "anchor": "lm"
+  },
+  {
+   "type": "nine_slice",
+   "file": "tab/tab_side_normal.png",
+   "box": [
+    330,
+    296,
+    210,
+    48
+   ]
+  },
+  {
+   "type": "text",
+   "xy": [
+    354,
+    320
+   ],
+   "text": "Video",
+   "font": "cinzel_b",
+   "size": 19,
+   "fill": "#E8E2D4",
+   "anchor": "lm"
+  },
+  {
+   "type": "nine_slice",
+   "file": "tab/tab_side_normal.png",
+   "box": [
+    330,
+    352,
+    210,
+    48
+   ]
+  },
+  {
+   "type": "text",
+   "xy": [
+    354,
+    376
+   ],
+   "text": "Controls",
+   "font": "cinzel_b",
+   "size": 19,
+   "fill": "#E8E2D4",
+   "anchor": "lm"
+  },
+  {
+   "type": "nine_slice",
+   "file": "tab/tab_side_normal.png",
+   "box": [
+    330,
+    408,
+    210,
+    48
+   ]
+  },
+  {
+   "type": "text",
+   "xy": [
+    354,
+    432
+   ],
+   "text": "Gameplay",
+   "font": "cinzel_b",
+   "size": 19,
+   "fill": "#E8E2D4",
+   "anchor": "lm"
+  },
+  {
+   "type": "nine_slice",
+   "file": "tab/tab_side_normal.png",
+   "box": [
+    330,
+    464,
+    210,
+    48
+   ]
+  },
+  {
+   "type": "text",
+   "xy": [
+    354,
+    488
+   ],
+   "text": "Language",
+   "font": "cinzel_b",
+   "size": 19,
+   "fill": "#E8E2D4",
+   "anchor": "lm"
+  },
+  {
+   "type": "nine_slice",
+   "file": "panels/panel_section_normal.png",
+   "box": [
+    580,
+    230,
+    1010,
+    607
+   ]
+  },
+  {
+   "type": "text",
+   "xy": [
+    620,
+    280
+   ],
+   "text": "Master volume",
+   "font": "sans_m",
+   "size": 22,
+   "fill": "#E8E2D4",
+   "anchor": "lm"
+  },
+  {
+   "type": "nine_slice",
+   "file": "slider/slider_track_h.png",
+   "box": [
+    1000,
+    269,
+    420,
+    22
+   ]
+  },
+  {
+   "type": "nine_slice",
+   "file": "slider/slider_fill_h_verdigris.png",
+   "box": [
+    1004,
+    273,
+    328,
+    12
+   ]
+  },
+  {
+   "type": "sprite",
+   "file": "slider/slider_knob_normal.png",
+   "box": [
+    1318,
+    265,
+    30,
+    30
+   ]
+  },
+  {
+   "type": "text",
+   "xy": [
+    1450,
+    280
+   ],
+   "text": "80%",
+   "font": "sans_b",
+   "size": 20,
+   "fill": "#B0BAB8",
+   "anchor": "lm"
+  },
+  {
+   "type": "text",
+   "xy": [
+    620,
+    340
+   ],
+   "text": "Music",
+   "font": "sans_m",
+   "size": 22,
+   "fill": "#E8E2D4",
+   "anchor": "lm"
+  },
+  {
+   "type": "nine_slice",
+   "file": "slider/slider_track_h.png",
+   "box": [
+    1000,
+    329,
+    420,
+    22
+   ]
+  },
+  {
+   "type": "nine_slice",
+   "file": "slider/slider_fill_h_verdigris.png",
+   "box": [
+    1004,
+    333,
+    226,
+    12
+   ]
+  },
+  {
+   "type": "sprite",
+   "file": "slider/slider_knob_normal.png",
+   "box": [
+    1216,
+    325,
+    30,
+    30
+   ]
+  },
+  {
+   "type": "text",
+   "xy": [
+    1450,
+    340
+   ],
+   "text": "55%",
+   "font": "sans_b",
+   "size": 20,
+   "fill": "#B0BAB8",
+   "anchor": "lm"
+  },
+  {
+   "type": "text",
+   "xy": [
+    620,
+    400
+   ],
+   "text": "Effects",
+   "font": "sans_m",
+   "size": 22,
+   "fill": "#E8E2D4",
+   "anchor": "lm"
+  },
+  {
+   "type": "nine_slice",
+   "file": "slider/slider_track_h.png",
+   "box": [
+    1000,
+    389,
+    420,
+    22
+   ]
+  },
+  {
+   "type": "nine_slice",
+   "file": "slider/slider_fill_h_verdigris.png",
+   "box": [
+    1004,
+    393,
+    287,
+    12
+   ]
+  },
+  {
+   "type": "sprite",
+   "file": "slider/slider_knob_normal.png",
+   "box": [
+    1277,
+    385,
+    30,
+    30
+   ]
+  },
+  {
+   "type": "text",
+   "xy": [
+    1450,
+    400
+   ],
+   "text": "70%",
+   "font": "sans_b",
+   "size": 20,
+   "fill": "#B0BAB8",
+   "anchor": "lm"
+  },
+  {
+   "type": "text",
+   "xy": [
+    620,
+    460
+   ],
+   "text": "Voices",
+   "font": "sans_m",
+   "size": 22,
+   "fill": "#E8E2D4",
+   "anchor": "lm"
+  },
+  {
+   "type": "nine_slice",
+   "file": "slider/slider_track_h.png",
+   "box": [
+    1000,
+    449,
+    420,
+    22
+   ]
+  },
+  {
+   "type": "nine_slice",
+   "file": "slider/slider_fill_h_verdigris.png",
+   "box": [
+    1004,
+    453,
+    14,
+    12
+   ]
+  },
+  {
+   "type": "sprite",
+   "file": "slider/slider_knob_normal.png",
+   "box": [
+    990,
+    445,
+    30,
+    30
+   ]
+  },
+  {
+   "type": "text",
+   "xy": [
+    1450,
+    460
+   ],
+   "text": "0%",
+   "font": "sans_b",
+   "size": 20,
+   "fill": "#B0BAB8",
+   "anchor": "lm"
+  },
+  {
+   "type": "nine_slice",
+   "file": "dividers/divider_double.png",
+   "box": [
+    620,
+    512,
+    930,
+    15
+   ]
+  },
+  {
+   "type": "text",
+   "xy": [
+    620,
+    550
+   ],
+   "text": "Output device",
+   "font": "sans_m",
+   "size": 22,
+   "fill": "#E8E2D4",
+   "anchor": "lm"
+  },
+  {
+   "type": "text",
+   "xy": [
+    620,
+    610
+   ],
+   "text": "Underwater muffling",
+   "font": "sans_m",
+   "size": 22,
+   "fill": "#E8E2D4",
+   "anchor": "lm"
+  },
+  {
+   "type": "sprite",
+   "file": "toggle/toggle_switch_on_normal.png",
+   "box": [
+    1000,
+    596,
+    72,
+    28
+   ]
+  },
+  {
+   "type": "text",
+   "xy": [
+    620,
+    670
+   ],
+   "text": "Subtitles",
+   "font": "sans_m",
+   "size": 22,
+   "fill": "#E8E2D4",
+   "anchor": "lm"
+  },
+  {
+   "type": "sprite",
+   "file": "toggle/toggle_switch_off_normal.png",
+   "box": [
+    1000,
+    656,
+    72,
+    28
+   ]
+  },
+  {
+   "type": "text",
+   "xy": [
+    620,
+    730
+   ],
+   "text": "Speaker setup",
+   "font": "sans_m",
+   "size": 22,
+   "fill": "#E8E2D4",
+   "anchor": "lm"
+  },
+  {
+   "type": "sprite",
+   "file": "toggle/toggle_radio_on_normal.png",
+   "box": [
+    1000,
+    708,
+    44,
+    44
+   ]
+  },
+  {
+   "type": "text",
+   "xy": [
+    1054,
+    730
+   ],
+   "text": "Stereo",
+   "font": "sans",
+   "size": 20,
+   "fill": "#E8E2D4",
+   "anchor": "lm"
+  },
+  {
+   "type": "sprite",
+   "file": "toggle/toggle_radio_off_normal.png",
+   "box": [
+    1190,
+    708,
+    44,
+    44
+   ]
+  },
+  {
+   "type": "text",
+   "xy": [
+    1244,
+    730
+   ],
+   "text": "Headphones",
+   "font": "sans",
+   "size": 20,
+   "fill": "#E8E2D4",
+   "anchor": "lm"
+  },
+  {
+   "type": "sprite",
+   "file": "toggle/toggle_radio_off_normal.png",
+   "box": [
+    1380,
+    708,
+    44,
+    44
+   ]
+  },
+  {
+   "type": "text",
+   "xy": [
+    1434,
+    730
+   ],
+   "text": "Surround",
+   "font": "sans",
+   "size": 20,
+   "fill": "#E8E2D4",
+   "anchor": "lm"
+  },
+  {
+   "type": "text",
+   "xy": [
+    620,
+    790
+   ],
+   "text": "Mute when unfocused",
+   "font": "sans_m",
+   "size": 22,
+   "fill": "#E8E2D4",
+   "anchor": "lm"
+  },
+  {
+   "type": "sprite",
+   "file": "toggle/toggle_checkbox_on_normal.png",
+   "box": [
+    1000,
+    768,
+    44,
+    44
+   ]
+  },
+  {
+   "type": "nine_slice",
+   "file": "field/field_dropdown_pressed.png",
+   "box": [
+    1000,
+    528,
+    360,
+    44
+   ]
+  },
+  {
+   "type": "text",
+   "xy": [
+    1018,
+    550
+   ],
+   "text": "Brass Horn (default)",
+   "font": "sans",
+   "size": 19,
+   "fill": "#E8E2D4",
+   "anchor": "lm"
+  },
+  {
+   "type": "nine_slice",
+   "file": "field/field_dropdown_list.png",
+   "box": [
+    1000,
+    574,
+    360,
+    124
+   ]
+  },
+  {
+   "type": "nine_slice",
+   "file": "field/field_list_item_selected.png",
+   "box": [
+    1010,
+    582,
+    340,
+    34
+   ]
+  },
+  {
+   "type": "text",
+   "xy": [
+    1026,
+    599
+   ],
+   "text": "Brass Horn (default)",
+   "font": "sans",
+   "size": 18,
+   "fill": "#E8E2D4",
+   "anchor": "lm"
+  },
+  {
+   "type": "nine_slice",
+   "file": "field/field_list_item_hover.png",
+   "box": [
+    1010,
+    618,
+    340,
+    34
+   ]
+  },
+  {
+   "type": "text",
+   "xy": [
+    1026,
+    635
+   ],
+   "text": "Pearl Earpiece",
+   "font": "sans",
+   "size": 18,
+   "fill": "#E8E2D4",
+   "anchor": "lm"
+  },
+  {
+   "type": "nine_slice",
+   "file": "field/field_list_item_disabled.png",
+   "box": [
+    1010,
+    654,
+    340,
+    34
+   ]
+  },
+  {
+   "type": "text",
+   "xy": [
+    1026,
+    671
+   ],
+   "text": "Disconnected",
+   "font": "sans",
+   "size": 18,
+   "fill": "#8C8C8C",
+   "anchor": "lm"
+  },
+  {
+   "type": "nine_slice",
+   "file": "button/button_outline_compact_normal.png",
+   "box": [
+    580,
+    858,
+    230,
+    68
+   ]
+  },
+  {
+   "type": "text",
+   "xy": [
+    695.0,
+    893.0
+   ],
+   "text": "DEFAULTS",
+   "font": "cinzel_b",
+   "size": 21,
+   "fill": "#E8E2D4",
+   "anchor": "mm"
+  },
+  {
+   "type": "nine_slice",
+   "file": "button/button_secondary_compact_normal.png",
+   "box": [
+    1120,
+    858,
+    220,
+    68
+   ]
+  },
+  {
+   "type": "text",
+   "xy": [
+    1230.0,
+    893.0
+   ],
+   "text": "CANCEL",
+   "font": "cinzel_b",
+   "size": 21,
+   "fill": "#E8E2D4",
+   "anchor": "mm"
+  },
+  {
+   "type": "nine_slice",
+   "file": "button/button_primary_compact_normal.png",
+   "box": [
+    1360,
+    858,
+    230,
+    68
+   ]
+  },
+  {
+   "type": "text",
+   "xy": [
+    1475.0,
+    893.0
+   ],
+   "text": "APPLY",
+   "font": "cinzel_b",
+   "size": 21,
+   "fill": "#10242E",
+   "anchor": "mm"
+  },
+  {
+   "type": "sprite",
+   "file": "cursor/cursor_pointer.png",
+   "box": [
+    1230,
+    632,
+    32,
+    32
+   ]
+  }
+ ]
+}

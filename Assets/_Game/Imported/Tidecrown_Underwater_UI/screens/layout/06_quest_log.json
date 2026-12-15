@@ -1,0 +1,701 @@
+{
+ "screen": "06_quest_log",
+ "title": "Quest log",
+ "size": [
+  1920,
+  1080
+ ],
+ "scale": "1x",
+ "elements": [
+  {
+   "type": "background",
+   "file": "backgrounds/bg_slate.png",
+   "box": [
+    0,
+    0,
+    1920,
+    1080
+   ]
+  },
+  {
+   "type": "nine_slice",
+   "file": "panels/panel_window_grand.png",
+   "box": [
+    140,
+    90,
+    1640,
+    900
+   ]
+  },
+  {
+   "type": "sprite",
+   "file": "ornaments/ornament_titlecap_large.png",
+   "box": [
+    880,
+    40,
+    160,
+    78
+   ]
+  },
+  {
+   "type": "text",
+   "xy": [
+    960.0,
+    164
+   ],
+   "text": "Captain\u2019s Log",
+   "font": "cinzel_b",
+   "size": 34,
+   "fill": "#E8E2D4",
+   "anchor": "mm"
+  },
+  {
+   "type": "nine_slice",
+   "file": "dividers/divider_curl.png",
+   "box": [
+    730,
+    188,
+    460,
+    29
+   ]
+  },
+  {
+   "type": "nine_slice",
+   "file": "panels/panel_well_normal.png",
+   "box": [
+    220,
+    230,
+    520,
+    690
+   ]
+  },
+  {
+   "type": "text",
+   "xy": [
+    244,
+    254
+   ],
+   "text": "Main Voyage",
+   "font": "cinzel_b",
+   "size": 20,
+   "fill": "#C4A068",
+   "anchor": "la"
+  },
+  {
+   "type": "nine_slice",
+   "file": "field/field_list_item_selected.png",
+   "box": [
+    236,
+    290,
+    488,
+    46
+   ]
+  },
+  {
+   "type": "sprite",
+   "file": "marker/marker_pin_quest.png",
+   "box": [
+    252,
+    298,
+    25,
+    30
+   ]
+  },
+  {
+   "type": "text",
+   "xy": [
+    292,
+    313
+   ],
+   "text": "The Ninth Debt",
+   "font": "sans_m",
+   "size": 21,
+   "fill": "#E8E2D4",
+   "anchor": "lm"
+  },
+  {
+   "type": "nine_slice",
+   "file": "field/field_list_item_normal.png",
+   "box": [
+    236,
+    342,
+    488,
+    46
+   ]
+  },
+  {
+   "type": "sprite",
+   "file": "marker/marker_pin_quest_done.png",
+   "box": [
+    252,
+    350,
+    25,
+    30
+   ]
+  },
+  {
+   "type": "text",
+   "xy": [
+    292,
+    365
+   ],
+   "text": "Lamps of Coralhaven",
+   "font": "sans_m",
+   "size": 21,
+   "fill": "#E8E2D4",
+   "anchor": "lm"
+  },
+  {
+   "type": "nine_slice",
+   "file": "field/field_list_item_normal.png",
+   "box": [
+    236,
+    394,
+    488,
+    46
+   ]
+  },
+  {
+   "type": "sprite",
+   "file": "marker/marker_pin_quest.png",
+   "box": [
+    252,
+    402,
+    25,
+    30
+   ]
+  },
+  {
+   "type": "text",
+   "xy": [
+    292,
+    417
+   ],
+   "text": "Salt in the Wound",
+   "font": "sans_m",
+   "size": 21,
+   "fill": "#E8E2D4",
+   "anchor": "lm"
+  },
+  {
+   "type": "nine_slice",
+   "file": "field/field_list_item_disabled.png",
+   "box": [
+    236,
+    446,
+    488,
+    46
+   ]
+  },
+  {
+   "type": "sprite",
+   "file": "icons/ui/ui_padlock_closed.png",
+   "box": [
+    249,
+    454,
+    30,
+    30
+   ]
+  },
+  {
+   "type": "text",
+   "xy": [
+    292,
+    469
+   ],
+   "text": "Sunken Spire (locked)",
+   "font": "sans_m",
+   "size": 21,
+   "fill": "#8C8C8C",
+   "anchor": "lm"
+  },
+  {
+   "type": "text",
+   "xy": [
+    244,
+    520
+   ],
+   "text": "Side Voyages",
+   "font": "cinzel_b",
+   "size": 20,
+   "fill": "#C4A068",
+   "anchor": "la"
+  },
+  {
+   "type": "nine_slice",
+   "file": "field/field_list_item_normal.png",
+   "box": [
+    236,
+    556,
+    488,
+    46
+   ]
+  },
+  {
+   "type": "sprite",
+   "file": "marker/marker_pin_blank.png",
+   "box": [
+    252,
+    564,
+    25,
+    30
+   ]
+  },
+  {
+   "type": "text",
+   "xy": [
+    292,
+    579
+   ],
+   "text": "A Gull Named Pepper",
+   "font": "sans_m",
+   "size": 21,
+   "fill": "#E8E2D4",
+   "anchor": "lm"
+  },
+  {
+   "type": "nine_slice",
+   "file": "field/field_list_item_normal.png",
+   "box": [
+    236,
+    608,
+    488,
+    46
+   ]
+  },
+  {
+   "type": "sprite",
+   "file": "marker/marker_pin_blank.png",
+   "box": [
+    252,
+    616,
+    25,
+    30
+   ]
+  },
+  {
+   "type": "text",
+   "xy": [
+    292,
+    631
+   ],
+   "text": "Barnacle Census",
+   "font": "sans_m",
+   "size": 21,
+   "fill": "#E8E2D4",
+   "anchor": "lm"
+  },
+  {
+   "type": "nine_slice",
+   "file": "field/field_list_item_normal.png",
+   "box": [
+    236,
+    660,
+    488,
+    46
+   ]
+  },
+  {
+   "type": "sprite",
+   "file": "marker/marker_pin_blank.png",
+   "box": [
+    252,
+    668,
+    25,
+    30
+   ]
+  },
+  {
+   "type": "text",
+   "xy": [
+    292,
+    683
+   ],
+   "text": "The Drowned Choir",
+   "font": "sans_m",
+   "size": 21,
+   "fill": "#E8E2D4",
+   "anchor": "lm"
+  },
+  {
+   "type": "nine_slice",
+   "file": "field/field_list_item_normal.png",
+   "box": [
+    236,
+    712,
+    488,
+    46
+   ]
+  },
+  {
+   "type": "sprite",
+   "file": "marker/marker_pin_blank.png",
+   "box": [
+    252,
+    720,
+    25,
+    30
+   ]
+  },
+  {
+   "type": "text",
+   "xy": [
+    292,
+    735
+   ],
+   "text": "Rope for the Ropewalk",
+   "font": "sans_m",
+   "size": 21,
+   "fill": "#E8E2D4",
+   "anchor": "lm"
+  },
+  {
+   "type": "nine_slice",
+   "file": "banners/banner_scroll_nacre.png",
+   "box": [
+    980,
+    230,
+    520,
+    79
+   ]
+  },
+  {
+   "type": "text",
+   "xy": [
+    1240.0,
+    270
+   ],
+   "text": "The Ninth Debt",
+   "font": "cinzel_b",
+   "size": 28,
+   "fill": "#10242E",
+   "anchor": "mm"
+  },
+  {
+   "type": "nine_slice",
+   "file": "panels/panel_well_nacre.png",
+   "box": [
+    780,
+    326,
+    920,
+    160
+   ]
+  },
+  {
+   "type": "text",
+   "xy": [
+    816,
+    358
+   ],
+   "text": "Old Inkwell, the octopus broker of the Lower Markets, claims the Spire door opens only for the bearer\nof the Tidecrown\u2019s pearl. Three wrecks in the Reach may hold it. Search them before the next\nebb tide.",
+   "font": "sans",
+   "size": 22,
+   "fill": "#2E2820",
+   "anchor": "la"
+  },
+  {
+   "type": "text",
+   "xy": [
+    780,
+    534
+   ],
+   "text": "Objectives",
+   "font": "cinzel_b",
+   "size": 22,
+   "fill": "#E8E2D4",
+   "anchor": "ls"
+  },
+  {
+   "type": "sprite",
+   "file": "toggle/toggle_checkbox_on_normal.png",
+   "box": [
+    780,
+    556,
+    44,
+    44
+   ]
+  },
+  {
+   "type": "text",
+   "xy": [
+    840,
+    578
+   ],
+   "text": "Speak with Old Inkwell",
+   "font": "sans",
+   "size": 21,
+   "fill": "#B0BAB8",
+   "anchor": "lm"
+  },
+  {
+   "type": "sprite",
+   "file": "toggle/toggle_checkbox_on_normal.png",
+   "box": [
+    780,
+    606,
+    44,
+    44
+   ]
+  },
+  {
+   "type": "text",
+   "xy": [
+    840,
+    628
+   ],
+   "text": "Search the wreck of the Gilded Gull",
+   "font": "sans",
+   "size": 21,
+   "fill": "#B0BAB8",
+   "anchor": "lm"
+  },
+  {
+   "type": "sprite",
+   "file": "toggle/toggle_checkbox_off_normal.png",
+   "box": [
+    780,
+    656,
+    44,
+    44
+   ]
+  },
+  {
+   "type": "text",
+   "xy": [
+    840,
+    678
+   ],
+   "text": "Search the wreck of the Amberline",
+   "font": "sans",
+   "size": 21,
+   "fill": "#E8E2D4",
+   "anchor": "lm"
+  },
+  {
+   "type": "sprite",
+   "file": "toggle/toggle_checkbox_off_normal.png",
+   "box": [
+    780,
+    706,
+    44,
+    44
+   ]
+  },
+  {
+   "type": "text",
+   "xy": [
+    840,
+    728
+   ],
+   "text": "Search the wreck below the lighthouse",
+   "font": "sans",
+   "size": 21,
+   "fill": "#E8E2D4",
+   "anchor": "lm"
+  },
+  {
+   "type": "text",
+   "xy": [
+    1698,
+    534
+   ],
+   "text": "2 / 4",
+   "font": "sans_b",
+   "size": 21,
+   "fill": "#C4A068",
+   "anchor": "rs"
+  },
+  {
+   "type": "text",
+   "xy": [
+    780,
+    754
+   ],
+   "text": "Rewards",
+   "font": "cinzel_b",
+   "size": 22,
+   "fill": "#E8E2D4",
+   "anchor": "la"
+  },
+  {
+   "type": "sprite",
+   "file": "slot/slot_square_common_normal.png",
+   "box": [
+    780,
+    790,
+    72,
+    72
+   ]
+  },
+  {
+   "type": "sprite",
+   "file": "icons/economy/economy_gold_coin.png",
+   "box": [
+    790,
+    800,
+    53,
+    53
+   ]
+  },
+  {
+   "type": "nine_slice",
+   "file": "marker/marker_badge_count_pill.png",
+   "box": [
+    827,
+    846,
+    38,
+    20
+   ]
+  },
+  {
+   "type": "text",
+   "xy": [
+    846,
+    857
+   ],
+   "text": "850",
+   "font": "sans_b",
+   "size": 14,
+   "fill": "#E8E2D4",
+   "anchor": "mm"
+  },
+  {
+   "type": "sprite",
+   "file": "slot/slot_square_epic_normal.png",
+   "box": [
+    868,
+    790,
+    72,
+    72
+   ]
+  },
+  {
+   "type": "sprite",
+   "file": "icons/loot/loot_black_pearl_in_a_brass_cup.png",
+   "box": [
+    878,
+    800,
+    53,
+    53
+   ]
+  },
+  {
+   "type": "sprite",
+   "file": "slot/slot_square_rare_normal.png",
+   "box": [
+    956,
+    790,
+    72,
+    72
+   ]
+  },
+  {
+   "type": "sprite",
+   "file": "icons/rank/rank_shell_badge.png",
+   "box": [
+    966,
+    800,
+    53,
+    53
+   ]
+  },
+  {
+   "type": "sprite",
+   "file": "slot/slot_square_uncommon_normal.png",
+   "box": [
+    1044,
+    790,
+    72,
+    72
+   ]
+  },
+  {
+   "type": "sprite",
+   "file": "icons/consumables/consumable_aqua_potion.png",
+   "box": [
+    1054,
+    800,
+    53,
+    53
+   ]
+  },
+  {
+   "type": "sprite",
+   "file": "marker/marker_badge_count_round.png",
+   "box": [
+    1099,
+    845,
+    22,
+    22
+   ]
+  },
+  {
+   "type": "text",
+   "xy": [
+    1110,
+    857
+   ],
+   "text": "3",
+   "font": "sans_b",
+   "size": 14,
+   "fill": "#E8E2D4",
+   "anchor": "mm"
+  },
+  {
+   "type": "text",
+   "xy": [
+    1160,
+    826
+   ],
+   "text": "+1,200 XP",
+   "font": "sans_b",
+   "size": 22,
+   "fill": "#D6A854",
+   "anchor": "lm"
+  },
+  {
+   "type": "nine_slice",
+   "file": "button/button_danger_compact_normal.png",
+   "box": [
+    1210,
+    859,
+    230,
+    68
+   ]
+  },
+  {
+   "type": "text",
+   "xy": [
+    1325.0,
+    894.0
+   ],
+   "text": "ABANDON",
+   "font": "cinzel_b",
+   "size": 21,
+   "fill": "#FAECE2",
+   "anchor": "mm"
+  },
+  {
+   "type": "nine_slice",
+   "file": "button/button_primary_compact_selected.png",
+   "box": [
+    1470,
+    859,
+    230,
+    68
+   ]
+  },
+  {
+   "type": "text",
+   "xy": [
+    1585.0,
+    894.0
+   ],
+   "text": "TRACK",
+   "font": "cinzel_b",
+   "size": 21,
+   "fill": "#10242E",
+   "anchor": "mm"
+  }
+ ]
+}

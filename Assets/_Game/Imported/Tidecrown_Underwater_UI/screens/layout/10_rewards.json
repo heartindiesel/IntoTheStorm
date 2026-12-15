@@ -1,0 +1,572 @@
+{
+ "screen": "10_rewards",
+ "title": "Rewards popup",
+ "size": [
+  1920,
+  1080
+ ],
+ "scale": "1x",
+ "elements": [
+  {
+   "type": "background",
+   "file": "backgrounds/bg_underwater_ruins.png",
+   "box": [
+    0,
+    0,
+    1920,
+    1080
+   ]
+  },
+  {
+   "type": "dim",
+   "note": "code-rendered flat dim, not a pack sprite",
+   "alpha": 150,
+   "box": [
+    0,
+    0,
+    1920,
+    1080
+   ]
+  },
+  {
+   "type": "nine_slice",
+   "file": "banners/banner_ribbon_amber.png",
+   "box": [
+    600,
+    120,
+    720,
+    50
+   ]
+  },
+  {
+   "type": "text",
+   "xy": [
+    960.0,
+    144
+   ],
+   "text": "Victory",
+   "font": "cinzel_k",
+   "size": 32,
+   "fill": "#3C240A",
+   "anchor": "mm"
+  },
+  {
+   "type": "text",
+   "xy": [
+    960.0,
+    210
+   ],
+   "text": "The Drowned Choir falls silent",
+   "font": "cinzel",
+   "size": 30,
+   "fill": "#E8E2D4",
+   "anchor": "mm"
+  },
+  {
+   "type": "sprite",
+   "file": "dividers/divider_gem.png",
+   "box": [
+    799,
+    260,
+    322,
+    40
+   ]
+  },
+  {
+   "type": "text",
+   "xy": [
+    960.0,
+    350
+   ],
+   "text": "Choose one relic",
+   "font": "sans_m",
+   "size": 24,
+   "fill": "#B0BAB8",
+   "anchor": "mm"
+  },
+  {
+   "type": "sprite",
+   "file": "cards/card_front_uncommon.png",
+   "box": [
+    590,
+    380,
+    220,
+    382
+   ]
+  },
+  {
+   "type": "sprite",
+   "file": "icons/armor/armor_coral_bracers.png",
+   "box": [
+    640,
+    470,
+    120,
+    120
+   ]
+  },
+  {
+   "type": "text",
+   "xy": [
+    700.0,
+    628
+   ],
+   "text": "Coral Bracers",
+   "font": "cinzel_b",
+   "size": 18,
+   "fill": "#E8E2D4",
+   "anchor": "mm"
+  },
+  {
+   "type": "text",
+   "xy": [
+    700.0,
+    660
+   ],
+   "text": "Uncommon",
+   "font": "sans_m",
+   "size": 18,
+   "fill": "#699D93",
+   "anchor": "mm"
+  },
+  {
+   "type": "text",
+   "xy": [
+    700.0,
+    696
+   ],
+   "text": "+8% block",
+   "font": "sans",
+   "size": 18,
+   "fill": "#B0BAB8",
+   "anchor": "mm"
+  },
+  {
+   "type": "sprite",
+   "file": "cards/card_front_selected.png",
+   "box": [
+    850,
+    366,
+    220,
+    382
+   ]
+  },
+  {
+   "type": "sprite",
+   "file": "icons/loot/loot_pearl_tiara.png",
+   "box": [
+    900,
+    456,
+    120,
+    120
+   ]
+  },
+  {
+   "type": "text",
+   "xy": [
+    960.0,
+    614
+   ],
+   "text": "Choir Tiara",
+   "font": "cinzel_b",
+   "size": 18,
+   "fill": "#E8E2D4",
+   "anchor": "mm"
+  },
+  {
+   "type": "text",
+   "xy": [
+    960.0,
+    646
+   ],
+   "text": "Mythic",
+   "font": "sans_m",
+   "size": 18,
+   "fill": "#E8E2D4",
+   "anchor": "mm"
+  },
+  {
+   "type": "text",
+   "xy": [
+    960.0,
+    682
+   ],
+   "text": "Songs heal allies",
+   "font": "sans",
+   "size": 18,
+   "fill": "#B0BAB8",
+   "anchor": "mm"
+  },
+  {
+   "type": "sprite",
+   "file": "cards/card_front_legendary.png",
+   "box": [
+    1110,
+    380,
+    220,
+    382
+   ]
+  },
+  {
+   "type": "sprite",
+   "file": "icons/weapons/weapon_kraken_hilt_sword.png",
+   "box": [
+    1160,
+    470,
+    120,
+    120
+   ]
+  },
+  {
+   "type": "text",
+   "xy": [
+    1220.0,
+    628
+   ],
+   "text": "Kraken Hilt",
+   "font": "cinzel_b",
+   "size": 18,
+   "fill": "#E8E2D4",
+   "anchor": "mm"
+  },
+  {
+   "type": "text",
+   "xy": [
+    1220.0,
+    660
+   ],
+   "text": "Legendary",
+   "font": "sans_m",
+   "size": 18,
+   "fill": "#C88650",
+   "anchor": "mm"
+  },
+  {
+   "type": "text",
+   "xy": [
+    1220.0,
+    696
+   ],
+   "text": "Grasp on crit",
+   "font": "sans",
+   "size": 18,
+   "fill": "#B0BAB8",
+   "anchor": "mm"
+  },
+  {
+   "type": "sprite",
+   "file": "cards/card_back.png",
+   "box": [
+    1410,
+    400,
+    180,
+    312
+   ]
+  },
+  {
+   "type": "text",
+   "xy": [
+    1500.0,
+    735
+   ],
+   "text": "Reroll (1)",
+   "font": "sans_m",
+   "size": 18,
+   "fill": "#B0BAB8",
+   "anchor": "mm"
+  },
+  {
+   "type": "nine_slice",
+   "file": "panels/panel_popup_normal.png",
+   "box": [
+    480,
+    790,
+    960,
+    250
+   ]
+  },
+  {
+   "type": "text",
+   "xy": [
+    520.0,
+    830
+   ],
+   "text": "Spoils",
+   "font": "cinzel_b",
+   "size": 22,
+   "fill": "#E8E2D4",
+   "anchor": "lm"
+  },
+  {
+   "type": "sprite",
+   "file": "slot/slot_square_common_normal.png",
+   "box": [
+    520,
+    864,
+    72,
+    72
+   ]
+  },
+  {
+   "type": "sprite",
+   "file": "icons/economy/economy_pile_of_gold.png",
+   "box": [
+    530,
+    874,
+    53,
+    53
+   ]
+  },
+  {
+   "type": "nine_slice",
+   "file": "marker/marker_badge_count_pill.png",
+   "box": [
+    561,
+    920,
+    49,
+    20
+   ]
+  },
+  {
+   "type": "text",
+   "xy": [
+    586.0,
+    931
+   ],
+   "text": "2,400",
+   "font": "sans_b",
+   "size": 14,
+   "fill": "#E8E2D4",
+   "anchor": "mm"
+  },
+  {
+   "type": "sprite",
+   "file": "slot/slot_square_rare_normal.png",
+   "box": [
+    608,
+    864,
+    72,
+    72
+   ]
+  },
+  {
+   "type": "sprite",
+   "file": "icons/loot/loot_pearl.png",
+   "box": [
+    618,
+    874,
+    53,
+    53
+   ]
+  },
+  {
+   "type": "nine_slice",
+   "file": "marker/marker_badge_count_pill.png",
+   "box": [
+    659,
+    920,
+    30,
+    20
+   ]
+  },
+  {
+   "type": "text",
+   "xy": [
+    674.0,
+    931
+   ],
+   "text": "12",
+   "font": "sans_b",
+   "size": 14,
+   "fill": "#E8E2D4",
+   "anchor": "mm"
+  },
+  {
+   "type": "sprite",
+   "file": "slot/slot_square_epic_normal.png",
+   "box": [
+    696,
+    864,
+    72,
+    72
+   ]
+  },
+  {
+   "type": "sprite",
+   "file": "icons/materials/material_aqua_crystal.png",
+   "box": [
+    706,
+    874,
+    53,
+    53
+   ]
+  },
+  {
+   "type": "sprite",
+   "file": "marker/marker_badge_count_round.png",
+   "box": [
+    751,
+    919,
+    22,
+    22
+   ]
+  },
+  {
+   "type": "text",
+   "xy": [
+    762.0,
+    931
+   ],
+   "text": "3",
+   "font": "sans_b",
+   "size": 14,
+   "fill": "#E8E2D4",
+   "anchor": "mm"
+  },
+  {
+   "type": "sprite",
+   "file": "slot/slot_square_uncommon_normal.png",
+   "box": [
+    784,
+    864,
+    72,
+    72
+   ]
+  },
+  {
+   "type": "sprite",
+   "file": "icons/consumables/consumable_large_aqua_flask.png",
+   "box": [
+    794,
+    874,
+    53,
+    53
+   ]
+  },
+  {
+   "type": "sprite",
+   "file": "marker/marker_badge_count_round.png",
+   "box": [
+    839,
+    919,
+    22,
+    22
+   ]
+  },
+  {
+   "type": "text",
+   "xy": [
+    850.0,
+    931
+   ],
+   "text": "2",
+   "font": "sans_b",
+   "size": 14,
+   "fill": "#E8E2D4",
+   "anchor": "mm"
+  },
+  {
+   "type": "sprite",
+   "file": "slot/slot_square_legendary_normal.png",
+   "box": [
+    872,
+    864,
+    72,
+    72
+   ]
+  },
+  {
+   "type": "sprite",
+   "file": "icons/rank/rank_gold_medal.png",
+   "box": [
+    882,
+    874,
+    53,
+    53
+   ]
+  },
+  {
+   "type": "sprite",
+   "file": "marker/marker_notice_dot.png",
+   "box": [
+    930,
+    860,
+    16,
+    16
+   ]
+  },
+  {
+   "type": "sprite",
+   "file": "slot/slot_square_rare_normal.png",
+   "box": [
+    960,
+    864,
+    72,
+    72
+   ]
+  },
+  {
+   "type": "sprite",
+   "file": "icons/loot/loot_map_fragment.png",
+   "box": [
+    970,
+    874,
+    53,
+    53
+   ]
+  },
+  {
+   "type": "text",
+   "xy": [
+    1070.0,
+    876
+   ],
+   "text": "+4,850 XP",
+   "font": "sans_b",
+   "size": 22,
+   "fill": "#D6A854",
+   "anchor": "lm"
+  },
+  {
+   "type": "nine_slice",
+   "file": "bar/bar_frame_thick.png",
+   "box": [
+    1070,
+    896,
+    330,
+    32
+   ]
+  },
+  {
+   "type": "nine_slice",
+   "file": "bar/bar_fill_xp_thick.png",
+   "box": [
+    1092,
+    903,
+    240,
+    18
+   ]
+  },
+  {
+   "type": "nine_slice",
+   "file": "button/button_primary_compact_normal.png",
+   "box": [
+    1170,
+    938,
+    230,
+    68
+   ]
+  },
+  {
+   "type": "text",
+   "xy": [
+    1285.0,
+    973.0
+   ],
+   "text": "COLLECT",
+   "font": "cinzel_b",
+   "size": 21,
+   "fill": "#10242E",
+   "anchor": "mm"
+  }
+ ]
+}

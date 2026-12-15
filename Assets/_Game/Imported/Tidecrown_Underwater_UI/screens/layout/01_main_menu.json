@@ -1,0 +1,473 @@
+{
+ "screen": "01_main_menu",
+ "title": "Main menu",
+ "size": [
+  1920,
+  1080
+ ],
+ "scale": "1x",
+ "elements": [
+  {
+   "type": "background",
+   "file": "backgrounds/bg_wallpaper.png",
+   "box": [
+    0,
+    0,
+    1920,
+    1080
+   ]
+  },
+  {
+   "type": "sprite",
+   "file": "ornaments/ornament_titlecap_large.png",
+   "box": [
+    480,
+    150,
+    160,
+    78
+   ]
+  },
+  {
+   "type": "text",
+   "xy": [
+    560,
+    300
+   ],
+   "text": "TIDECROWN",
+   "font": "cinzel_k",
+   "size": 92,
+   "fill": "#E8E2D4",
+   "anchor": "mm"
+  },
+  {
+   "type": "text",
+   "xy": [
+    560,
+    368
+   ],
+   "text": "Throne of the Drowned Reach",
+   "font": "cinzel",
+   "size": 30,
+   "fill": "#C4A068",
+   "anchor": "mm"
+  },
+  {
+   "type": "sprite",
+   "file": "ornaments/ornament_flourish_left.png",
+   "box": [
+    324,
+    395,
+    96,
+    46
+   ]
+  },
+  {
+   "type": "sprite",
+   "file": "ornaments/ornament_shell.png",
+   "box": [
+    540,
+    398,
+    40,
+    40
+   ]
+  },
+  {
+   "type": "sprite",
+   "file": "ornaments/ornament_flourish_right.png",
+   "box": [
+    700,
+    395,
+    96,
+    46
+   ]
+  },
+  {
+   "type": "nine_slice",
+   "file": "button/button_primary_wide_hover.png",
+   "box": [
+    390,
+    480,
+    340,
+    68
+   ]
+  },
+  {
+   "type": "text",
+   "xy": [
+    560.0,
+    515.0
+   ],
+   "text": "CONTINUE",
+   "font": "cinzel_b",
+   "size": 21,
+   "fill": "#10242E",
+   "anchor": "mm"
+  },
+  {
+   "type": "nine_slice",
+   "file": "button/button_secondary_wide_normal.png",
+   "box": [
+    390,
+    560,
+    340,
+    68
+   ]
+  },
+  {
+   "type": "text",
+   "xy": [
+    560.0,
+    595.0
+   ],
+   "text": "NEW VOYAGE",
+   "font": "cinzel_b",
+   "size": 21,
+   "fill": "#E8E2D4",
+   "anchor": "mm"
+  },
+  {
+   "type": "nine_slice",
+   "file": "button/button_secondary_wide_normal.png",
+   "box": [
+    390,
+    640,
+    340,
+    68
+   ]
+  },
+  {
+   "type": "text",
+   "xy": [
+    560.0,
+    675.0
+   ],
+   "text": "LOAD GAME",
+   "font": "cinzel_b",
+   "size": 21,
+   "fill": "#E8E2D4",
+   "anchor": "mm"
+  },
+  {
+   "type": "nine_slice",
+   "file": "button/button_secondary_wide_normal.png",
+   "box": [
+    390,
+    720,
+    340,
+    68
+   ]
+  },
+  {
+   "type": "text",
+   "xy": [
+    560.0,
+    755.0
+   ],
+   "text": "SETTINGS",
+   "font": "cinzel_b",
+   "size": 21,
+   "fill": "#E8E2D4",
+   "anchor": "mm"
+  },
+  {
+   "type": "nine_slice",
+   "file": "button/button_secondary_wide_normal.png",
+   "box": [
+    390,
+    800,
+    340,
+    68
+   ]
+  },
+  {
+   "type": "text",
+   "xy": [
+    560.0,
+    835.0
+   ],
+   "text": "CREDITS",
+   "font": "cinzel_b",
+   "size": 21,
+   "fill": "#E8E2D4",
+   "anchor": "mm"
+  },
+  {
+   "type": "nine_slice",
+   "file": "button/button_danger_wide_normal.png",
+   "box": [
+    390,
+    880,
+    340,
+    68
+   ]
+  },
+  {
+   "type": "text",
+   "xy": [
+    560.0,
+    915.0
+   ],
+   "text": "QUIT",
+   "font": "cinzel_b",
+   "size": 21,
+   "fill": "#FAECE2",
+   "anchor": "mm"
+  },
+  {
+   "type": "sprite",
+   "file": "cursor/cursor_pointer.png",
+   "box": [
+    680,
+    524,
+    32,
+    32
+   ]
+  },
+  {
+   "type": "nine_slice",
+   "file": "panels/panel_window_standard.png",
+   "box": [
+    1180,
+    250,
+    560,
+    560
+   ]
+  },
+  {
+   "type": "text",
+   "xy": [
+    1460.0,
+    320
+   ],
+   "text": "Tide Report",
+   "font": "cinzel_b",
+   "size": 30,
+   "fill": "#E8E2D4",
+   "anchor": "mm"
+  },
+  {
+   "type": "nine_slice",
+   "file": "dividers/divider_rod.png",
+   "box": [
+    1260,
+    346,
+    400,
+    20
+   ]
+  },
+  {
+   "type": "sprite",
+   "file": "slot/slot_square_rare_normal.png",
+   "box": [
+    1252,
+    406,
+    72,
+    72
+   ]
+  },
+  {
+   "type": "sprite",
+   "file": "icons/loot/loot_pearl_necklace.png",
+   "box": [
+    1262,
+    416,
+    53,
+    53
+   ]
+  },
+  {
+   "type": "text",
+   "xy": [
+    1344,
+    410
+   ],
+   "text": "The Pearl Regatta",
+   "font": "sans_b",
+   "size": 23,
+   "fill": "#E8E2D4",
+   "anchor": "la"
+  },
+  {
+   "type": "text",
+   "xy": [
+    1344,
+    440
+   ],
+   "text": "Race the currents of the Reach for a necklace\nof moon pearls. Ends at the next spring tide.",
+   "font": "sans",
+   "size": 18,
+   "fill": "#B0BAB8",
+   "anchor": "la"
+  },
+  {
+   "type": "sprite",
+   "file": "slot/slot_square_common_normal.png",
+   "box": [
+    1252,
+    534,
+    72,
+    72
+   ]
+  },
+  {
+   "type": "sprite",
+   "file": "icons/creatures/creature_kraken_tentacle.png",
+   "box": [
+    1262,
+    544,
+    53,
+    53
+   ]
+  },
+  {
+   "type": "text",
+   "xy": [
+    1344,
+    538
+   ],
+   "text": "Stirrings in the Trench",
+   "font": "sans_b",
+   "size": 23,
+   "fill": "#E8E2D4",
+   "anchor": "la"
+  },
+  {
+   "type": "text",
+   "xy": [
+    1344,
+    568
+   ],
+   "text": "Fishermen report broken nets near the\nSunken Spire. Divers should travel in pairs.",
+   "font": "sans",
+   "size": 18,
+   "fill": "#B0BAB8",
+   "anchor": "la"
+  },
+  {
+   "type": "sprite",
+   "file": "slot/slot_square_common_normal.png",
+   "box": [
+    1252,
+    662,
+    72,
+    72
+   ]
+  },
+  {
+   "type": "sprite",
+   "file": "icons/navigation/nav_lighthouse.png",
+   "box": [
+    1262,
+    672,
+    53,
+    53
+   ]
+  },
+  {
+   "type": "text",
+   "xy": [
+    1344,
+    666
+   ],
+   "text": "Harbour Lights Restored",
+   "font": "sans_b",
+   "size": 23,
+   "fill": "#E8E2D4",
+   "anchor": "la"
+  },
+  {
+   "type": "text",
+   "xy": [
+    1344,
+    696
+   ],
+   "text": "The lamp of Coralhaven burns again. Ships\nmay dock at night.",
+   "font": "sans",
+   "size": 18,
+   "fill": "#B0BAB8",
+   "anchor": "la"
+  },
+  {
+   "type": "sprite",
+   "file": "marker/marker_notice_dot.png",
+   "box": [
+    1310,
+    402,
+    16,
+    16
+   ]
+  },
+  {
+   "type": "text",
+   "xy": [
+    40,
+    1040
+   ],
+   "text": "v1.0.3  \u00b7  Coralhaven server",
+   "font": "sans",
+   "size": 18,
+   "fill": "#84969C",
+   "anchor": "lb"
+  },
+  {
+   "type": "sprite",
+   "file": "icon_button/icon_button_round_96_normal.png",
+   "box": [
+    1822,
+    982,
+    56,
+    56
+   ]
+  },
+  {
+   "type": "sprite",
+   "file": "icon_button/icon_button_glyph_settings.png",
+   "box": [
+    1838,
+    998,
+    24,
+    24
+   ]
+  },
+  {
+   "type": "sprite",
+   "file": "icon_button/icon_button_round_96_normal.png",
+   "box": [
+    1756,
+    982,
+    56,
+    56
+   ]
+  },
+  {
+   "type": "sprite",
+   "file": "icon_button/icon_button_glyph_search.png",
+   "box": [
+    1772,
+    998,
+    24,
+    24
+   ]
+  },
+  {
+   "type": "sprite",
+   "file": "icon_button/icon_button_round_96_normal.png",
+   "box": [
+    1690,
+    982,
+    56,
+    56
+   ]
+  },
+  {
+   "type": "sprite",
+   "file": "icon_button/icon_button_glyph_menu.png",
+   "box": [
+    1706,
+    998,
+    24,
+    24
+   ]
+  }
+ ]
+}

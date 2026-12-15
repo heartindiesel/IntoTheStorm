@@ -1,0 +1,51 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &-6023705189298191878
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b30b0be5f3dd4e40a64e73aad804872f, type: 3}
+  m_Name: Effect 1
+  m_EditorClassIdentifier: Assembly-CSharp::HealthEffect
+  effectType: 0
+  value: 15
+  healDifference: 1
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fccba94faa1b8a444b9ed083abe05087, type: 3}
+  m_Name: Lifeboat
+  m_EditorClassIdentifier: Assembly-CSharp::UpgradeData
+  upgradeName: Unsinkable
+  description: +15 maximum HP and regenerates 0.2 HP per second.
+  icon: {fileID: 21300000, guid: b14609f4b03c3ae4386cb2dae07da8da, type: 3}
+  weight: 0.67899996
+  rare: 1
+  effects:
+  - {fileID: -6023705189298191878}
+  - {fileID: 5822860554698155655}
+--- !u!114 &5822860554698155655
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 75487dcd3909d38439407ccbcdd2c045, type: 3}
+  m_Name: Effect 2
+  m_EditorClassIdentifier: Assembly-CSharp::ShipUtilityEffect
+  stat: 1
+  value: 0.2
